@@ -532,7 +532,8 @@
         }
       },
       "watch": true,
-      "privacy": "MONSTER-MOTO-3D-PRIVACY.html"
+      "privacy": "MONSTER-MOTO-3D-PRIVACY.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=dev.monstermoto.game"
     },
     {
       "id": "troll-3d",
@@ -743,5 +744,21 @@
       "desc": "Raise a 3D monster, feed it meat and make mischief in spooky rooms.",
       "details": true
     }
-  ]
+  ],
+  "available": {
+    "de": "Jetzt verfügbar",
+    "es": "Ya disponible",
+    "fr": "Disponible maintenant",
+    "id": "Tersedia sekarang",
+    "it": "Disponibile ora",
+    "ja": "配信中",
+    "ko": "지금 이용 가능",
+    "pl": "Dostępna teraz",
+    "pt-br": "Já disponível",
+    "ru": "Уже доступно",
+    "tr": "Şimdi mevcut",
+    "uk": "Вже доступно",
+    "zh-cn": "现已上线",
+    "en": "Available now"
+  }
 }
