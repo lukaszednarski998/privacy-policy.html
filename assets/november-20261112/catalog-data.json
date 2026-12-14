@@ -650,7 +650,8 @@
         }
       },
       "watch": true,
-      "privacy": "privacy-policy-troll-3d.html"
+      "privacy": "privacy-policy-troll-3d.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.arvion.troll3d"
     }
   ],
   "cards": [
