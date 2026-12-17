@@ -418,7 +418,8 @@
         }
       },
       "watch": true,
-      "privacy": "FORMULA-GRAND-PRIX-3D-PRIVACY.html"
+      "privacy": "FORMULA-GRAND-PRIX-3D-PRIVACY.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.formulagrandprix.game"
     },
     {
       "id": "kickoff-arena-3d",
@@ -1048,7 +1049,8 @@
         }
       },
       "watch": true,
-      "privacy": "privacy/real-kart-racing-3d.html"
+      "privacy": "privacy/real-kart-racing-3d.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=pl.arvion.realkart"
     },
     {
       "id": "run-on-wrist-3d",
@@ -1394,7 +1396,8 @@
         }
       },
       "watch": true,
-      "privacy": "SEA-GRID-NAVAL-BATTLE-PRIVACY.html"
+      "privacy": "SEA-GRID-NAVAL-BATTLE-PRIVACY.html",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.arvion.seagrid"
     }
   ],
   "cards": [
@@ -1558,5 +1561,21 @@
       "desc": "Naval grid battles for Wear OS and Android. Play offline AI or duel on Wi-Fi.",
       "details": true
     }
-  ]
+  ],
+  "available": {
+    "de": "Jetzt verfügbar",
+    "es": "Ya disponible",
+    "fr": "Disponible maintenant",
+    "id": "Tersedia sekarang",
+    "it": "Disponibile ora",
+    "ja": "配信中",
+    "ko": "지금 이용 가능",
+    "pl": "Dostępna teraz",
+    "pt-br": "Já disponível",
+    "ru": "Уже доступно",
+    "tr": "Şimdi mevcut",
+    "uk": "Вже доступно",
+    "zh-cn": "现已上线",
+    "en": "Available now"
+  }
 }
