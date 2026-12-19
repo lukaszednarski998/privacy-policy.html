@@ -11,12 +11,12 @@
   ],
   "gallery": [
     {
-      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/0e3da5554e9270.webp",
-      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/0e3da5554e9270-thumb.webp",
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/24ee5a6739561e.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/24ee5a6739561e-thumb.webp",
       "alt": "INSPECT 2 WATCH",
       "type": "image",
-      "width": 1448,
-      "height": 1086,
+      "width": 1122,
+      "height": 1402,
       "source": "supplied"
     },
     {
@@ -182,15 +182,6 @@
       "source": "supplied"
     },
     {
-      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/24ee5a6739561e.webp",
-      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/24ee5a6739561e-thumb.webp",
-      "alt": "INSPECT 2 WATCH",
-      "type": "image",
-      "width": 1122,
-      "height": 1402,
-      "source": "supplied"
-    },
-    {
       "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/86167a8276a582.webp",
       "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/86167a8276a582-thumb.webp",
       "alt": "INSPECT 2 WATCH",
@@ -328,8 +319,8 @@
   "folders": [
     60
   ],
-  "cover": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/0e3da5554e9270-thumb.webp",
-  "coverFull": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/0e3da5554e9270.webp",
-  "images": 25,
+  "cover": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/24ee5a6739561e-thumb.webp",
+  "coverFull": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/24ee5a6739561e.webp",
+  "images": 24,
   "videos": 0
 }
