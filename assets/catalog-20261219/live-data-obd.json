@@ -1,0 +1,206 @@
+{
+  "id": "live-data-obd",
+  "name": "LIVE DATA",
+  "kind": "apps",
+  "platforms": [
+    "phone"
+  ],
+  "aliases": [
+    "live-data",
+    "live-data-obd"
+  ],
+  "gallery": [
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/7b8292a3181661.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/7b8292a3181661-thumb.webp",
+      "alt": "LIVE DATA",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/1ddc2fcf1c12a2.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/1ddc2fcf1c12a2-thumb.webp",
+      "alt": "LIVE DATA",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/ef7326f8e6e9ef.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/ef7326f8e6e9ef-thumb.webp",
+      "alt": "LIVE DATA",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/7801c894e75f85.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/7801c894e75f85-thumb.webp",
+      "alt": "LIVE DATA",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/bdcdf38fab5f8f.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/bdcdf38fab5f8f-thumb.webp",
+      "alt": "LIVE DATA",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/685b8a74bc646e.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/685b8a74bc646e-thumb.webp",
+      "alt": "LIVE DATA",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/1daaa0d4412fe6.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/1daaa0d4412fe6-thumb.webp",
+      "alt": "LIVE DATA",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/LIVE%20DATA/LIVE%20DATA%201.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/LIVE%20DATA/LIVE%20DATA%201.png",
+      "alt": "LIVE DATA",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/LIVE%20DATA/LIVE%20DATA%202.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/LIVE%20DATA/LIVE%20DATA%202.png",
+      "alt": "LIVE DATA",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/LIVE%20DATA/LIVE%20DATA%203.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/LIVE%20DATA/LIVE%20DATA%203.png",
+      "alt": "LIVE DATA",
+      "type": "image",
+      "source": "existing"
+    }
+  ],
+  "descriptions": {
+    "en": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included."
+    },
+    "pl": {
+      "title": "Live Data",
+      "short": "Parametry pojazdu na żywo przez kompatybilne OBD/ELM327.",
+      "html": "<p>Obserwuj wybrane parametry ECU i pojazdu w czasie rzeczywistym na telefonie z Androidem. Live Data wykorzystuje czytelny samochodowy kokpit i kompatybilne połączenie OBD/ELM327.</p><p><strong>Bez reklam. Bez subskrypcji.</strong> Jednorazowy zakup, a kolejne aktualizacje ARVION są wliczone.</p>",
+      "full": "Obserwuj wybrane parametry ECU i pojazdu w czasie rzeczywistym na telefonie z Androidem. Live Data wykorzystuje czytelny samochodowy kokpit i kompatybilne połączenie OBD/ELM327. Bez reklam. Bez subskrypcji. Jednorazowy zakup, a kolejne aktualizacje ARVION są wliczone."
+    },
+    "de": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "fr": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "es": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "it": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "pt-br": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "ja": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "ko": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "zh-cn": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "tr": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "id": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "ru": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "uk": {
+      "title": "Live Data",
+      "short": "Real-time vehicle parameters through compatible OBD/ELM327.",
+      "html": "<p>View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "View selected ECU and vehicle parameters in real time on your Android phone. Live Data is designed around a clear automotive dashboard and a compatible OBD/ELM327 connection. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    }
+  },
+  "store": "",
+  "status": "soon",
+  "privacy": "",
+  "folders": [
+    64
+  ],
+  "cover": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/7b8292a3181661-thumb.webp",
+  "coverFull": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/live-data-obd/7b8292a3181661.webp",
+  "images": 10,
+  "videos": 0
+}

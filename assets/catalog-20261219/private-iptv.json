@@ -1,0 +1,345 @@
+{
+  "id": "private-iptv",
+  "name": "PRIVATE IPTV",
+  "kind": "apps",
+  "platforms": [
+    "phone",
+    "watch"
+  ],
+  "aliases": [
+    "private-iptv"
+  ],
+  "gallery": [
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/377254aa034068.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/377254aa034068-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/fb835258729ea6.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/fb835258729ea6-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/fbb8aa00fdbec5.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/fbb8aa00fdbec5-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/1b7a952015b572.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/1b7a952015b572-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/78e183b94d73fd.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/78e183b94d73fd-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/73028bad62597a.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/73028bad62597a-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/10d49d6ffcdefe.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/10d49d6ffcdefe-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/b29380b36dd92d.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/b29380b36dd92d-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/826789d3cdc58c.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/826789d3cdc58c-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/732bd18a8ab44a.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/732bd18a8ab44a-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/a711530e1dc0be.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/a711530e1dc0be-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/2040fb2391c168.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/2040fb2391c168-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/df134556690670.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/df134556690670-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/e3c73a9f0fb279.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/e3c73a9f0fb279-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/dbedc78923a001.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/dbedc78923a001-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/20747cbdd9bd83.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/20747cbdd9bd83-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/latest-site-upload/DO%20STRONY%20INTERNETOWEJ/IP%20TV/IP%20TV%201.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/3453257283c582-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/latest-site-upload/DO%20STRONY%20INTERNETOWEJ/IP%20TV/IP%20TV%202.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/10d417446280a8-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/latest-site-upload/DO%20STRONY%20INTERNETOWEJ/IP%20TV/IP%20TV%203.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/9b2cb7ba66f891-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/latest-site-upload/DO%20STRONY%20INTERNETOWEJ/IP%20TV/IP%20TV%204.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/b77080454ee0be-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/latest-site-upload/DO%20STRONY%20INTERNETOWEJ/IP%20TV/IP%20TV%205.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/e3426b2558d102-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/af50cd97049472.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/af50cd97049472-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/e6e945ac4b7b42.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/e6e945ac4b7b42-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/d6e5b2c722eed1.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/d6e5b2c722eed1-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/e7334127b3d4b6.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/e7334127b3d4b6-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/d664a055758ec0.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/d664a055758ec0-thumb.webp",
+      "alt": "PRIVATE IPTV",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    }
+  ],
+  "descriptions": {
+    "en": {
+      "title": "PRIVATE IPTV - M3U Player",
+      "short": "Play your own M3U/M3U8 playlists with EPG on phone, Android TV and Wear OS watch",
+      "full": "PRIVATE IPTV is a modern IPTV player for Android phones and tablets, Android TV, and Wear OS smartwatches. The app lets you use your own IPTV sources in a simple, clear, and convenient interface.\n\nAdd your own M3U or M3U8 playlist from a file or URL, connect compatible Xtream Codes sources, configure EPG/XMLTV, and watch your channels on your phone, tablet, Android TV, or Wear OS watch.\n\nPRIVATE IPTV does not provide TV channels, IPTV playlists, subscriptions, or any multimedia content. Users add their own sources and are responsible for having the necessary rights to access and use them.\n\nMain features:\n- support for M3U and M3U8 IPTV playlists\n- add playlists from file or URL\n- support for compatible Xtream Codes sources\n- EPG / XMLTV electronic program guide\n- convenient channel categories\n- favorite channels list\n- quick channel search\n- fast playback and channel switching\n- fullscreen viewing\n- player controls that hide automatically\n- current and next program information\n- support for phone, tablet, Android TV, and Wear OS watch\n- TV-friendly interface and watch-friendly navigation\n- remembers settings and recent choices\n- option to send your own playlist from phone to watch\n- support for different IPTV stream formats and sources\n\nNo ads. No subscriptions.\n\nPRIVATE IPTV is designed for users who want a simple IPTV player for their own legally obtained sources. The app focuses on convenient M3U/M3U8 playback, EPG support, and comfortable IPTV use on Android TV, phone, tablet, and Wear OS watch.\n\nThe app does not sell television access, does not provide channel lists, and does not operate its own IPTV service. Users are responsible for the sources they add and for having the required rights or permissions.\n\nPRIVATE IPTV - Your sources. Your screens. Your control.",
+      "html": "<p>PRIVATE IPTV is a modern IPTV player for Android phones and tablets, Android TV, and Wear OS smartwatches. The app lets you use your own IPTV sources in a simple, clear, and convenient interface.</p><p>Add your own M3U or M3U8 playlist from a file or URL, connect compatible Xtream Codes sources, configure EPG/XMLTV, and watch your channels on your phone, tablet, Android TV, or Wear OS watch.</p><p>PRIVATE IPTV does not provide TV channels, IPTV playlists, subscriptions, or any multimedia content. Users add their own sources and are responsible for having the necessary rights to access and use them.</p><p>Main features:<br>- support for M3U and M3U8 IPTV playlists<br>- add playlists from file or URL<br>- support for compatible Xtream Codes sources<br>- EPG / XMLTV electronic program guide<br>- convenient channel categories<br>- favorite channels list<br>- quick channel search<br>- fast playback and channel switching<br>- fullscreen viewing<br>- player controls that hide automatically<br>- current and next program information<br>- support for phone, tablet, Android TV, and Wear OS watch<br>- TV-friendly interface and watch-friendly navigation<br>- remembers settings and recent choices<br>- option to send your own playlist from phone to watch<br>- support for different IPTV stream formats and sources</p><p>No ads. No subscriptions.</p><p>PRIVATE IPTV is designed for users who want a simple IPTV player for their own legally obtained sources. The app focuses on convenient M3U/M3U8 playback, EPG support, and comfortable IPTV use on Android TV, phone, tablet, and Wear OS watch.</p><p>The app does not sell television access, does not provide channel lists, and does not operate its own IPTV service. Users are responsible for the sources they add and for having the required rights or permissions.</p><p>PRIVATE IPTV - Your sources. Your screens. Your control.</p>"
+    },
+    "pl": {
+      "title": "PRIVATE IPTV - Odtwarzacz M3U",
+      "short": "Odtwarzaj własne listy M3U/M3U8 z EPG na telefonie, Android TV i zegarku Wear OS",
+      "full": "PRIVATE IPTV to nowoczesny odtwarzacz IPTV dla telefonów i tabletów z Androidem, Android TV oraz zegarków Wear OS. Aplikacja pozwala korzystać z własnych źródeł IPTV w prostym, przejrzystym i wygodnym interfejsie.\n\nDodaj własną playlistę M3U lub M3U8 z pliku albo adresu URL, podłącz zgodne źródła Xtream Codes, skonfiguruj EPG/XMLTV i oglądaj swoje kanały na telefonie, tablecie, Android TV lub zegarku Wear OS.\n\nPRIVATE IPTV nie udostępnia kanałów telewizyjnych, playlist IPTV, subskrypcji ani treści multimedialnych. Użytkownik sam dodaje własne źródła i odpowiada za posiadanie odpowiednich praw do dostępu oraz korzystania z nich.\n\nNajważniejsze funkcje:\n- obsługa playlist IPTV M3U i M3U8\n- dodawanie playlist z pliku lub adresu URL\n- obsługa źródeł zgodnych z Xtream Codes\n- EPG / XMLTV - elektroniczny przewodnik po programach\n- wygodne kategorie kanałów\n- lista ulubionych kanałów\n- szybkie wyszukiwanie kanałów\n- szybkie odtwarzanie i przełączanie kanałów\n- odtwarzanie pełnoekranowe\n- automatyczne ukrywanie elementów sterowania odtwarzaczem\n- informacje o bieżącym i następnym programie\n- obsługa telefonu, tabletu, Android TV i zegarka Wear OS\n- interfejs wygodny do obsługi pilotem i czytelny na zegarku\n- zapamiętywanie ustawień i ostatnich wyborów\n- możliwość wysłania własnej playlisty z telefonu na zegarek\n- obsługa różnych formatów i źródeł strumieni IPTV\n\nBez reklam. Bez subskrypcji.\n\nPRIVATE IPTV jest przeznaczony dla osób, które chcą prostego odtwarzacza IPTV do własnych, legalnie uzyskanych źródeł. Aplikacja skupia się na wygodnym odtwarzaniu list M3U/M3U8, obsłudze EPG i korzystaniu z IPTV na Android TV, telefonie, tablecie oraz zegarku Wear OS.\n\nAplikacja nie sprzedaje dostępu do telewizji, nie dostarcza list kanałów i nie prowadzi własnej usługi IPTV. Użytkownik odpowiada za dodawane źródła oraz za posiadanie wymaganych praw lub zezwoleń do korzystania z nich.\n\nPRIVATE IPTV - Twoje źródła. Twoje ekrany. Twoja kontrola.",
+      "html": "<p>PRIVATE IPTV to nowoczesny odtwarzacz IPTV dla telefonów i tabletów z Androidem, Android TV oraz zegarków Wear OS. Aplikacja pozwala korzystać z własnych źródeł IPTV w prostym, przejrzystym i wygodnym interfejsie.</p><p>Dodaj własną playlistę M3U lub M3U8 z pliku albo adresu URL, podłącz zgodne źródła Xtream Codes, skonfiguruj EPG/XMLTV i oglądaj swoje kanały na telefonie, tablecie, Android TV lub zegarku Wear OS.</p><p>PRIVATE IPTV nie udostępnia kanałów telewizyjnych, playlist IPTV, subskrypcji ani treści multimedialnych. Użytkownik sam dodaje własne źródła i odpowiada za posiadanie odpowiednich praw do dostępu oraz korzystania z nich.</p><p>Najważniejsze funkcje:<br>- obsługa playlist IPTV M3U i M3U8<br>- dodawanie playlist z pliku lub adresu URL<br>- obsługa źródeł zgodnych z Xtream Codes<br>- EPG / XMLTV - elektroniczny przewodnik po programach<br>- wygodne kategorie kanałów<br>- lista ulubionych kanałów<br>- szybkie wyszukiwanie kanałów<br>- szybkie odtwarzanie i przełączanie kanałów<br>- odtwarzanie pełnoekranowe<br>- automatyczne ukrywanie elementów sterowania odtwarzaczem<br>- informacje o bieżącym i następnym programie<br>- obsługa telefonu, tabletu, Android TV i zegarka Wear OS<br>- interfejs wygodny do obsługi pilotem i czytelny na zegarku<br>- zapamiętywanie ustawień i ostatnich wyborów<br>- możliwość wysłania własnej playlisty z telefonu na zegarek<br>- obsługa różnych formatów i źródeł strumieni IPTV</p><p>Bez reklam. Bez subskrypcji.</p><p>PRIVATE IPTV jest przeznaczony dla osób, które chcą prostego odtwarzacza IPTV do własnych, legalnie uzyskanych źródeł. Aplikacja skupia się na wygodnym odtwarzaniu list M3U/M3U8, obsłudze EPG i korzystaniu z IPTV na Android TV, telefonie, tablecie oraz zegarku Wear OS.</p><p>Aplikacja nie sprzedaje dostępu do telewizji, nie dostarcza list kanałów i nie prowadzi własnej usługi IPTV. Użytkownik odpowiada za dodawane źródła oraz za posiadanie wymaganych praw lub zezwoleń do korzystania z nich.</p><p>PRIVATE IPTV - Twoje źródła. Twoje ekrany. Twoja kontrola.</p>"
+    },
+    "de": {
+      "title": "PRIVATE IPTV - M3U Player",
+      "short": "Spiele deine eigenen M3U/M3U8-Playlists mit EPG auf Handy, Android TV und Wear OS Uhr ab",
+      "full": "PRIVATE IPTV ist ein moderner IPTV-Player für Android-Smartphones und -Tablets, Android TV und Wear OS Smartwatches. Die App ermöglicht die Nutzung eigener IPTV-Quellen in einer einfachen, übersichtlichen und komfortablen Oberfläche.\n\nFüge deine eigene M3U- oder M3U8-Playlist aus einer Datei oder per URL hinzu, verbinde kompatible Xtream Codes-Quellen, richte EPG/XMLTV ein und sieh deine Kanäle auf dem Smartphone, Tablet, Android TV oder der Wear OS Uhr.\n\nPRIVATE IPTV stellt keine TV-Kanäle, IPTV-Playlists, Abonnements oder Multimedia-Inhalte bereit. Nutzer fügen ihre eigenen Quellen hinzu und sind selbst dafür verantwortlich, die erforderlichen Rechte für Zugriff und Nutzung zu besitzen.\n\nWichtigste Funktionen:\n- Unterstützung für M3U- und M3U8-IPTV-Playlists\n- Hinzufügen von Playlists aus Datei oder URL\n- Unterstützung kompatibler Xtream Codes-Quellen\n- EPG / XMLTV elektronischer Programmführer\n- praktische Kanalkategorien\n- Favoritenliste\n- schnelle Kanalsuche\n- schnelle Wiedergabe und Kanalwechsel\n- Vollbildwiedergabe\n- automatisch ausblendbare Player-Steuerung\n- Informationen zur aktuellen und nächsten Sendung\n- Unterstützung für Smartphone, Tablet, Android TV und Wear OS Uhr\n- TV-freundliche Oberfläche und uhrfreundliche Navigation\n- speichert Einstellungen und letzte Auswahl\n- Möglichkeit, eigene Playlist vom Smartphone an die Uhr zu senden\n- Unterstützung verschiedener IPTV-Streamformate und Quellen\n\nKeine Werbung. Keine Abonnements.\n\nPRIVATE IPTV ist für Nutzer gedacht, die einen einfachen IPTV-Player für eigene, rechtmäßig erhaltene Quellen suchen. Die App konzentriert sich auf komfortable M3U/M3U8-Wiedergabe, EPG-Unterstützung und bequeme Nutzung auf Android TV, Smartphone, Tablet und Wear OS Uhr.\n\nDie App verkauft keinen Fernsehzugang, liefert keine Kanallisten und betreibt keinen eigenen IPTV-Dienst. Nutzer sind für die hinzugefügten Quellen und für die erforderlichen Rechte oder Genehmigungen verantwortlich.\n\nPRIVATE IPTV - Deine Quellen. Deine Bildschirme. Deine Kontrolle.",
+      "html": "<p>PRIVATE IPTV ist ein moderner IPTV-Player für Android-Smartphones und -Tablets, Android TV und Wear OS Smartwatches. Die App ermöglicht die Nutzung eigener IPTV-Quellen in einer einfachen, übersichtlichen und komfortablen Oberfläche.</p><p>Füge deine eigene M3U- oder M3U8-Playlist aus einer Datei oder per URL hinzu, verbinde kompatible Xtream Codes-Quellen, richte EPG/XMLTV ein und sieh deine Kanäle auf dem Smartphone, Tablet, Android TV oder der Wear OS Uhr.</p><p>PRIVATE IPTV stellt keine TV-Kanäle, IPTV-Playlists, Abonnements oder Multimedia-Inhalte bereit. Nutzer fügen ihre eigenen Quellen hinzu und sind selbst dafür verantwortlich, die erforderlichen Rechte für Zugriff und Nutzung zu besitzen.</p><p>Wichtigste Funktionen:<br>- Unterstützung für M3U- und M3U8-IPTV-Playlists<br>- Hinzufügen von Playlists aus Datei oder URL<br>- Unterstützung kompatibler Xtream Codes-Quellen<br>- EPG / XMLTV elektronischer Programmführer<br>- praktische Kanalkategorien<br>- Favoritenliste<br>- schnelle Kanalsuche<br>- schnelle Wiedergabe und Kanalwechsel<br>- Vollbildwiedergabe<br>- automatisch ausblendbare Player-Steuerung<br>- Informationen zur aktuellen und nächsten Sendung<br>- Unterstützung für Smartphone, Tablet, Android TV und Wear OS Uhr<br>- TV-freundliche Oberfläche und uhrfreundliche Navigation<br>- speichert Einstellungen und letzte Auswahl<br>- Möglichkeit, eigene Playlist vom Smartphone an die Uhr zu senden<br>- Unterstützung verschiedener IPTV-Streamformate und Quellen</p><p>Keine Werbung. Keine Abonnements.</p><p>PRIVATE IPTV ist für Nutzer gedacht, die einen einfachen IPTV-Player für eigene, rechtmäßig erhaltene Quellen suchen. Die App konzentriert sich auf komfortable M3U/M3U8-Wiedergabe, EPG-Unterstützung und bequeme Nutzung auf Android TV, Smartphone, Tablet und Wear OS Uhr.</p><p>Die App verkauft keinen Fernsehzugang, liefert keine Kanallisten und betreibt keinen eigenen IPTV-Dienst. Nutzer sind für die hinzugefügten Quellen und für die erforderlichen Rechte oder Genehmigungen verantwortlich.</p><p>PRIVATE IPTV - Deine Quellen. Deine Bildschirme. Deine Kontrolle.</p>"
+    },
+    "fr": {
+      "title": "PRIVATE IPTV",
+      "short": "Nom de l'application\nPRIVATE IPTV - Lecteur M3U\n\nBrève description\nLisez vos playlists M3U/M3U8 avec EPG sur téléphone, Android TV et montre Wear OS\n\n",
+      "full": "Nom de l'application\nPRIVATE IPTV - Lecteur M3U\n\nBrève description\nLisez vos playlists M3U/M3U8 avec EPG sur téléphone, Android TV et montre Wear OS\n\nDescription complète\nPRIVATE IPTV est un lecteur IPTV moderne pour téléphones et tablettes Android, Android TV et montres connectées Wear OS. L'application vous permet d'utiliser vos propres sources IPTV dans une interface simple, claire et pratique.\n\nAjoutez votre propre playlist M3U ou M3U8 à partir d'un fichier ou d'une URL, connectez des sources Xtream Codes compatibles, configurez l'EPG/XMLTV et regardez vos chaînes sur votre téléphone, tablette, Android TV ou montre Wear OS.\n\nPRIVATE IPTV ne fournit pas de chaînes TV, de playlists IPTV, d'abonnements ni de contenu multimédia. L'utilisateur ajoute ses propres sources et est responsable de disposer des droits nécessaires pour y accéder et les utiliser.\n\nFonctions principales :\n- prise en charge des playlists IPTV M3U et M3U8\n- ajout de playlists à partir d'un fichier ou d'une URL\n- prise en charge des sources compatibles Xtream Codes\n- guide électronique des programmes EPG / XMLTV\n- catégories de chaînes pratiques\n- liste des favoris\n- recherche rapide des chaînes\n- lecture rapide et changement de chaîne rapide\n- affichage plein écran\n- commandes du lecteur qui se masquent automatiquement\n- informations sur le programme en cours et suivant\n- prise en charge du téléphone, de la tablette, d'Android TV et de la montre Wear OS\n- interface adaptée à la TV et navigation adaptée à la montre\n- mémorisation des paramètres et des derniers choix\n- possibilité d'envoyer votre playlist du téléphone vers la montre\n- prise en charge de différents formats et sources de flux IPTV\n\nSans publicité. Sans abonnement.\n\nPRIVATE IPTV est conçu pour les utilisateurs qui veulent un lecteur IPTV simple pour leurs propres sources obtenues légalement. L'application met l'accent sur la lecture pratique des playlists M3U/M3U8, la prise en charge de l'EPG et une utilisation confortable sur Android TV, téléphone, tablette et montre Wear OS.\n\nL'application ne vend pas d'accès à la télévision, ne fournit pas de listes de chaînes et n'exploite pas son propre service IPTV. L'utilisateur est responsable des sources ajoutées et de la possession des droits ou autorisations nécessaires.\n\nPRIVATE IPTV - Vos sources. Vos écrans. Votre contrôle.",
+      "html": "<p>Nom de l&#x27;application<br>PRIVATE IPTV - Lecteur M3U</p><p>Brève description<br>Lisez vos playlists M3U/M3U8 avec EPG sur téléphone, Android TV et montre Wear OS</p><p>Description complète<br>PRIVATE IPTV est un lecteur IPTV moderne pour téléphones et tablettes Android, Android TV et montres connectées Wear OS. L&#x27;application vous permet d&#x27;utiliser vos propres sources IPTV dans une interface simple, claire et pratique.</p><p>Ajoutez votre propre playlist M3U ou M3U8 à partir d&#x27;un fichier ou d&#x27;une URL, connectez des sources Xtream Codes compatibles, configurez l&#x27;EPG/XMLTV et regardez vos chaînes sur votre téléphone, tablette, Android TV ou montre Wear OS.</p><p>PRIVATE IPTV ne fournit pas de chaînes TV, de playlists IPTV, d&#x27;abonnements ni de contenu multimédia. L&#x27;utilisateur ajoute ses propres sources et est responsable de disposer des droits nécessaires pour y accéder et les utiliser.</p><p>Fonctions principales :<br>- prise en charge des playlists IPTV M3U et M3U8<br>- ajout de playlists à partir d&#x27;un fichier ou d&#x27;une URL<br>- prise en charge des sources compatibles Xtream Codes<br>- guide électronique des programmes EPG / XMLTV<br>- catégories de chaînes pratiques<br>- liste des favoris<br>- recherche rapide des chaînes<br>- lecture rapide et changement de chaîne rapide<br>- affichage plein écran<br>- commandes du lecteur qui se masquent automatiquement<br>- informations sur le programme en cours et suivant<br>- prise en charge du téléphone, de la tablette, d&#x27;Android TV et de la montre Wear OS<br>- interface adaptée à la TV et navigation adaptée à la montre<br>- mémorisation des paramètres et des derniers choix<br>- possibilité d&#x27;envoyer votre playlist du téléphone vers la montre<br>- prise en charge de différents formats et sources de flux IPTV</p><p>Sans publicité. Sans abonnement.</p><p>PRIVATE IPTV est conçu pour les utilisateurs qui veulent un lecteur IPTV simple pour leurs propres sources obtenues légalement. L&#x27;application met l&#x27;accent sur la lecture pratique des playlists M3U/M3U8, la prise en charge de l&#x27;EPG et une utilisation confortable sur Android TV, téléphone, tablette et montre Wear OS.</p><p>L&#x27;application ne vend pas d&#x27;accès à la télévision, ne fournit pas de listes de chaînes et n&#x27;exploite pas son propre service IPTV. L&#x27;utilisateur est responsable des sources ajoutées et de la possession des droits ou autorisations nécessaires.</p><p>PRIVATE IPTV - Vos sources. Vos écrans. Votre contrôle.</p>"
+    },
+    "es": {
+      "title": "PRIVATE IPTV - Reproductor M3U",
+      "short": "Reproduce tus listas M3U/M3U8 con EPG en teléfono, Android TV y reloj Wear OS",
+      "full": "PRIVATE IPTV es un reproductor IPTV moderno para teléfonos y tabletas Android, Android TV y relojes inteligentes Wear OS. La aplicación te permite usar tus propias fuentes IPTV en una interfaz sencilla, clara y cómoda.\n\nAñade tu propia lista M3U o M3U8 desde un archivo o una URL, conecta fuentes compatibles con Xtream Codes, configura EPG/XMLTV y mira tus canales en tu teléfono, tableta, Android TV o reloj Wear OS.\n\nPRIVATE IPTV no proporciona canales de TV, listas IPTV, suscripciones ni contenido multimedia. El usuario añade sus propias fuentes y es responsable de disponer de los derechos necesarios para acceder a ellas y utilizarlas.\n\nFunciones principales:\n- compatibilidad con listas IPTV M3U y M3U8\n- añadir listas desde archivo o URL\n- compatibilidad con fuentes compatibles con Xtream Codes\n- guía electrónica de programas EPG / XMLTV\n- categorías de canales prácticas\n- lista de canales favoritos\n- búsqueda rápida de canales\n- reproducción rápida y cambio rápido de canales\n- visualización a pantalla completa\n- controles del reproductor que se ocultan automáticamente\n- información del programa actual y siguiente\n- compatibilidad con teléfono, tableta, Android TV y reloj Wear OS\n- interfaz cómoda para TV y navegación adaptada al reloj\n- recuerda ajustes y últimas selecciones\n- opción para enviar tu lista del teléfono al reloj\n- compatibilidad con diferentes formatos y fuentes de streaming IPTV\n\nSin anuncios. Sin suscripciones.\n\nPRIVATE IPTV está pensado para usuarios que quieren un reproductor IPTV sencillo para sus propias fuentes obtenidas legalmente. La aplicación se centra en la reproducción cómoda de listas M3U/M3U8, la compatibilidad con EPG y el uso confortable en Android TV, teléfono, tableta y reloj Wear OS.\n\nLa aplicación no vende acceso a televisión, no proporciona listas de canales y no opera su propio servicio IPTV. El usuario es responsable de las fuentes añadidas y de disponer de los derechos o permisos necesarios.\n\nPRIVATE IPTV - Tus fuentes. Tus pantallas. Tu control.",
+      "html": "<p>PRIVATE IPTV es un reproductor IPTV moderno para teléfonos y tabletas Android, Android TV y relojes inteligentes Wear OS. La aplicación te permite usar tus propias fuentes IPTV en una interfaz sencilla, clara y cómoda.</p><p>Añade tu propia lista M3U o M3U8 desde un archivo o una URL, conecta fuentes compatibles con Xtream Codes, configura EPG/XMLTV y mira tus canales en tu teléfono, tableta, Android TV o reloj Wear OS.</p><p>PRIVATE IPTV no proporciona canales de TV, listas IPTV, suscripciones ni contenido multimedia. El usuario añade sus propias fuentes y es responsable de disponer de los derechos necesarios para acceder a ellas y utilizarlas.</p><p>Funciones principales:<br>- compatibilidad con listas IPTV M3U y M3U8<br>- añadir listas desde archivo o URL<br>- compatibilidad con fuentes compatibles con Xtream Codes<br>- guía electrónica de programas EPG / XMLTV<br>- categorías de canales prácticas<br>- lista de canales favoritos<br>- búsqueda rápida de canales<br>- reproducción rápida y cambio rápido de canales<br>- visualización a pantalla completa<br>- controles del reproductor que se ocultan automáticamente<br>- información del programa actual y siguiente<br>- compatibilidad con teléfono, tableta, Android TV y reloj Wear OS<br>- interfaz cómoda para TV y navegación adaptada al reloj<br>- recuerda ajustes y últimas selecciones<br>- opción para enviar tu lista del teléfono al reloj<br>- compatibilidad con diferentes formatos y fuentes de streaming IPTV</p><p>Sin anuncios. Sin suscripciones.</p><p>PRIVATE IPTV está pensado para usuarios que quieren un reproductor IPTV sencillo para sus propias fuentes obtenidas legalmente. La aplicación se centra en la reproducción cómoda de listas M3U/M3U8, la compatibilidad con EPG y el uso confortable en Android TV, teléfono, tableta y reloj Wear OS.</p><p>La aplicación no vende acceso a televisión, no proporciona listas de canales y no opera su propio servicio IPTV. El usuario es responsable de las fuentes añadidas y de disponer de los derechos o permisos necesarios.</p><p>PRIVATE IPTV - Tus fuentes. Tus pantallas. Tu control.</p>"
+    },
+    "it": {
+      "title": "PRIVATE IPTV - Lettore M3U",
+      "short": "Riproduci le tue playlist M3U/M3U8 con EPG su telefono, Android TV e orologio Wear OS",
+      "full": "PRIVATE IPTV è un lettore IPTV moderno per telefoni e tablet Android, Android TV e smartwatch Wear OS. L'app ti consente di usare le tue fonti IPTV in un'interfaccia semplice, chiara e comoda.\n\nAggiungi la tua playlist M3U o M3U8 da file o URL, collega fonti compatibili con Xtream Codes, configura EPG/XMLTV e guarda i tuoi canali su telefono, tablet, Android TV o orologio Wear OS.\n\nPRIVATE IPTV non fornisce canali TV, playlist IPTV, abbonamenti o contenuti multimediali. L'utente aggiunge le proprie fonti ed è responsabile di avere i diritti necessari per accedervi e utilizzarle.\n\nFunzioni principali:\n- supporto per playlist IPTV M3U e M3U8\n- aggiunta di playlist da file o URL\n- supporto per fonti compatibili con Xtream Codes\n- guida elettronica ai programmi EPG / XMLTV\n- pratiche categorie di canali\n- lista dei preferiti\n- ricerca rapida dei canali\n- riproduzione rapida e cambio canale veloce\n- visualizzazione a schermo intero\n- controlli del player che si nascondono automaticamente\n- informazioni sul programma attuale e successivo\n- supporto per telefono, tablet, Android TV e orologio Wear OS\n- interfaccia comoda per la TV e navigazione adatta all'orologio\n- memorizza impostazioni e ultime scelte\n- possibilità di inviare la playlist dal telefono all'orologio\n- supporto per diversi formati e fonti di streaming IPTV\n\nNiente pubblicità. Nessun abbonamento.\n\nPRIVATE IPTV è pensato per utenti che desiderano un lettore IPTV semplice per le proprie fonti ottenute legalmente. L'app si concentra sulla riproduzione comoda delle playlist M3U/M3U8, sul supporto EPG e sull'uso confortevole su Android TV, telefono, tablet e orologio Wear OS.\n\nL'app non vende accesso alla televisione, non fornisce liste di canali e non gestisce un proprio servizio IPTV. L'utente è responsabile delle fonti aggiunte e del possesso dei diritti o permessi necessari.\n\nPRIVATE IPTV - Le tue fonti. I tuoi schermi. Il tuo controllo.",
+      "html": "<p>PRIVATE IPTV è un lettore IPTV moderno per telefoni e tablet Android, Android TV e smartwatch Wear OS. L&#x27;app ti consente di usare le tue fonti IPTV in un&#x27;interfaccia semplice, chiara e comoda.</p><p>Aggiungi la tua playlist M3U o M3U8 da file o URL, collega fonti compatibili con Xtream Codes, configura EPG/XMLTV e guarda i tuoi canali su telefono, tablet, Android TV o orologio Wear OS.</p><p>PRIVATE IPTV non fornisce canali TV, playlist IPTV, abbonamenti o contenuti multimediali. L&#x27;utente aggiunge le proprie fonti ed è responsabile di avere i diritti necessari per accedervi e utilizzarle.</p><p>Funzioni principali:<br>- supporto per playlist IPTV M3U e M3U8<br>- aggiunta di playlist da file o URL<br>- supporto per fonti compatibili con Xtream Codes<br>- guida elettronica ai programmi EPG / XMLTV<br>- pratiche categorie di canali<br>- lista dei preferiti<br>- ricerca rapida dei canali<br>- riproduzione rapida e cambio canale veloce<br>- visualizzazione a schermo intero<br>- controlli del player che si nascondono automaticamente<br>- informazioni sul programma attuale e successivo<br>- supporto per telefono, tablet, Android TV e orologio Wear OS<br>- interfaccia comoda per la TV e navigazione adatta all&#x27;orologio<br>- memorizza impostazioni e ultime scelte<br>- possibilità di inviare la playlist dal telefono all&#x27;orologio<br>- supporto per diversi formati e fonti di streaming IPTV</p><p>Niente pubblicità. Nessun abbonamento.</p><p>PRIVATE IPTV è pensato per utenti che desiderano un lettore IPTV semplice per le proprie fonti ottenute legalmente. L&#x27;app si concentra sulla riproduzione comoda delle playlist M3U/M3U8, sul supporto EPG e sull&#x27;uso confortevole su Android TV, telefono, tablet e orologio Wear OS.</p><p>L&#x27;app non vende accesso alla televisione, non fornisce liste di canali e non gestisce un proprio servizio IPTV. L&#x27;utente è responsabile delle fonti aggiunte e del possesso dei diritti o permessi necessari.</p><p>PRIVATE IPTV - Le tue fonti. I tuoi schermi. Il tuo controllo.</p>"
+    },
+    "pt-br": {
+      "title": "PRIVATE IPTV - Player M3U",
+      "short": "Reproduza suas listas M3U/M3U8 com EPG no celular, Android TV e relógio Wear OS",
+      "full": "PRIVATE IPTV é um player IPTV moderno para celulares e tablets Android, Android TV e relógios inteligentes Wear OS. O aplicativo permite usar suas próprias fontes IPTV em uma interface simples, clara e prática.\n\nAdicione sua própria playlist M3U ou M3U8 a partir de um arquivo ou URL, conecte fontes compatíveis com Xtream Codes, configure EPG/XMLTV e assista aos seus canais no celular, tablet, Android TV ou relógio Wear OS.\n\nPRIVATE IPTV não fornece canais de TV, playlists IPTV, assinaturas nem conteúdo multimídia. O usuário adiciona suas próprias fontes e é responsável por possuir os direitos necessários para acessá-las e utilizá-las.\n\nPrincipais recursos:\n- suporte a playlists IPTV M3U e M3U8\n- adicionar playlists por arquivo ou URL\n- suporte a fontes compatíveis com Xtream Codes\n- guia eletrônico de programação EPG / XMLTV\n- categorias práticas de canais\n- lista de favoritos\n- busca rápida de canais\n- reprodução rápida e troca rápida de canais\n- visualização em tela cheia\n- controles do player que se ocultam automaticamente\n- informações sobre o programa atual e o próximo\n- suporte para celular, tablet, Android TV e relógio Wear OS\n- interface amigável para TV e navegação adaptada ao relógio\n- memoriza configurações e últimas escolhas\n- opção para enviar sua playlist do celular para o relógio\n- suporte a diferentes formatos e fontes de streaming IPTV\n\nSem anúncios. Sem assinaturas.\n\nPRIVATE IPTV foi criado para usuários que desejam um player IPTV simples para suas próprias fontes obtidas legalmente. O aplicativo foca na reprodução prática de playlists M3U/M3U8, suporte a EPG e uso confortável no Android TV, celular, tablet e relógio Wear OS.\n\nO aplicativo não vende acesso à TV, não fornece listas de canais e não opera seu próprio serviço IPTV. O usuário é responsável pelas fontes adicionadas e por possuir os direitos ou permissões necessários.\n\nPRIVATE IPTV - Suas fontes. Suas telas. Seu controle.",
+      "html": "<p>PRIVATE IPTV é um player IPTV moderno para celulares e tablets Android, Android TV e relógios inteligentes Wear OS. O aplicativo permite usar suas próprias fontes IPTV em uma interface simples, clara e prática.</p><p>Adicione sua própria playlist M3U ou M3U8 a partir de um arquivo ou URL, conecte fontes compatíveis com Xtream Codes, configure EPG/XMLTV e assista aos seus canais no celular, tablet, Android TV ou relógio Wear OS.</p><p>PRIVATE IPTV não fornece canais de TV, playlists IPTV, assinaturas nem conteúdo multimídia. O usuário adiciona suas próprias fontes e é responsável por possuir os direitos necessários para acessá-las e utilizá-las.</p><p>Principais recursos:<br>- suporte a playlists IPTV M3U e M3U8<br>- adicionar playlists por arquivo ou URL<br>- suporte a fontes compatíveis com Xtream Codes<br>- guia eletrônico de programação EPG / XMLTV<br>- categorias práticas de canais<br>- lista de favoritos<br>- busca rápida de canais<br>- reprodução rápida e troca rápida de canais<br>- visualização em tela cheia<br>- controles do player que se ocultam automaticamente<br>- informações sobre o programa atual e o próximo<br>- suporte para celular, tablet, Android TV e relógio Wear OS<br>- interface amigável para TV e navegação adaptada ao relógio<br>- memoriza configurações e últimas escolhas<br>- opção para enviar sua playlist do celular para o relógio<br>- suporte a diferentes formatos e fontes de streaming IPTV</p><p>Sem anúncios. Sem assinaturas.</p><p>PRIVATE IPTV foi criado para usuários que desejam um player IPTV simples para suas próprias fontes obtidas legalmente. O aplicativo foca na reprodução prática de playlists M3U/M3U8, suporte a EPG e uso confortável no Android TV, celular, tablet e relógio Wear OS.</p><p>O aplicativo não vende acesso à TV, não fornece listas de canais e não opera seu próprio serviço IPTV. O usuário é responsável pelas fontes adicionadas e por possuir os direitos ou permissões necessários.</p><p>PRIVATE IPTV - Suas fontes. Suas telas. Seu controle.</p>"
+    },
+    "ja": {
+      "title": "PRIVATE IPTV - M3Uプレーヤー",
+      "short": "電話、Android TV、Wear OS ウォッチでEPG対応のM3U/M3U8を再生",
+      "full": "PRIVATE IPTV は、Android スマートフォンとタブレット、Android TV、Wear OS スマートウォッチ向けの最新 IPTV プレーヤーです。シンプルで見やすく使いやすいインターフェースで、自分の IPTV ソースを利用できます。\n\nファイルまたは URL から自分の M3U / M3U8 プレイリストを追加し、互換性のある Xtream Codes ソースを接続し、EPG/XMLTV を設定して、スマートフォン、タブレット、Android TV、または Wear OS ウォッチでチャンネルを視聴できます。\n\nPRIVATE IPTV は、テレビチャンネル、IPTV プレイリスト、サブスクリプション、またはマルチメディアコンテンツを提供しません。ユーザーは自分のソースを追加し、それらにアクセスして利用するために必要な権利を持つ責任があります。\n\n主な機能:\n- M3U / M3U8 IPTV プレイリストに対応\n- ファイルまたは URL からプレイリストを追加\n- 互換性のある Xtream Codes ソースに対応\n- EPG / XMLTV 電子番組表\n- 使いやすいチャンネルカテゴリ\n- お気に入りチャンネル一覧\n- チャンネルのクイック検索\n- 高速再生と高速チャンネル切り替え\n- 全画面表示\n- 自動的に非表示になるプレーヤーコントロール\n- 現在と次の番組情報\n- スマートフォン、タブレット、Android TV、Wear OS ウォッチに対応\n- TV 向けの使いやすい UI とウォッチ向けの操作性\n- 設定と最近の選択を記憶\n- スマートフォンからウォッチへ自分のプレイリストを送信可能\n- さまざまな IPTV ストリーム形式とソースに対応\n\n広告なし。サブスクリプションなし。\n\nPRIVATE IPTV は、合法的に取得した自分のソース用のシンプルな IPTV プレーヤーを求めるユーザー向けに設計されています。M3U/M3U8 の快適な再生、EPG 対応、そして Android TV、スマートフォン、タブレット、Wear OS ウォッチでの使いやすさに重点を置いています。\n\nこのアプリはテレビ視聴権を販売せず、チャンネルリストを提供せず、独自の IPTV サービスも運営していません。追加したソースと、それを利用するために必要な権利または許可についてはユーザー自身の責任となります。\n\nPRIVATE IPTV - あなたのソース。あなたの画面。あなたのコントロール。",
+      "html": "<p>PRIVATE IPTV は、Android スマートフォンとタブレット、Android TV、Wear OS スマートウォッチ向けの最新 IPTV プレーヤーです。シンプルで見やすく使いやすいインターフェースで、自分の IPTV ソースを利用できます。</p><p>ファイルまたは URL から自分の M3U / M3U8 プレイリストを追加し、互換性のある Xtream Codes ソースを接続し、EPG/XMLTV を設定して、スマートフォン、タブレット、Android TV、または Wear OS ウォッチでチャンネルを視聴できます。</p><p>PRIVATE IPTV は、テレビチャンネル、IPTV プレイリスト、サブスクリプション、またはマルチメディアコンテンツを提供しません。ユーザーは自分のソースを追加し、それらにアクセスして利用するために必要な権利を持つ責任があります。</p><p>主な機能:<br>- M3U / M3U8 IPTV プレイリストに対応<br>- ファイルまたは URL からプレイリストを追加<br>- 互換性のある Xtream Codes ソースに対応<br>- EPG / XMLTV 電子番組表<br>- 使いやすいチャンネルカテゴリ<br>- お気に入りチャンネル一覧<br>- チャンネルのクイック検索<br>- 高速再生と高速チャンネル切り替え<br>- 全画面表示<br>- 自動的に非表示になるプレーヤーコントロール<br>- 現在と次の番組情報<br>- スマートフォン、タブレット、Android TV、Wear OS ウォッチに対応<br>- TV 向けの使いやすい UI とウォッチ向けの操作性<br>- 設定と最近の選択を記憶<br>- スマートフォンからウォッチへ自分のプレイリストを送信可能<br>- さまざまな IPTV ストリーム形式とソースに対応</p><p>広告なし。サブスクリプションなし。</p><p>PRIVATE IPTV は、合法的に取得した自分のソース用のシンプルな IPTV プレーヤーを求めるユーザー向けに設計されています。M3U/M3U8 の快適な再生、EPG 対応、そして Android TV、スマートフォン、タブレット、Wear OS ウォッチでの使いやすさに重点を置いています。</p><p>このアプリはテレビ視聴権を販売せず、チャンネルリストを提供せず、独自の IPTV サービスも運営していません。追加したソースと、それを利用するために必要な権利または許可についてはユーザー自身の責任となります。</p><p>PRIVATE IPTV - あなたのソース。あなたの画面。あなたのコントロール。</p>"
+    },
+    "ko": {
+      "title": "PRIVATE IPTV - M3U 플레이어",
+      "short": "휴대폰, Android TV, Wear OS 시계에서 EPG 지원 M3U/M3U8 재생",
+      "full": "PRIVATE IPTV는 Android 휴대폰과 태블릿, Android TV, Wear OS 스마트워치를 위한 최신 IPTV 플레이어입니다. 간단하고 깔끔하며 편리한 인터페이스에서 사용자의 IPTV 소스를 사용할 수 있습니다.\n\n파일 또는 URL에서 나만의 M3U 또는 M3U8 재생목록을 추가하고, 호환되는 Xtream Codes 소스를 연결하고, EPG/XMLTV를 설정한 뒤 휴대폰, 태블릿, Android TV 또는 Wear OS 시계에서 채널을 시청하세요.\n\nPRIVATE IPTV는 TV 채널, IPTV 재생목록, 구독 또는 멀티미디어 콘텐츠를 제공하지 않습니다. 사용자는 자신의 소스를 직접 추가하며, 해당 소스에 접근하고 사용할 권리에 대한 책임을 집니다.\n\n주요 기능:\n- M3U 및 M3U8 IPTV 재생목록 지원\n- 파일 또는 URL에서 재생목록 추가\n- 호환되는 Xtream Codes 소스 지원\n- EPG / XMLTV 전자 프로그램 가이드\n- 편리한 채널 카테고리\n- 즐겨찾기 채널 목록\n- 빠른 채널 검색\n- 빠른 재생 및 채널 전환\n- 전체 화면 보기\n- 자동으로 숨겨지는 플레이어 컨트롤\n- 현재 및 다음 프로그램 정보\n- 휴대폰, 태블릿, Android TV 및 Wear OS 시계 지원\n- TV 친화적 인터페이스와 시계에 맞춘 탐색\n- 설정 및 최근 선택 항목 기억\n- 휴대폰에서 시계로 재생목록 전송 가능\n- 다양한 IPTV 스트림 형식 및 소스 지원\n\n광고 없음. 구독 없음.\n\nPRIVATE IPTV는 합법적으로 확보한 자신의 소스를 위한 간단한 IPTV 플레이어를 원하는 사용자를 위해 설계되었습니다. 이 앱은 편리한 M3U/M3U8 재생, EPG 지원, 그리고 Android TV, 휴대폰, 태블릿, Wear OS 시계에서의 편안한 사용에 중점을 둡니다.\n\n이 앱은 TV 시청 권한을 판매하지 않으며, 채널 목록을 제공하지 않고, 자체 IPTV 서비스를 운영하지도 않습니다. 추가한 소스와 필요한 권한 또는 허가에 대한 책임은 사용자에게 있습니다.\n\nPRIVATE IPTV - 내 소스. 내 화면. 내 제어.",
+      "html": "<p>PRIVATE IPTV는 Android 휴대폰과 태블릿, Android TV, Wear OS 스마트워치를 위한 최신 IPTV 플레이어입니다. 간단하고 깔끔하며 편리한 인터페이스에서 사용자의 IPTV 소스를 사용할 수 있습니다.</p><p>파일 또는 URL에서 나만의 M3U 또는 M3U8 재생목록을 추가하고, 호환되는 Xtream Codes 소스를 연결하고, EPG/XMLTV를 설정한 뒤 휴대폰, 태블릿, Android TV 또는 Wear OS 시계에서 채널을 시청하세요.</p><p>PRIVATE IPTV는 TV 채널, IPTV 재생목록, 구독 또는 멀티미디어 콘텐츠를 제공하지 않습니다. 사용자는 자신의 소스를 직접 추가하며, 해당 소스에 접근하고 사용할 권리에 대한 책임을 집니다.</p><p>주요 기능:<br>- M3U 및 M3U8 IPTV 재생목록 지원<br>- 파일 또는 URL에서 재생목록 추가<br>- 호환되는 Xtream Codes 소스 지원<br>- EPG / XMLTV 전자 프로그램 가이드<br>- 편리한 채널 카테고리<br>- 즐겨찾기 채널 목록<br>- 빠른 채널 검색<br>- 빠른 재생 및 채널 전환<br>- 전체 화면 보기<br>- 자동으로 숨겨지는 플레이어 컨트롤<br>- 현재 및 다음 프로그램 정보<br>- 휴대폰, 태블릿, Android TV 및 Wear OS 시계 지원<br>- TV 친화적 인터페이스와 시계에 맞춘 탐색<br>- 설정 및 최근 선택 항목 기억<br>- 휴대폰에서 시계로 재생목록 전송 가능<br>- 다양한 IPTV 스트림 형식 및 소스 지원</p><p>광고 없음. 구독 없음.</p><p>PRIVATE IPTV는 합법적으로 확보한 자신의 소스를 위한 간단한 IPTV 플레이어를 원하는 사용자를 위해 설계되었습니다. 이 앱은 편리한 M3U/M3U8 재생, EPG 지원, 그리고 Android TV, 휴대폰, 태블릿, Wear OS 시계에서의 편안한 사용에 중점을 둡니다.</p><p>이 앱은 TV 시청 권한을 판매하지 않으며, 채널 목록을 제공하지 않고, 자체 IPTV 서비스를 운영하지도 않습니다. 추가한 소스와 필요한 권한 또는 허가에 대한 책임은 사용자에게 있습니다.</p><p>PRIVATE IPTV - 내 소스. 내 화면. 내 제어.</p>"
+    },
+    "zh-cn": {
+      "title": "PRIVATE IPTV - M3U 播放器",
+      "short": "在手机、Android TV 和 Wear OS 手表上播放支持 EPG 的 M3U/M3U8 列表",
+      "full": "PRIVATE IPTV 是一款面向 Android 手机和平板、Android TV 以及 Wear OS 智能手表的现代 IPTV 播放器。应用通过简洁、清晰且易用的界面，让你使用自己的 IPTV 来源。\n\n你可以从文件或 URL 添加自己的 M3U 或 M3U8 播放列表，连接兼容的 Xtream Codes 来源，配置 EPG/XMLTV，并在手机、平板、Android TV 或 Wear OS 手表上观看频道。\n\nPRIVATE IPTV 不提供电视频道、IPTV 播放列表、订阅或任何多媒体内容。用户自行添加来源，并负责确保自己拥有访问和使用这些来源所需的权利。\n\n主要功能：\n- 支持 M3U 和 M3U8 IPTV 播放列表\n- 从文件或 URL 添加播放列表\n- 支持兼容的 Xtream Codes 来源\n- EPG / XMLTV 电子节目指南\n- 便捷的频道分类\n- 收藏频道列表\n- 快速搜索频道\n- 快速播放与频道切换\n- 全屏观看\n- 播放器控件可自动隐藏\n- 当前节目和下一个节目信息\n- 支持手机、平板、Android TV 和 Wear OS 手表\n- 适合电视的界面和适合手表的导航\n- 记住设置和最近选择\n- 可将自己的播放列表从手机发送到手表\n- 支持不同的 IPTV 流格式和来源\n\n无广告。无订阅。\n\nPRIVATE IPTV 适合希望为自己合法获取的来源使用简单 IPTV 播放器的用户。该应用专注于便捷的 M3U/M3U8 播放、EPG 支持，以及在 Android TV、手机、平板和 Wear OS 手表上的舒适使用体验。\n\n该应用不出售电视访问权限、不提供频道列表，也不运营自己的 IPTV 服务。用户需对自己添加的来源以及所需的权利或许可负责。\n\nPRIVATE IPTV - 你的来源。你的屏幕。你的控制。",
+      "html": "<p>PRIVATE IPTV 是一款面向 Android 手机和平板、Android TV 以及 Wear OS 智能手表的现代 IPTV 播放器。应用通过简洁、清晰且易用的界面，让你使用自己的 IPTV 来源。</p><p>你可以从文件或 URL 添加自己的 M3U 或 M3U8 播放列表，连接兼容的 Xtream Codes 来源，配置 EPG/XMLTV，并在手机、平板、Android TV 或 Wear OS 手表上观看频道。</p><p>PRIVATE IPTV 不提供电视频道、IPTV 播放列表、订阅或任何多媒体内容。用户自行添加来源，并负责确保自己拥有访问和使用这些来源所需的权利。</p><p>主要功能：<br>- 支持 M3U 和 M3U8 IPTV 播放列表<br>- 从文件或 URL 添加播放列表<br>- 支持兼容的 Xtream Codes 来源<br>- EPG / XMLTV 电子节目指南<br>- 便捷的频道分类<br>- 收藏频道列表<br>- 快速搜索频道<br>- 快速播放与频道切换<br>- 全屏观看<br>- 播放器控件可自动隐藏<br>- 当前节目和下一个节目信息<br>- 支持手机、平板、Android TV 和 Wear OS 手表<br>- 适合电视的界面和适合手表的导航<br>- 记住设置和最近选择<br>- 可将自己的播放列表从手机发送到手表<br>- 支持不同的 IPTV 流格式和来源</p><p>无广告。无订阅。</p><p>PRIVATE IPTV 适合希望为自己合法获取的来源使用简单 IPTV 播放器的用户。该应用专注于便捷的 M3U/M3U8 播放、EPG 支持，以及在 Android TV、手机、平板和 Wear OS 手表上的舒适使用体验。</p><p>该应用不出售电视访问权限、不提供频道列表，也不运营自己的 IPTV 服务。用户需对自己添加的来源以及所需的权利或许可负责。</p><p>PRIVATE IPTV - 你的来源。你的屏幕。你的控制。</p>"
+    },
+    "tr": {
+      "title": "PRIVATE IPTV - M3U Oynatıcı",
+      "short": "Kendi M3U/M3U8 listelerinizi EPG ile telefonda, Android TV'de ve Wear OS saatte oynatın",
+      "full": "PRIVATE IPTV, Android telefonlar ve tabletler, Android TV ve Wear OS akıllı saatler için modern bir IPTV oynatıcıdır. Uygulama, kendi IPTV kaynaklarınızı basit, net ve kullanışlı bir arayüzde kullanmanızı sağlar.\n\nKendi M3U veya M3U8 oynatma listenizi dosyadan ya da URL'den ekleyin, uyumlu Xtream Codes kaynaklarını bağlayın, EPG/XMLTV yapılandırın ve kanallarınızı telefonunuzda, tabletinizde, Android TV'de veya Wear OS saatinizde izleyin.\n\nPRIVATE IPTV TV kanalları, IPTV listeleri, abonelikler veya multimedya içerikleri sağlamaz. Kullanıcı kendi kaynaklarını ekler ve bunlara erişmek ve kullanmak için gerekli haklara sahip olmaktan sorumludur.\n\nBaşlıca özellikler:\n- M3U ve M3U8 IPTV oynatma listesi desteği\n- dosyadan veya URL'den oynatma listesi ekleme\n- uyumlu Xtream Codes kaynakları desteği\n- EPG / XMLTV elektronik program rehberi\n- kullanışlı kanal kategorileri\n- favori kanallar listesi\n- hızlı kanal arama\n- hızlı oynatma ve kanal değiştirme\n- tam ekran görüntüleme\n- otomatik gizlenen oynatıcı kontrolleri\n- mevcut ve sonraki program bilgileri\n- telefon, tablet, Android TV ve Wear OS saat desteği\n- TV dostu arayüz ve saate uygun gezinme\n- ayarları ve son seçimleri hatırlama\n- kendi oynatma listenizi telefondan saate gönderme seçeneği\n- farklı IPTV akış formatları ve kaynakları desteği\n\nReklam yok. Abonelik yok.\n\nPRIVATE IPTV, yasal olarak edinilmiş kendi kaynakları için basit bir IPTV oynatıcı isteyen kullanıcılar için tasarlanmıştır. Uygulama; rahat M3U/M3U8 oynatma, EPG desteği ve Android TV, telefon, tablet ile Wear OS saatte konforlu kullanıma odaklanır.\n\nUygulama televizyon erişimi satmaz, kanal listeleri sağlamaz ve kendi IPTV hizmetini işletmez. Eklenen kaynaklardan ve gerekli hak veya izinlerden kullanıcı sorumludur.\n\nPRIVATE IPTV - Kaynaklarınız. Ekranlarınız. Kontrol sizde.",
+      "html": "<p>PRIVATE IPTV, Android telefonlar ve tabletler, Android TV ve Wear OS akıllı saatler için modern bir IPTV oynatıcıdır. Uygulama, kendi IPTV kaynaklarınızı basit, net ve kullanışlı bir arayüzde kullanmanızı sağlar.</p><p>Kendi M3U veya M3U8 oynatma listenizi dosyadan ya da URL&#x27;den ekleyin, uyumlu Xtream Codes kaynaklarını bağlayın, EPG/XMLTV yapılandırın ve kanallarınızı telefonunuzda, tabletinizde, Android TV&#x27;de veya Wear OS saatinizde izleyin.</p><p>PRIVATE IPTV TV kanalları, IPTV listeleri, abonelikler veya multimedya içerikleri sağlamaz. Kullanıcı kendi kaynaklarını ekler ve bunlara erişmek ve kullanmak için gerekli haklara sahip olmaktan sorumludur.</p><p>Başlıca özellikler:<br>- M3U ve M3U8 IPTV oynatma listesi desteği<br>- dosyadan veya URL&#x27;den oynatma listesi ekleme<br>- uyumlu Xtream Codes kaynakları desteği<br>- EPG / XMLTV elektronik program rehberi<br>- kullanışlı kanal kategorileri<br>- favori kanallar listesi<br>- hızlı kanal arama<br>- hızlı oynatma ve kanal değiştirme<br>- tam ekran görüntüleme<br>- otomatik gizlenen oynatıcı kontrolleri<br>- mevcut ve sonraki program bilgileri<br>- telefon, tablet, Android TV ve Wear OS saat desteği<br>- TV dostu arayüz ve saate uygun gezinme<br>- ayarları ve son seçimleri hatırlama<br>- kendi oynatma listenizi telefondan saate gönderme seçeneği<br>- farklı IPTV akış formatları ve kaynakları desteği</p><p>Reklam yok. Abonelik yok.</p><p>PRIVATE IPTV, yasal olarak edinilmiş kendi kaynakları için basit bir IPTV oynatıcı isteyen kullanıcılar için tasarlanmıştır. Uygulama; rahat M3U/M3U8 oynatma, EPG desteği ve Android TV, telefon, tablet ile Wear OS saatte konforlu kullanıma odaklanır.</p><p>Uygulama televizyon erişimi satmaz, kanal listeleri sağlamaz ve kendi IPTV hizmetini işletmez. Eklenen kaynaklardan ve gerekli hak veya izinlerden kullanıcı sorumludur.</p><p>PRIVATE IPTV - Kaynaklarınız. Ekranlarınız. Kontrol sizde.</p>"
+    },
+    "id": {
+      "title": "PRIVATE IPTV - Pemutar M3U",
+      "short": "Putar playlist M3U/M3U8 Anda dengan EPG di ponsel, Android TV, dan jam Wear OS",
+      "full": "PRIVATE IPTV adalah pemutar IPTV modern untuk ponsel dan tablet Android, Android TV, dan smartwatch Wear OS. Aplikasi ini memungkinkan Anda menggunakan sumber IPTV Anda sendiri dalam antarmuka yang sederhana, jelas, dan nyaman.\n\nTambahkan playlist M3U atau M3U8 Anda sendiri dari file atau URL, hubungkan sumber Xtream Codes yang kompatibel, atur EPG/XMLTV, lalu tonton saluran Anda di ponsel, tablet, Android TV, atau jam Wear OS.\n\nPRIVATE IPTV tidak menyediakan saluran TV, playlist IPTV, langganan, atau konten multimedia apa pun. Pengguna menambahkan sumber mereka sendiri dan bertanggung jawab untuk memiliki hak yang diperlukan guna mengakses dan menggunakannya.\n\nFitur utama:\n- dukungan untuk playlist IPTV M3U dan M3U8\n- menambahkan playlist dari file atau URL\n- dukungan untuk sumber Xtream Codes yang kompatibel\n- panduan program elektronik EPG / XMLTV\n- kategori saluran yang praktis\n- daftar saluran favorit\n- pencarian saluran cepat\n- pemutaran cepat dan perpindahan saluran cepat\n- tampilan layar penuh\n- kontrol pemutar yang otomatis tersembunyi\n- informasi program saat ini dan berikutnya\n- dukungan untuk ponsel, tablet, Android TV, dan jam Wear OS\n- antarmuka ramah TV dan navigasi yang cocok untuk jam\n- mengingat pengaturan dan pilihan terakhir\n- opsi untuk mengirim playlist Anda dari ponsel ke jam\n- dukungan untuk berbagai format dan sumber streaming IPTV\n\nTanpa iklan. Tanpa langganan.\n\nPRIVATE IPTV dirancang untuk pengguna yang menginginkan pemutar IPTV sederhana untuk sumber mereka sendiri yang diperoleh secara legal. Aplikasi ini berfokus pada pemutaran M3U/M3U8 yang nyaman, dukungan EPG, dan penggunaan yang nyaman di Android TV, ponsel, tablet, dan jam Wear OS.\n\nAplikasi ini tidak menjual akses televisi, tidak menyediakan daftar saluran, dan tidak mengoperasikan layanan IPTV sendiri. Pengguna bertanggung jawab atas sumber yang mereka tambahkan serta hak atau izin yang diperlukan.\n\nPRIVATE IPTV - Sumber Anda. Layar Anda. Kendali Anda.",
+      "html": "<p>PRIVATE IPTV adalah pemutar IPTV modern untuk ponsel dan tablet Android, Android TV, dan smartwatch Wear OS. Aplikasi ini memungkinkan Anda menggunakan sumber IPTV Anda sendiri dalam antarmuka yang sederhana, jelas, dan nyaman.</p><p>Tambahkan playlist M3U atau M3U8 Anda sendiri dari file atau URL, hubungkan sumber Xtream Codes yang kompatibel, atur EPG/XMLTV, lalu tonton saluran Anda di ponsel, tablet, Android TV, atau jam Wear OS.</p><p>PRIVATE IPTV tidak menyediakan saluran TV, playlist IPTV, langganan, atau konten multimedia apa pun. Pengguna menambahkan sumber mereka sendiri dan bertanggung jawab untuk memiliki hak yang diperlukan guna mengakses dan menggunakannya.</p><p>Fitur utama:<br>- dukungan untuk playlist IPTV M3U dan M3U8<br>- menambahkan playlist dari file atau URL<br>- dukungan untuk sumber Xtream Codes yang kompatibel<br>- panduan program elektronik EPG / XMLTV<br>- kategori saluran yang praktis<br>- daftar saluran favorit<br>- pencarian saluran cepat<br>- pemutaran cepat dan perpindahan saluran cepat<br>- tampilan layar penuh<br>- kontrol pemutar yang otomatis tersembunyi<br>- informasi program saat ini dan berikutnya<br>- dukungan untuk ponsel, tablet, Android TV, dan jam Wear OS<br>- antarmuka ramah TV dan navigasi yang cocok untuk jam<br>- mengingat pengaturan dan pilihan terakhir<br>- opsi untuk mengirim playlist Anda dari ponsel ke jam<br>- dukungan untuk berbagai format dan sumber streaming IPTV</p><p>Tanpa iklan. Tanpa langganan.</p><p>PRIVATE IPTV dirancang untuk pengguna yang menginginkan pemutar IPTV sederhana untuk sumber mereka sendiri yang diperoleh secara legal. Aplikasi ini berfokus pada pemutaran M3U/M3U8 yang nyaman, dukungan EPG, dan penggunaan yang nyaman di Android TV, ponsel, tablet, dan jam Wear OS.</p><p>Aplikasi ini tidak menjual akses televisi, tidak menyediakan daftar saluran, dan tidak mengoperasikan layanan IPTV sendiri. Pengguna bertanggung jawab atas sumber yang mereka tambahkan serta hak atau izin yang diperlukan.</p><p>PRIVATE IPTV - Sumber Anda. Layar Anda. Kendali Anda.</p>"
+    },
+    "ru": {
+      "title": "PRIVATE IPTV - M3U плеер",
+      "short": "Смотрите свои плейлисты M3U/M3U8 с EPG на телефоне, Android TV и часах Wear OS",
+      "full": "PRIVATE IPTV — это современный IPTV-плеер для Android-смартфонов и планшетов, Android TV и смарт-часов Wear OS. Приложение позволяет использовать собственные IPTV-источники в простом, понятном и удобном интерфейсе.\n\nДобавьте собственный плейлист M3U или M3U8 из файла или по URL, подключите совместимые источники Xtream Codes, настройте EPG/XMLTV и смотрите свои каналы на телефоне, планшете, Android TV или часах Wear OS.\n\nPRIVATE IPTV не предоставляет телеканалы, IPTV-плейлисты, подписки или мультимедийный контент. Пользователь самостоятельно добавляет свои источники и несёт ответственность за наличие необходимых прав на доступ и использование.\n\nОсновные функции:\n- поддержка IPTV-плейлистов M3U и M3U8\n- добавление плейлистов из файла или по URL\n- поддержка совместимых источников Xtream Codes\n- электронная программа передач EPG / XMLTV\n- удобные категории каналов\n- список избранных каналов\n- быстрый поиск каналов\n- быстрое воспроизведение и переключение каналов\n- полноэкранный просмотр\n- автоматическое скрытие элементов управления плеером\n- информация о текущей и следующей программе\n- поддержка телефона, планшета, Android TV и часов Wear OS\n- интерфейс, удобный для ТВ, и навигация, удобная для часов\n- запоминает настройки и последние выборы\n- возможность отправить собственный плейлист с телефона на часы\n- поддержка разных форматов и источников IPTV-потоков\n\nБез рекламы. Без подписок.\n\nPRIVATE IPTV предназначен для пользователей, которым нужен простой IPTV-плеер для собственных легально полученных источников. Приложение ориентировано на удобное воспроизведение M3U/M3U8, поддержку EPG и комфортное использование на Android TV, телефоне, планшете и часах Wear OS.\n\nПриложение не продаёт доступ к телевидению, не предоставляет списки каналов и не управляет собственной IPTV-службой. Пользователь несёт ответственность за добавленные источники и наличие необходимых прав или разрешений.\n\nPRIVATE IPTV - Ваши источники. Ваши экраны. Ваш контроль.",
+      "html": "<p>PRIVATE IPTV — это современный IPTV-плеер для Android-смартфонов и планшетов, Android TV и смарт-часов Wear OS. Приложение позволяет использовать собственные IPTV-источники в простом, понятном и удобном интерфейсе.</p><p>Добавьте собственный плейлист M3U или M3U8 из файла или по URL, подключите совместимые источники Xtream Codes, настройте EPG/XMLTV и смотрите свои каналы на телефоне, планшете, Android TV или часах Wear OS.</p><p>PRIVATE IPTV не предоставляет телеканалы, IPTV-плейлисты, подписки или мультимедийный контент. Пользователь самостоятельно добавляет свои источники и несёт ответственность за наличие необходимых прав на доступ и использование.</p><p>Основные функции:<br>- поддержка IPTV-плейлистов M3U и M3U8<br>- добавление плейлистов из файла или по URL<br>- поддержка совместимых источников Xtream Codes<br>- электронная программа передач EPG / XMLTV<br>- удобные категории каналов<br>- список избранных каналов<br>- быстрый поиск каналов<br>- быстрое воспроизведение и переключение каналов<br>- полноэкранный просмотр<br>- автоматическое скрытие элементов управления плеером<br>- информация о текущей и следующей программе<br>- поддержка телефона, планшета, Android TV и часов Wear OS<br>- интерфейс, удобный для ТВ, и навигация, удобная для часов<br>- запоминает настройки и последние выборы<br>- возможность отправить собственный плейлист с телефона на часы<br>- поддержка разных форматов и источников IPTV-потоков</p><p>Без рекламы. Без подписок.</p><p>PRIVATE IPTV предназначен для пользователей, которым нужен простой IPTV-плеер для собственных легально полученных источников. Приложение ориентировано на удобное воспроизведение M3U/M3U8, поддержку EPG и комфортное использование на Android TV, телефоне, планшете и часах Wear OS.</p><p>Приложение не продаёт доступ к телевидению, не предоставляет списки каналов и не управляет собственной IPTV-службой. Пользователь несёт ответственность за добавленные источники и наличие необходимых прав или разрешений.</p><p>PRIVATE IPTV - Ваши источники. Ваши экраны. Ваш контроль.</p>"
+    },
+    "uk": {
+      "title": "PRIVATE IPTV - M3U плеєр",
+      "short": "Відтворюйте свої плейлисти M3U/M3U8 з EPG на телефоні, Android TV та годиннику Wear OS",
+      "full": "PRIVATE IPTV — це сучасний IPTV-плеєр для Android-смартфонів і планшетів, Android TV та смарт-годинників Wear OS. Застосунок дозволяє використовувати власні IPTV-джерела в простому, зрозумілому та зручному інтерфейсі.\n\nДодайте власний плейлист M3U або M3U8 з файлу чи за URL, підключіть сумісні джерела Xtream Codes, налаштуйте EPG/XMLTV і дивіться свої канали на телефоні, планшеті, Android TV або годиннику Wear OS.\n\nPRIVATE IPTV не надає телеканали, IPTV-плейлисти, підписки чи мультимедійний контент. Користувач сам додає свої джерела та відповідає за наявність необхідних прав для доступу та використання.\n\nОсновні функції:\n- підтримка IPTV-плейлистів M3U та M3U8\n- додавання плейлистів з файлу або за URL\n- підтримка сумісних джерел Xtream Codes\n- електронний телегід EPG / XMLTV\n- зручні категорії каналів\n- список улюблених каналів\n- швидкий пошук каналів\n- швидке відтворення та перемикання каналів\n- повноекранний перегляд\n- автоматичне приховування елементів керування плеєром\n- інформація про поточну та наступну програму\n- підтримка телефона, планшета, Android TV та годинника Wear OS\n- інтерфейс, зручний для TV, і навігація, зручна для годинника\n- запам'ятовує налаштування та останні вибори\n- можливість надіслати власний плейлист з телефона на годинник\n- підтримка різних форматів і джерел IPTV-потоків\n\nБез реклами. Без підписок.\n\nPRIVATE IPTV створено для користувачів, яким потрібен простий IPTV-плеєр для власних, легально отриманих джерел. Застосунок зосереджується на зручному відтворенні M3U/M3U8, підтримці EPG та комфортному використанні на Android TV, телефоні, планшеті та годиннику Wear OS.\n\nЗастосунок не продає доступ до телебачення, не надає списки каналів і не керує власною IPTV-службою. Користувач відповідає за додані джерела та за наявність необхідних прав або дозволів.\n\nPRIVATE IPTV - Ваші джерела. Ваші екрани. Ваш контроль.",
+      "html": "<p>PRIVATE IPTV — це сучасний IPTV-плеєр для Android-смартфонів і планшетів, Android TV та смарт-годинників Wear OS. Застосунок дозволяє використовувати власні IPTV-джерела в простому, зрозумілому та зручному інтерфейсі.</p><p>Додайте власний плейлист M3U або M3U8 з файлу чи за URL, підключіть сумісні джерела Xtream Codes, налаштуйте EPG/XMLTV і дивіться свої канали на телефоні, планшеті, Android TV або годиннику Wear OS.</p><p>PRIVATE IPTV не надає телеканали, IPTV-плейлисти, підписки чи мультимедійний контент. Користувач сам додає свої джерела та відповідає за наявність необхідних прав для доступу та використання.</p><p>Основні функції:<br>- підтримка IPTV-плейлистів M3U та M3U8<br>- додавання плейлистів з файлу або за URL<br>- підтримка сумісних джерел Xtream Codes<br>- електронний телегід EPG / XMLTV<br>- зручні категорії каналів<br>- список улюблених каналів<br>- швидкий пошук каналів<br>- швидке відтворення та перемикання каналів<br>- повноекранний перегляд<br>- автоматичне приховування елементів керування плеєром<br>- інформація про поточну та наступну програму<br>- підтримка телефона, планшета, Android TV та годинника Wear OS<br>- інтерфейс, зручний для TV, і навігація, зручна для годинника<br>- запам&#x27;ятовує налаштування та останні вибори<br>- можливість надіслати власний плейлист з телефона на годинник<br>- підтримка різних форматів і джерел IPTV-потоків</p><p>Без реклами. Без підписок.</p><p>PRIVATE IPTV створено для користувачів, яким потрібен простий IPTV-плеєр для власних, легально отриманих джерел. Застосунок зосереджується на зручному відтворенні M3U/M3U8, підтримці EPG та комфортному використанні на Android TV, телефоні, планшеті та годиннику Wear OS.</p><p>Застосунок не продає доступ до телебачення, не надає списки каналів і не керує власною IPTV-службою. Користувач відповідає за додані джерела та за наявність необхідних прав або дозволів.</p><p>PRIVATE IPTV - Ваші джерела. Ваші екрани. Ваш контроль.</p>"
+    }
+  },
+  "store": "https://play.google.com/store/apps/details?id=pl.privateiptv.app",
+  "status": "available",
+  "privacy": "",
+  "folders": [
+    32,
+    68
+  ],
+  "cover": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/377254aa034068-thumb.webp",
+  "coverFull": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/private-iptv/377254aa034068.webp",
+  "images": 26,
+  "videos": 0
+}

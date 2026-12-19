@@ -1,0 +1,292 @@
+{
+  "id": "rc-naval-warfare-3d",
+  "name": "RC NAVAL WARFARE 3D",
+  "kind": "games",
+  "platforms": [
+    "phone",
+    "watch"
+  ],
+  "aliases": [
+    "rc-naval-warfare-3d",
+    "rc-naval-warfare-3d-watch"
+  ],
+  "gallery": [
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-01.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/curated-cover.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-20.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/977ed790e0d797-thumb.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "width": 384,
+      "height": 384,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/9f172c33a1c6fd.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/9f172c33a1c6fd-thumb.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "width": 384,
+      "height": 384,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/dbf1213445f322.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/dbf1213445f322-thumb.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "width": 384,
+      "height": 384,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/f50635b7d866b1.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/f50635b7d866b1-thumb.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "width": 384,
+      "height": 384,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-19.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/2eb41911e07a07-thumb.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "width": 384,
+      "height": 384,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-02.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-02.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-03.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-03.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-04.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-04.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-05.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-05.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-06.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-06.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-07.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-07.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-08.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-08.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-09.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-09.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-10.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-10.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-11.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-11.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-12.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-12.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-13.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-13.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-14.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-14.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-15.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-15.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-16.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-16.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-17.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-17.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-18.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-18.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/0e4c694f299970.mp4",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/0e4c694f299970-poster.webp",
+      "alt": "RC NAVAL WARFARE 3D",
+      "type": "video",
+      "width": 720,
+      "height": 840,
+      "duration": 120.0,
+      "source": "supplied"
+    }
+  ],
+  "descriptions": {
+    "de": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "3D-Seeschlachten mit RC-Schiffen und U-Booten. Offline auf Android und Wear OS.",
+      "full": "Mach das Schwimmbecken zur Arena für Seeschlachten. Steuere Zerstörer, Schlachtschiffe und U-Boote zwischen Bojen und schwimmendem Zubehör. Jedes Schiff besitzt eine eigene Lebensanzeige. Schäden an Antrieb, Ruder und Waffen verändern den Kampf. Nutze Deckung, halte Abstand und achte auf die Nachladeanzeige.\n\nEntdecke 10 große Becken mit Vulkan, Berghindernissen, Nachtstadion und tiefem U-Boot-Revier. Wähle aus 60 Einheiten: 36 Überwasserschiffen und 24 U-Booten. Drei Schwierigkeitsstufen bieten einen sanften Einstieg und zusätzliche Herausforderungen. Auf der Uhr spielst du mit einem Finger; Leben und Nachladen erscheinen am Bildschirmrand.\n\nKommandiere RC-Schiffsmodelle in großen Beckenarenen. Wähle ein Überwasserschiff oder U-Boot, steuere den Antrieb, wähle Waffen und kämpfe gegen KI-Gegner. Eigenständig auf Wear OS und Android, auch offline spielbar.\n\n60 Einheiten • 10 Arenen • 3 Schwierigkeitsstufen\n\nModus:\n• Schnelles Gefecht\n• Flottenschlacht\n• U-Boot-Jagd\n• Torpedoangriff\n• Überleben\n• Basisverteidigung\n• Kampagne\n• Freies Spiel\n\nBewaffnung: Kanone, Maschinenkanone, Rakete, Torpedo, Mine, Wasserbombe, Nahverteidigung, Spezialwaffe.\n\n60 Minuten ab Installation, auch bei geschlossener App.\n\nEin Finger: Kurs und Fahrt am Stick einstellen. Loslassen hält die Fahrt. Mitte tippen stoppt.\nFEUER tippen schaltet Dauerfeuer um. Von unten wischen öffnet weitere Optionen.\n\nEinstellungen: Sprache, Schwierigkeit, FPS-Limit, Musik, Ton.",
+      "html": "<p>Mach das Schwimmbecken zur Arena für Seeschlachten. Steuere Zerstörer, Schlachtschiffe und U-Boote zwischen Bojen und schwimmendem Zubehör. Jedes Schiff besitzt eine eigene Lebensanzeige. Schäden an Antrieb, Ruder und Waffen verändern den Kampf. Nutze Deckung, halte Abstand und achte auf die Nachladeanzeige.</p><p>Entdecke 10 große Becken mit Vulkan, Berghindernissen, Nachtstadion und tiefem U-Boot-Revier. Wähle aus 60 Einheiten: 36 Überwasserschiffen und 24 U-Booten. Drei Schwierigkeitsstufen bieten einen sanften Einstieg und zusätzliche Herausforderungen. Auf der Uhr spielst du mit einem Finger; Leben und Nachladen erscheinen am Bildschirmrand.</p><p>Kommandiere RC-Schiffsmodelle in großen Beckenarenen. Wähle ein Überwasserschiff oder U-Boot, steuere den Antrieb, wähle Waffen und kämpfe gegen KI-Gegner. Eigenständig auf Wear OS und Android, auch offline spielbar.</p><p>60 Einheiten • 10 Arenen • 3 Schwierigkeitsstufen</p><p>Modus:<br>• Schnelles Gefecht<br>• Flottenschlacht<br>• U-Boot-Jagd<br>• Torpedoangriff<br>• Überleben<br>• Basisverteidigung<br>• Kampagne<br>• Freies Spiel</p><p>Bewaffnung: Kanone, Maschinenkanone, Rakete, Torpedo, Mine, Wasserbombe, Nahverteidigung, Spezialwaffe.</p><p>60 Minuten ab Installation, auch bei geschlossener App.</p><p>Ein Finger: Kurs und Fahrt am Stick einstellen. Loslassen hält die Fahrt. Mitte tippen stoppt.<br>FEUER tippen schaltet Dauerfeuer um. Von unten wischen öffnet weitere Optionen.</p><p>Einstellungen: Sprache, Schwierigkeit, FPS-Limit, Musik, Ton.</p>"
+    },
+    "en": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "3D naval battles with RC ships and submarines. Offline on Android and Wear OS.",
+      "full": "Turn a swimming pool into a naval combat arena. Command a destroyer, battleship or submarine among buoys and floating pool equipment. Every vessel has its own HP bar. Damage to propulsion, rudder and weapons affects the fight, so use cover, choose your distance and watch the reload gauge.\n\nExplore 10 large pools, from a volcanic arena and mountain obstacles to a night stadium and a deep submarine hunting ground. Choose from 60 vessels: 36 surface ships and 24 submarines. Three difficulty levels let you start gently or seek a greater challenge. On your watch, play with one finger and check health and reload around the screen edge.\n\nCommand RC ship models in battles across large pool arenas. Choose a surface ship or submarine, control propulsion, select weapons and fight AI opponents. Play independently on Wear OS or an Android phone, including offline.\n\n60 vessels • 10 arenas • 3 difficulty levels\n\nMode:\n• Quick battle\n• Fleet battle\n• Submarine hunt\n• Torpedo strike\n• Survival\n• Base defense\n• Campaign\n• Free play\n\nWeapons: Cannon, Autocannon, Missile, Torpedo, Mine, Depth charge, Close defense, Special weapon.\n\n60 minutes from installation, including while closed.\n\nOne finger: steer and set speed with the stick. Release to keep moving. Tap the center to stop.\nTap FIRE to toggle automatic fire. Swipe up from the bottom for other controls.\n\nSettings: Language, Difficulty, FPS limit, Music, Sound.",
+      "html": "<p>Turn a swimming pool into a naval combat arena. Command a destroyer, battleship or submarine among buoys and floating pool equipment. Every vessel has its own HP bar. Damage to propulsion, rudder and weapons affects the fight, so use cover, choose your distance and watch the reload gauge.</p><p>Explore 10 large pools, from a volcanic arena and mountain obstacles to a night stadium and a deep submarine hunting ground. Choose from 60 vessels: 36 surface ships and 24 submarines. Three difficulty levels let you start gently or seek a greater challenge. On your watch, play with one finger and check health and reload around the screen edge.</p><p>Command RC ship models in battles across large pool arenas. Choose a surface ship or submarine, control propulsion, select weapons and fight AI opponents. Play independently on Wear OS or an Android phone, including offline.</p><p>60 vessels • 10 arenas • 3 difficulty levels</p><p>Mode:<br>• Quick battle<br>• Fleet battle<br>• Submarine hunt<br>• Torpedo strike<br>• Survival<br>• Base defense<br>• Campaign<br>• Free play</p><p>Weapons: Cannon, Autocannon, Missile, Torpedo, Mine, Depth charge, Close defense, Special weapon.</p><p>60 minutes from installation, including while closed.</p><p>One finger: steer and set speed with the stick. Release to keep moving. Tap the center to stop.<br>Tap FIRE to toggle automatic fire. Swipe up from the bottom for other controls.</p><p>Settings: Language, Difficulty, FPS limit, Music, Sound.</p>"
+    },
+    "es": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "Batallas navales 3D con barcos RC y submarinos. Android y Wear OS sin conexión.",
+      "full": "Convierte la piscina en una arena de combate naval. Dirige un destructor, acorazado o submarino entre boyas y accesorios flotantes. Cada barco tiene sus propios puntos de vida. Los daños en el motor, timón y armas afectan al combate: usa cobertura, elige la distancia y vigila la recarga.\n\nExplora 10 grandes piscinas con un volcán, obstáculos montañosos, un estadio nocturno y una zona profunda para cazar submarinos. Elige entre 60 unidades: 36 barcos de superficie y 24 submarinos. Tres dificultades permiten aprender con calma o buscar un reto mayor. En el reloj, juega con un dedo y consulta la vida y la recarga en el borde de la pantalla.\n\nDirige modelos de barcos RC en grandes arenas acuáticas. Elige un buque de superficie o un submarino, controla la propulsión, selecciona armas y combate contra la IA. Juega de forma independiente en Wear OS o en un teléfono Android, incluso sin conexión.\n\n60 unidades • 10 arenas • 3 niveles de dificultad\n\nModo:\n• Batalla rápida\n• Batalla de flotas\n• Caza submarina\n• Ataque de torpedos\n• Supervivencia\n• Defensa de la base\n• Campaña\n• Juego libre\n\nArmamento: Cañón, Cañón automático, Misil, Torpedo, Mina, Carga de profundidad, Defensa cercana, Arma especial.\n\n60 minutos desde la instalación, incluso cerrado.\n\nUn dedo: ajusta rumbo y velocidad. Al soltar sigue navegando. Toca el centro para parar.\nToca FUEGO para alternar disparo automático. Desliza desde abajo para más opciones.\n\nAjustes: Idioma, Dificultad, Límite FPS, Música, Sonido.",
+      "html": "<p>Convierte la piscina en una arena de combate naval. Dirige un destructor, acorazado o submarino entre boyas y accesorios flotantes. Cada barco tiene sus propios puntos de vida. Los daños en el motor, timón y armas afectan al combate: usa cobertura, elige la distancia y vigila la recarga.</p><p>Explora 10 grandes piscinas con un volcán, obstáculos montañosos, un estadio nocturno y una zona profunda para cazar submarinos. Elige entre 60 unidades: 36 barcos de superficie y 24 submarinos. Tres dificultades permiten aprender con calma o buscar un reto mayor. En el reloj, juega con un dedo y consulta la vida y la recarga en el borde de la pantalla.</p><p>Dirige modelos de barcos RC en grandes arenas acuáticas. Elige un buque de superficie o un submarino, controla la propulsión, selecciona armas y combate contra la IA. Juega de forma independiente en Wear OS o en un teléfono Android, incluso sin conexión.</p><p>60 unidades • 10 arenas • 3 niveles de dificultad</p><p>Modo:<br>• Batalla rápida<br>• Batalla de flotas<br>• Caza submarina<br>• Ataque de torpedos<br>• Supervivencia<br>• Defensa de la base<br>• Campaña<br>• Juego libre</p><p>Armamento: Cañón, Cañón automático, Misil, Torpedo, Mina, Carga de profundidad, Defensa cercana, Arma especial.</p><p>60 minutos desde la instalación, incluso cerrado.</p><p>Un dedo: ajusta rumbo y velocidad. Al soltar sigue navegando. Toca el centro para parar.<br>Toca FUEGO para alternar disparo automático. Desliza desde abajo para más opciones.</p><p>Ajustes: Idioma, Dificultad, Límite FPS, Música, Sonido.</p>"
+    },
+    "fr": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "Combats navals 3D : navires RC et sous-marins. Android et Wear OS hors ligne.",
+      "full": "Transformez la piscine en arène de combat naval. Pilotez un destroyer, un cuirassé ou un sous-marin entre les bouées et les accessoires flottants. Chaque navire possède ses propres points de vie. Les dégâts au moteur, au gouvernail et aux armes changent le combat : utilisez les obstacles, choisissez votre distance et surveillez le rechargement.\n\nExplorez 10 grands bassins avec volcan, montagnes, stade nocturne et zone profonde pour la chasse sous-marine. Choisissez parmi 60 unités : 36 navires de surface et 24 sous-marins. Trois difficultés facilitent la prise en main ou renforcent le défi. Sur la montre, jouez avec un doigt et suivez la vie et le rechargement au bord de l’écran.\n\nCommandez des modèles de navires RC dans de grandes arènes aquatiques. Choisissez un navire de surface ou un sous-marin, contrôlez la propulsion et affrontez des adversaires IA. Jouez de façon autonome sur Wear OS ou sur téléphone Android, même hors ligne.\n\n60 unités • 10 arènes • 3 niveaux de difficulté\n\nMode:\n• Bataille rapide\n• Bataille de flottes\n• Chasse sous-marine\n• Attaque de torpilles\n• Survie\n• Défense de base\n• Campagne\n• Jeu libre\n\nArmement: Canon, Canon automatique, Missile, Torpille, Mine, Grenade sous-marine, Défense rapprochée, Arme spéciale.\n\n60 minutes dès l’installation, même jeu fermé.\n\nUn doigt : réglez cap et vitesse au joystick. Relâchez pour continuer. Touchez le centre pour arrêter.\nTouchez TIR pour le tir automatique. Glissez du bas pour les autres commandes.\n\nParamètres: Langue, Difficulté, Limite FPS, Musique, Son.",
+      "html": "<p>Transformez la piscine en arène de combat naval. Pilotez un destroyer, un cuirassé ou un sous-marin entre les bouées et les accessoires flottants. Chaque navire possède ses propres points de vie. Les dégâts au moteur, au gouvernail et aux armes changent le combat : utilisez les obstacles, choisissez votre distance et surveillez le rechargement.</p><p>Explorez 10 grands bassins avec volcan, montagnes, stade nocturne et zone profonde pour la chasse sous-marine. Choisissez parmi 60 unités : 36 navires de surface et 24 sous-marins. Trois difficultés facilitent la prise en main ou renforcent le défi. Sur la montre, jouez avec un doigt et suivez la vie et le rechargement au bord de l’écran.</p><p>Commandez des modèles de navires RC dans de grandes arènes aquatiques. Choisissez un navire de surface ou un sous-marin, contrôlez la propulsion et affrontez des adversaires IA. Jouez de façon autonome sur Wear OS ou sur téléphone Android, même hors ligne.</p><p>60 unités • 10 arènes • 3 niveaux de difficulté</p><p>Mode:<br>• Bataille rapide<br>• Bataille de flottes<br>• Chasse sous-marine<br>• Attaque de torpilles<br>• Survie<br>• Défense de base<br>• Campagne<br>• Jeu libre</p><p>Armement: Canon, Canon automatique, Missile, Torpille, Mine, Grenade sous-marine, Défense rapprochée, Arme spéciale.</p><p>60 minutes dès l’installation, même jeu fermé.</p><p>Un doigt : réglez cap et vitesse au joystick. Relâchez pour continuer. Touchez le centre pour arrêter.<br>Touchez TIR pour le tir automatique. Glissez du bas pour les autres commandes.</p><p>Paramètres: Langue, Difficulté, Limite FPS, Musique, Son.</p>"
+    },
+    "id": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "Perang laut 3D: kapal RC dan kapal selam. Android dan Wear OS, offline.",
+      "full": "Ubah kolam renang menjadi arena pertempuran laut. Pimpin kapal perusak, kapal tempur atau kapal selam di antara pelampung dan perlengkapan kolam. Setiap kapal memiliki HP sendiri. Kerusakan mesin, kemudi dan senjata memengaruhi pertempuran. Gunakan perlindungan, atur jarak dan pantau pengisian ulang.\n\nJelajahi 10 kolam besar dengan gunung berapi, rintangan pegunungan, stadion malam dan perairan dalam untuk berburu kapal selam. Pilih dari 60 unit: 36 kapal permukaan dan 24 kapal selam. Tiga tingkat kesulitan memberi awal yang lebih mudah atau tantangan lebih besar. Di jam tangan, mainkan dengan satu jari dan lihat HP serta isi ulang di tepi layar.\n\nKomandokan model kapal RC di arena kolam yang luas. Pilih kapal permukaan atau kapal selam, kendalikan penggerak, pilih senjata, dan lawan musuh AI. Bermain mandiri di Wear OS atau ponsel Android, termasuk secara offline.\n\n60 kapal • 10 arena • 3 tingkat kesulitan\n\nMode:\n• Pertempuran cepat\n• Pertempuran armada\n• Perburuan kapal selam\n• Serangan torpedo\n• Bertahan hidup\n• Pertahanan pangkalan\n• Kampanye\n• Permainan bebas\n\nPersenjataan: Meriam, Meriam otomatis, Rudal, Torpedo, Ranjau, Bom kedalaman, Pertahanan dekat, Senjata khusus.\n\n60 menit sejak pemasangan, termasuk saat ditutup.\n\nSatu jari: atur arah dan kecepatan. Lepas untuk terus bergerak. Ketuk tengah untuk berhenti.\nKetuk TEMBAK untuk tembakan otomatis. Geser dari bawah untuk kontrol lain.\n\nPengaturan: Bahasa, Kesulitan, Batas FPS, Musik, Suara.",
+      "html": "<p>Ubah kolam renang menjadi arena pertempuran laut. Pimpin kapal perusak, kapal tempur atau kapal selam di antara pelampung dan perlengkapan kolam. Setiap kapal memiliki HP sendiri. Kerusakan mesin, kemudi dan senjata memengaruhi pertempuran. Gunakan perlindungan, atur jarak dan pantau pengisian ulang.</p><p>Jelajahi 10 kolam besar dengan gunung berapi, rintangan pegunungan, stadion malam dan perairan dalam untuk berburu kapal selam. Pilih dari 60 unit: 36 kapal permukaan dan 24 kapal selam. Tiga tingkat kesulitan memberi awal yang lebih mudah atau tantangan lebih besar. Di jam tangan, mainkan dengan satu jari dan lihat HP serta isi ulang di tepi layar.</p><p>Komandokan model kapal RC di arena kolam yang luas. Pilih kapal permukaan atau kapal selam, kendalikan penggerak, pilih senjata, dan lawan musuh AI. Bermain mandiri di Wear OS atau ponsel Android, termasuk secara offline.</p><p>60 kapal • 10 arena • 3 tingkat kesulitan</p><p>Mode:<br>• Pertempuran cepat<br>• Pertempuran armada<br>• Perburuan kapal selam<br>• Serangan torpedo<br>• Bertahan hidup<br>• Pertahanan pangkalan<br>• Kampanye<br>• Permainan bebas</p><p>Persenjataan: Meriam, Meriam otomatis, Rudal, Torpedo, Ranjau, Bom kedalaman, Pertahanan dekat, Senjata khusus.</p><p>60 menit sejak pemasangan, termasuk saat ditutup.</p><p>Satu jari: atur arah dan kecepatan. Lepas untuk terus bergerak. Ketuk tengah untuk berhenti.<br>Ketuk TEMBAK untuk tembakan otomatis. Geser dari bawah untuk kontrol lain.</p><p>Pengaturan: Bahasa, Kesulitan, Batas FPS, Musik, Suara.</p>"
+    },
+    "it": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "Battaglie navali 3D con navi RC e sommergibili. Android e Wear OS, offline.",
+      "full": "Trasforma la piscina in un’arena di combattimento navale. Guida un cacciatorpediniere, una corazzata o un sommergibile tra boe e accessori galleggianti. Ogni nave ha i propri punti vita. I danni a motore, timone e armi influenzano la battaglia: sfrutta gli ostacoli, scegli la distanza e controlla la ricarica.\n\nEsplora 10 grandi piscine con vulcano, montagne, stadio notturno e acque profonde per la caccia ai sommergibili. Scegli tra 60 unità: 36 navi di superficie e 24 sommergibili. Tre difficoltà offrono un inizio più semplice o una sfida maggiore. Sull’orologio giochi con un dito, con vita e ricarica lungo il bordo dello schermo.\n\nComanda modelli navali RC in grandi arene acquatiche. Scegli una nave di superficie o un sommergibile, controlla la propulsione, seleziona le armi e affronta avversari IA. Gioca autonomamente su Wear OS o su un telefono Android, anche offline.\n\n60 unità • 10 arene • 3 livelli di difficoltà\n\nModalità:\n• Battaglia rapida\n• Battaglia tra flotte\n• Caccia ai sommergibili\n• Attacco silurante\n• Sopravvivenza\n• Difesa della base\n• Campagna\n• Gioco libero\n\nArmamenti: Cannone, Cannone automatico, Missile, Siluro, Mina, Bomba di profondità, Difesa ravvicinata, Arma speciale.\n\n60 minuti dall’installazione, anche a gioco chiuso.\n\nUn dito: imposta rotta e velocità. Rilascia per continuare. Tocca il centro per fermare.\nTocca FUOCO per il tiro automatico. Scorri dal basso per le altre opzioni.\n\nImpostazioni: Lingua, Difficoltà, Limite FPS, Musica, Audio.",
+      "html": "<p>Trasforma la piscina in un’arena di combattimento navale. Guida un cacciatorpediniere, una corazzata o un sommergibile tra boe e accessori galleggianti. Ogni nave ha i propri punti vita. I danni a motore, timone e armi influenzano la battaglia: sfrutta gli ostacoli, scegli la distanza e controlla la ricarica.</p><p>Esplora 10 grandi piscine con vulcano, montagne, stadio notturno e acque profonde per la caccia ai sommergibili. Scegli tra 60 unità: 36 navi di superficie e 24 sommergibili. Tre difficoltà offrono un inizio più semplice o una sfida maggiore. Sull’orologio giochi con un dito, con vita e ricarica lungo il bordo dello schermo.</p><p>Comanda modelli navali RC in grandi arene acquatiche. Scegli una nave di superficie o un sommergibile, controlla la propulsione, seleziona le armi e affronta avversari IA. Gioca autonomamente su Wear OS o su un telefono Android, anche offline.</p><p>60 unità • 10 arene • 3 livelli di difficoltà</p><p>Modalità:<br>• Battaglia rapida<br>• Battaglia tra flotte<br>• Caccia ai sommergibili<br>• Attacco silurante<br>• Sopravvivenza<br>• Difesa della base<br>• Campagna<br>• Gioco libero</p><p>Armamenti: Cannone, Cannone automatico, Missile, Siluro, Mina, Bomba di profondità, Difesa ravvicinata, Arma speciale.</p><p>60 minuti dall’installazione, anche a gioco chiuso.</p><p>Un dito: imposta rotta e velocità. Rilascia per continuare. Tocca il centro per fermare.<br>Tocca FUOCO per il tiro automatico. Scorri dal basso per le altre opzioni.</p><p>Impostazioni: Lingua, Difficoltà, Limite FPS, Musica, Audio.</p>"
+    },
+    "ja": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "RC艦艇と潜水艦で戦う3D海戦ゲーム。Android・Wear OSでオフライン対応。",
+      "full": "プールを海戦アリーナに変えましょう。ブイや浮き具の間を進み、駆逐艦、戦艦、潜水艦を指揮します。各艦には独立したHPがあり、推進装置、舵、兵装の損傷が戦闘に影響します。障害物を利用し、距離を選び、装填ゲージを確認して戦いましょう。\n\n火山、山の障害物、夜のスタジアム、潜水艦を追う深い水域など、10種類の大きなプールを探索。水上艦36隻、潜水艦24隻の計60隻から選べます。難易度は3段階。腕時計では指1本で操作でき、画面の外周にHPと装填状況が表示されます。\n\n広いプールのアリーナでRC艦艇を指揮しましょう。水上艦または潜水艦を選び、推進と兵装を操作してAIと戦います。Wear OSでもAndroidスマートフォンでも単独で、オフラインでも遊べます。\n\n60隻 • 10アリーナ • 3つの難易度\n\nモード:\n• クイック戦闘\n• 艦隊戦\n• 潜水艦狩り\n• 魚雷攻撃\n• サバイバル\n• 基地防衛\n• キャンペーン\n• フリープレイ\n\n兵装: 艦砲, 機関砲, ミサイル, 魚雷, 機雷, 爆雷, 近接防御, 特殊兵器.\n\nインストールから60分。終了中も時間は経過。\n\n1本指で操舵と速度を設定。離しても航行を維持。中央をタップして停止。\n発射をタップで自動射撃を切替。下からスワイプでその他の操作。\n\n設定: 言語, 難易度, FPS上限, 音楽, サウンド.",
+      "html": "<p>プールを海戦アリーナに変えましょう。ブイや浮き具の間を進み、駆逐艦、戦艦、潜水艦を指揮します。各艦には独立したHPがあり、推進装置、舵、兵装の損傷が戦闘に影響します。障害物を利用し、距離を選び、装填ゲージを確認して戦いましょう。</p><p>火山、山の障害物、夜のスタジアム、潜水艦を追う深い水域など、10種類の大きなプールを探索。水上艦36隻、潜水艦24隻の計60隻から選べます。難易度は3段階。腕時計では指1本で操作でき、画面の外周にHPと装填状況が表示されます。</p><p>広いプールのアリーナでRC艦艇を指揮しましょう。水上艦または潜水艦を選び、推進と兵装を操作してAIと戦います。Wear OSでもAndroidスマートフォンでも単独で、オフラインでも遊べます。</p><p>60隻 • 10アリーナ • 3つの難易度</p><p>モード:<br>• クイック戦闘<br>• 艦隊戦<br>• 潜水艦狩り<br>• 魚雷攻撃<br>• サバイバル<br>• 基地防衛<br>• キャンペーン<br>• フリープレイ</p><p>兵装: 艦砲, 機関砲, ミサイル, 魚雷, 機雷, 爆雷, 近接防御, 特殊兵器.</p><p>インストールから60分。終了中も時間は経過。</p><p>1本指で操舵と速度を設定。離しても航行を維持。中央をタップして停止。<br>発射をタップで自動射撃を切替。下からスワイプでその他の操作。</p><p>設定: 言語, 難易度, FPS上限, 音楽, サウンド.</p>"
+    },
+    "ko": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "RC 함선과 잠수함으로 즐기는 3D 해전. Android와 Wear OS에서 오프라인 지원.",
+      "full": "수영장을 해전 경기장으로 바꿔 보세요. 부표와 떠 있는 수영용품 사이로 구축함, 전함, 잠수함을 지휘합니다. 함선마다 독립된 HP가 있으며 추진 장치, 방향타, 무장의 손상이 전투에 영향을 줍니다. 엄폐물을 이용하고 거리를 조절하며 재장전 게이지를 확인하세요.\n\n화산 경기장, 산악 장애물, 야간 경기장, 잠수함 사냥용 깊은 수역 등 10개 대형 수영장을 탐험하세요. 수상함 36척과 잠수함 24척, 총 60척을 선택할 수 있습니다. 세 가지 난이도로 편하게 시작하거나 더 어려운 도전에 나서세요. 시계에서는 한 손가락으로 조작하며 화면 가장자리에서 체력과 재장전 상태를 확인합니다.\n\n넓은 수영장 경기장에서 RC 함선을 지휘하세요. 수상함이나 잠수함을 선택하고 추진과 무장을 조작하여 AI 적과 전투합니다. Wear OS와 Android 휴대전화에서 각각 독립적으로, 오프라인으로도 플레이할 수 있습니다.\n\n함선 60척 • 경기장 10개 • 난이도 3단계\n\n모드:\n• 빠른 전투\n• 함대 전투\n• 잠수함 사냥\n• 어뢰 공격\n• 생존\n• 기지 방어\n• 캠페인\n• 자유 플레이\n\n무장: 함포, 기관포, 미사일, 어뢰, 기뢰, 폭뢰, 근접 방어, 특수 무기.\n\n설치 후 60분. 게임을 닫아도 시간이 흐릅니다.\n\n한 손가락으로 방향과 속도를 설정합니다. 놓아도 항해를 유지합니다. 중앙을 눌러 정지.\n발사를 눌러 자동 사격을 켜거나 끕니다. 아래에서 밀어 다른 조작을 엽니다.\n\n설정: 언어, 난이도, FPS 제한, 음악, 소리.",
+      "html": "<p>수영장을 해전 경기장으로 바꿔 보세요. 부표와 떠 있는 수영용품 사이로 구축함, 전함, 잠수함을 지휘합니다. 함선마다 독립된 HP가 있으며 추진 장치, 방향타, 무장의 손상이 전투에 영향을 줍니다. 엄폐물을 이용하고 거리를 조절하며 재장전 게이지를 확인하세요.</p><p>화산 경기장, 산악 장애물, 야간 경기장, 잠수함 사냥용 깊은 수역 등 10개 대형 수영장을 탐험하세요. 수상함 36척과 잠수함 24척, 총 60척을 선택할 수 있습니다. 세 가지 난이도로 편하게 시작하거나 더 어려운 도전에 나서세요. 시계에서는 한 손가락으로 조작하며 화면 가장자리에서 체력과 재장전 상태를 확인합니다.</p><p>넓은 수영장 경기장에서 RC 함선을 지휘하세요. 수상함이나 잠수함을 선택하고 추진과 무장을 조작하여 AI 적과 전투합니다. Wear OS와 Android 휴대전화에서 각각 독립적으로, 오프라인으로도 플레이할 수 있습니다.</p><p>함선 60척 • 경기장 10개 • 난이도 3단계</p><p>모드:<br>• 빠른 전투<br>• 함대 전투<br>• 잠수함 사냥<br>• 어뢰 공격<br>• 생존<br>• 기지 방어<br>• 캠페인<br>• 자유 플레이</p><p>무장: 함포, 기관포, 미사일, 어뢰, 기뢰, 폭뢰, 근접 방어, 특수 무기.</p><p>설치 후 60분. 게임을 닫아도 시간이 흐릅니다.</p><p>한 손가락으로 방향과 속도를 설정합니다. 놓아도 항해를 유지합니다. 중앙을 눌러 정지.<br>발사를 눌러 자동 사격을 켜거나 끕니다. 아래에서 밀어 다른 조작을 엽니다.</p><p>설정: 언어, 난이도, FPS 제한, 음악, 소리.</p>"
+    },
+    "pl": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "Bitwy morskie 3D: okręty RC i łodzie podwodne. Android i Wear OS, offline.",
+      "full": "Zamień basen w arenę bitew morskich. Poprowadź niszczyciel, pancernik lub łódź podwodną między bojami i akcesoriami pływackimi. Każdy okręt ma własny pasek HP, a uszkodzenia napędu, steru i uzbrojenia wpływają na walkę. Dobierz dystans, wykorzystuj przeszkody i kontroluj przeładowanie.\n\nOdkryj 10 dużych basenów: arenę z wulkanem, górskie przeszkody, nocny stadion i głęboki akwen do polowania na okręty podwodne. Wybierz spośród 60 jednostek: 36 nawodnych i 24 podwodnych. Trzy poziomy trudności pozwalają rozpocząć spokojniej lub podjąć większe wyzwanie. Na zegarku sterujesz jednym palcem, a życie i przeładowanie widzisz na obrzeżu ekranu.\n\nDowódź modelami okrętów RC w bitwach na rozległych arenach basenowych. Wybierz jednostkę nawodną lub podwodną, steruj napędem, dobierz broń i walcz z przeciwnikami AI. Gra działa samodzielnie na Wear OS oraz na telefonie z Androidem, także offline.\n\n60 jednostek • 10 aren • 3 poziomy trudności\n\nTryb:\n• Szybka bitwa\n• Bitwa flot\n• Łowy podwodne\n• Atak torpedowy\n• Przetrwanie\n• Obrona bazy\n• Kampania\n• Swobodna gra\n\nUzbrojenie: Armata, Działko, Rakieta, Torpeda, Mina, Bomba głębinowa, Obrona bliska, Broń specjalna.\n\n60 minut od instalacji, także po zamknięciu gry.\n\nJednym palcem: ustaw joystickiem kurs i prędkość. Po puszczeniu okręt płynie dalej. Środek joysticka zatrzymuje napęd.\nDotknij OGIEŃ, aby włączyć lub wyłączyć automatyczny ostrzał. Przesuń od dołu, aby otworzyć pozostałe opcje.\n\nUstawienia: Język, Trudność, Limit FPS, Muzyka, Dźwięk.",
+      "html": "<p>Zamień basen w arenę bitew morskich. Poprowadź niszczyciel, pancernik lub łódź podwodną między bojami i akcesoriami pływackimi. Każdy okręt ma własny pasek HP, a uszkodzenia napędu, steru i uzbrojenia wpływają na walkę. Dobierz dystans, wykorzystuj przeszkody i kontroluj przeładowanie.</p><p>Odkryj 10 dużych basenów: arenę z wulkanem, górskie przeszkody, nocny stadion i głęboki akwen do polowania na okręty podwodne. Wybierz spośród 60 jednostek: 36 nawodnych i 24 podwodnych. Trzy poziomy trudności pozwalają rozpocząć spokojniej lub podjąć większe wyzwanie. Na zegarku sterujesz jednym palcem, a życie i przeładowanie widzisz na obrzeżu ekranu.</p><p>Dowódź modelami okrętów RC w bitwach na rozległych arenach basenowych. Wybierz jednostkę nawodną lub podwodną, steruj napędem, dobierz broń i walcz z przeciwnikami AI. Gra działa samodzielnie na Wear OS oraz na telefonie z Androidem, także offline.</p><p>60 jednostek • 10 aren • 3 poziomy trudności</p><p>Tryb:<br>• Szybka bitwa<br>• Bitwa flot<br>• Łowy podwodne<br>• Atak torpedowy<br>• Przetrwanie<br>• Obrona bazy<br>• Kampania<br>• Swobodna gra</p><p>Uzbrojenie: Armata, Działko, Rakieta, Torpeda, Mina, Bomba głębinowa, Obrona bliska, Broń specjalna.</p><p>60 minut od instalacji, także po zamknięciu gry.</p><p>Jednym palcem: ustaw joystickiem kurs i prędkość. Po puszczeniu okręt płynie dalej. Środek joysticka zatrzymuje napęd.<br>Dotknij OGIEŃ, aby włączyć lub wyłączyć automatyczny ostrzał. Przesuń od dołu, aby otworzyć pozostałe opcje.</p><p>Ustawienia: Język, Trudność, Limit FPS, Muzyka, Dźwięk.</p>"
+    },
+    "pt-br": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "Batalhas navais 3D com navios RC e submarinos. Android e Wear OS, offline.",
+      "full": "Transforme a piscina em uma arena de combate naval. Comande um destróier, encouraçado ou submarino entre boias e acessórios flutuantes. Cada navio tem sua própria barra de vida. Danos ao motor, leme e armas afetam a batalha: use cobertura, escolha a distância e acompanhe a recarga.\n\nExplore 10 grandes piscinas com vulcão, montanhas, estádio noturno e uma área profunda para caçar submarinos. Escolha entre 60 unidades: 36 navios de superfície e 24 submarinos. Três dificuldades permitem começar com mais tranquilidade ou buscar um desafio maior. No relógio, jogue com um dedo e veja vida e recarga na borda da tela.\n\nComande modelos de navios RC em grandes arenas aquáticas. Escolha um navio de superfície ou submarino, controle a propulsão, selecione armas e enfrente a IA. Jogue de forma independente no Wear OS ou em um telefone Android, também offline.\n\n60 unidades • 10 arenas • 3 níveis de dificuldade\n\nModo:\n• Batalha rápida\n• Batalha de frotas\n• Caça a submarinos\n• Ataque de torpedos\n• Sobrevivência\n• Defesa da base\n• Campanha\n• Jogo livre\n\nArmamento: Canhão, Canhão automático, Míssil, Torpedo, Mina, Carga de profundidade, Defesa próxima, Arma especial.\n\n60 minutos desde a instalação, mesmo com o jogo fechado.\n\nUm dedo: ajuste rumo e velocidade. Solte para continuar. Toque no centro para parar.\nToque FOGO para alternar o disparo automático. Deslize de baixo para mais opções.\n\nConfigurações: Idioma, Dificuldade, Limite FPS, Música, Som.",
+      "html": "<p>Transforme a piscina em uma arena de combate naval. Comande um destróier, encouraçado ou submarino entre boias e acessórios flutuantes. Cada navio tem sua própria barra de vida. Danos ao motor, leme e armas afetam a batalha: use cobertura, escolha a distância e acompanhe a recarga.</p><p>Explore 10 grandes piscinas com vulcão, montanhas, estádio noturno e uma área profunda para caçar submarinos. Escolha entre 60 unidades: 36 navios de superfície e 24 submarinos. Três dificuldades permitem começar com mais tranquilidade ou buscar um desafio maior. No relógio, jogue com um dedo e veja vida e recarga na borda da tela.</p><p>Comande modelos de navios RC em grandes arenas aquáticas. Escolha um navio de superfície ou submarino, controle a propulsão, selecione armas e enfrente a IA. Jogue de forma independente no Wear OS ou em um telefone Android, também offline.</p><p>60 unidades • 10 arenas • 3 níveis de dificuldade</p><p>Modo:<br>• Batalha rápida<br>• Batalha de frotas<br>• Caça a submarinos<br>• Ataque de torpedos<br>• Sobrevivência<br>• Defesa da base<br>• Campanha<br>• Jogo livre</p><p>Armamento: Canhão, Canhão automático, Míssil, Torpedo, Mina, Carga de profundidade, Defesa próxima, Arma especial.</p><p>60 minutos desde a instalação, mesmo com o jogo fechado.</p><p>Um dedo: ajuste rumo e velocidade. Solte para continuar. Toque no centro para parar.<br>Toque FOGO para alternar o disparo automático. Deslize de baixo para mais opções.</p><p>Configurações: Idioma, Dificuldade, Limite FPS, Música, Som.</p>"
+    },
+    "ru": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "Морские бои 3D с RC-кораблями и подлодками. Android и Wear OS, офлайн.",
+      "full": "Превратите бассейн в арену морских сражений. Управляйте эсминцем, линкором или подлодкой среди буёв и плавательных принадлежностей. У каждого корабля своя шкала HP. Повреждения двигателя, руля и вооружения влияют на бой. Используйте укрытия, выбирайте дистанцию и следите за перезарядкой.\n\nИсследуйте 10 больших бассейнов с вулканом, горными препятствиями, ночным стадионом и глубоководной зоной охоты на подлодки. Выбирайте из 60 единиц: 36 надводных кораблей и 24 подлодок. Три уровня сложности позволяют начать спокойнее или усложнить задачу. На часах играйте одним пальцем, следя за здоровьем и перезарядкой по краю экрана.\n\nКомандуйте моделями кораблей RC на больших аренах-бассейнах. Выберите надводный корабль или подлодку, управляйте ходом, выбирайте оружие и сражайтесь с ИИ. Играйте независимо на Wear OS или телефоне Android, в том числе офлайн.\n\n60 единиц • 10 арен • 3 уровня сложности\n\nРежим:\n• Быстрый бой\n• Бой флотов\n• Охота на подлодки\n• Торпедная атака\n• Выживание\n• Защита базы\n• Кампания\n• Свободная игра\n\nВооружение: Пушка, Автопушка, Ракета, Торпеда, Мина, Глубинная бомба, Ближняя оборона, Особое оружие.\n\n60 минут с установки, в том числе после закрытия.\n\nОдним пальцем задайте курс и скорость. После отпускания движение продолжается. Центр останавливает ход.\nНажмите ОГОНЬ для автоматической стрельбы. Смахните снизу для остальных команд.\n\nНастройки: Язык, Сложность, Лимит FPS, Музыка, Звук.",
+      "html": "<p>Превратите бассейн в арену морских сражений. Управляйте эсминцем, линкором или подлодкой среди буёв и плавательных принадлежностей. У каждого корабля своя шкала HP. Повреждения двигателя, руля и вооружения влияют на бой. Используйте укрытия, выбирайте дистанцию и следите за перезарядкой.</p><p>Исследуйте 10 больших бассейнов с вулканом, горными препятствиями, ночным стадионом и глубоководной зоной охоты на подлодки. Выбирайте из 60 единиц: 36 надводных кораблей и 24 подлодок. Три уровня сложности позволяют начать спокойнее или усложнить задачу. На часах играйте одним пальцем, следя за здоровьем и перезарядкой по краю экрана.</p><p>Командуйте моделями кораблей RC на больших аренах-бассейнах. Выберите надводный корабль или подлодку, управляйте ходом, выбирайте оружие и сражайтесь с ИИ. Играйте независимо на Wear OS или телефоне Android, в том числе офлайн.</p><p>60 единиц • 10 арен • 3 уровня сложности</p><p>Режим:<br>• Быстрый бой<br>• Бой флотов<br>• Охота на подлодки<br>• Торпедная атака<br>• Выживание<br>• Защита базы<br>• Кампания<br>• Свободная игра</p><p>Вооружение: Пушка, Автопушка, Ракета, Торпеда, Мина, Глубинная бомба, Ближняя оборона, Особое оружие.</p><p>60 минут с установки, в том числе после закрытия.</p><p>Одним пальцем задайте курс и скорость. После отпускания движение продолжается. Центр останавливает ход.<br>Нажмите ОГОНЬ для автоматической стрельбы. Смахните снизу для остальных команд.</p><p>Настройки: Язык, Сложность, Лимит FPS, Музыка, Звук.</p>"
+    },
+    "tr": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "RC gemileri ve denizaltılarla 3D savaşlar. Android ve Wear OS, çevrimdışı.",
+      "full": "Yüzme havuzunu bir deniz savaşı arenasına dönüştür. Şamandıralar ve yüzen havuz ekipmanları arasında muhrip, zırhlı veya denizaltı yönet. Her geminin ayrı can göstergesi vardır. Motor, dümen ve silah hasarı savaşı etkiler. Siper kullan, mesafeni seç ve yeniden doldurma göstergesini takip et.\n\nVolkanlı arena, dağ engelleri, gece stadyumu ve derin denizaltı avlanma alanı içeren 10 büyük havuzu keşfet. 36 su üstü gemisi ve 24 denizaltıdan oluşan 60 birim arasından seçim yap. Üç zorluk düzeyiyle kolay başlayabilir veya daha büyük bir mücadele seçebilirsin. Saatte tek parmakla oyna; can ve doldurma durumunu ekran kenarında gör.\n\nBüyük havuz arenalarında RC gemi modellerini komuta et. Su üstü gemisi veya denizaltı seç, tahriki kontrol et, silahları belirle ve yapay zekâ rakiplerle savaş. Wear OS ve Android telefonda bağımsız ve çevrimdışı oyna.\n\n60 gemi • 10 arena • 3 zorluk seviyesi\n\nMod:\n• Hızlı savaş\n• Filo savaşı\n• Denizaltı avı\n• Torpido saldırısı\n• Hayatta kalma\n• Üs savunması\n• Sefer\n• Serbest oyun\n\nSilahlar: Top, Otomatik top, Füze, Torpido, Mayın, Derinlik bombası, Yakın savunma, Özel silah.\n\nKurulumdan itibaren 60 dakika, kapalıyken de işler.\n\nTek parmakla yön ve hız ayarla. Bırakınca hareket sürer. Durmak için ortaya dokun.\nATEŞ ile otomatik ateşi aç/kapat. Diğer kontroller için alttan yukarı kaydır.\n\nAyarlar: Dil, Zorluk, FPS sınırı, Müzik, Ses.",
+      "html": "<p>Yüzme havuzunu bir deniz savaşı arenasına dönüştür. Şamandıralar ve yüzen havuz ekipmanları arasında muhrip, zırhlı veya denizaltı yönet. Her geminin ayrı can göstergesi vardır. Motor, dümen ve silah hasarı savaşı etkiler. Siper kullan, mesafeni seç ve yeniden doldurma göstergesini takip et.</p><p>Volkanlı arena, dağ engelleri, gece stadyumu ve derin denizaltı avlanma alanı içeren 10 büyük havuzu keşfet. 36 su üstü gemisi ve 24 denizaltıdan oluşan 60 birim arasından seçim yap. Üç zorluk düzeyiyle kolay başlayabilir veya daha büyük bir mücadele seçebilirsin. Saatte tek parmakla oyna; can ve doldurma durumunu ekran kenarında gör.</p><p>Büyük havuz arenalarında RC gemi modellerini komuta et. Su üstü gemisi veya denizaltı seç, tahriki kontrol et, silahları belirle ve yapay zekâ rakiplerle savaş. Wear OS ve Android telefonda bağımsız ve çevrimdışı oyna.</p><p>60 gemi • 10 arena • 3 zorluk seviyesi</p><p>Mod:<br>• Hızlı savaş<br>• Filo savaşı<br>• Denizaltı avı<br>• Torpido saldırısı<br>• Hayatta kalma<br>• Üs savunması<br>• Sefer<br>• Serbest oyun</p><p>Silahlar: Top, Otomatik top, Füze, Torpido, Mayın, Derinlik bombası, Yakın savunma, Özel silah.</p><p>Kurulumdan itibaren 60 dakika, kapalıyken de işler.</p><p>Tek parmakla yön ve hız ayarla. Bırakınca hareket sürer. Durmak için ortaya dokun.<br>ATEŞ ile otomatik ateşi aç/kapat. Diğer kontroller için alttan yukarı kaydır.</p><p>Ayarlar: Dil, Zorluk, FPS sınırı, Müzik, Ses.</p>"
+    },
+    "uk": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "Морські бої 3D з RC-кораблями й субмаринами. Android та Wear OS, офлайн.",
+      "full": "Перетворіть басейн на арену морських битв. Керуйте есмінцем, лінкором або субмариною серед буїв і плавального приладдя. Кожен корабель має власну шкалу HP. Пошкодження двигуна, керма й озброєння впливають на бій. Використовуйте укриття, обирайте дистанцію та стежте за перезаряджанням.\n\nДосліджуйте 10 великих басейнів із вулканом, гірськими перешкодами, нічним стадіоном і глибокою зоною полювання на субмарини. Обирайте серед 60 одиниць: 36 надводних кораблів і 24 субмарин. Три рівні складності дають змогу почати спокійніше або посилити виклик. На годиннику грайте одним пальцем, бачачи здоров’я та перезаряджання вздовж краю екрана.\n\nКомандуйте моделями кораблів RC на великих аренах-басейнах. Оберіть надводний корабель або субмарину, керуйте ходом, обирайте зброю та воюйте проти ШІ. Грайте незалежно на Wear OS або телефоні Android, також офлайн.\n\n60 одиниць • 10 арен • 3 рівні складності\n\nРежим:\n• Швидкий бій\n• Бій флотів\n• Полювання на субмарини\n• Торпедна атака\n• Виживання\n• Оборона бази\n• Кампанія\n• Вільна гра\n\nОзброєння: Гармата, Автогармата, Ракета, Торпеда, Міна, Глибинна бомба, Ближня оборона, Спеціальна зброя.\n\n60 хвилин від встановлення, також після закриття.\n\nОдним пальцем задайте курс і швидкість. Після відпускання рух триває. Центр зупиняє хід.\nНатисніть ВОГОНЬ для автоматичної стрільби. Проведіть знизу для решти команд.\n\nНалаштування: Мова, Складність, Ліміт FPS, Музика, Звук.",
+      "html": "<p>Перетворіть басейн на арену морських битв. Керуйте есмінцем, лінкором або субмариною серед буїв і плавального приладдя. Кожен корабель має власну шкалу HP. Пошкодження двигуна, керма й озброєння впливають на бій. Використовуйте укриття, обирайте дистанцію та стежте за перезаряджанням.</p><p>Досліджуйте 10 великих басейнів із вулканом, гірськими перешкодами, нічним стадіоном і глибокою зоною полювання на субмарини. Обирайте серед 60 одиниць: 36 надводних кораблів і 24 субмарин. Три рівні складності дають змогу почати спокійніше або посилити виклик. На годиннику грайте одним пальцем, бачачи здоров’я та перезаряджання вздовж краю екрана.</p><p>Командуйте моделями кораблів RC на великих аренах-басейнах. Оберіть надводний корабель або субмарину, керуйте ходом, обирайте зброю та воюйте проти ШІ. Грайте незалежно на Wear OS або телефоні Android, також офлайн.</p><p>60 одиниць • 10 арен • 3 рівні складності</p><p>Режим:<br>• Швидкий бій<br>• Бій флотів<br>• Полювання на субмарини<br>• Торпедна атака<br>• Виживання<br>• Оборона бази<br>• Кампанія<br>• Вільна гра</p><p>Озброєння: Гармата, Автогармата, Ракета, Торпеда, Міна, Глибинна бомба, Ближня оборона, Спеціальна зброя.</p><p>60 хвилин від встановлення, також після закриття.</p><p>Одним пальцем задайте курс і швидкість. Після відпускання рух триває. Центр зупиняє хід.<br>Натисніть ВОГОНЬ для автоматичної стрільби. Проведіть знизу для решти команд.</p><p>Налаштування: Мова, Складність, Ліміт FPS, Музика, Звук.</p>"
+    },
+    "zh-cn": {
+      "title": "RC NAVAL WARFARE 3D",
+      "short": "RC舰艇与潜艇的3D海战游戏。Android和Wear OS均支持离线游玩。",
+      "full": "把游泳池变成海战竞技场。指挥驱逐舰、战列舰或潜艇，在浮标和水上用品之间航行。每艘舰艇都有独立HP，推进装置、舵机和武器受损会影响战斗。利用障碍物掩护、选择交战距离，并留意装填进度。\n\n探索10座大型水池，包括火山竞技场、山地障碍、夜间体育场和潜艇狩猎深水区。共有60艘舰艇可选：36艘水面舰艇和24艘潜艇。三种难度让你轻松入门或迎接更高挑战。手表支持单指操作，生命值和装填状态显示在屏幕边缘。\n\n在大型水池竞技场中指挥RC舰艇模型。选择水面舰艇或潜艇，控制推进、选择武器，与AI对手交战。Wear OS手表和Android手机均可独立运行，也支持离线游戏。\n\n60艘舰艇 • 10座竞技场 • 3种难度\n\n模式:\n• 快速战斗\n• 舰队战\n• 猎潜\n• 鱼雷突击\n• 生存\n• 基地防御\n• 战役\n• 自由游戏\n\n武器: 舰炮, 机炮, 导弹, 鱼雷, 水雷, 深水炸弹, 近防武器, 特殊武器.\n\n安装起60分钟，关闭游戏也计时。\n\n单指设置航向和速度，松手继续航行。点击摇杆中心停止。\n点击开火切换自动射击。从底部上滑打开其他选项。\n\n设置: 语言, 难度, 帧率上限, 音乐, 声音.",
+      "html": "<p>把游泳池变成海战竞技场。指挥驱逐舰、战列舰或潜艇，在浮标和水上用品之间航行。每艘舰艇都有独立HP，推进装置、舵机和武器受损会影响战斗。利用障碍物掩护、选择交战距离，并留意装填进度。</p><p>探索10座大型水池，包括火山竞技场、山地障碍、夜间体育场和潜艇狩猎深水区。共有60艘舰艇可选：36艘水面舰艇和24艘潜艇。三种难度让你轻松入门或迎接更高挑战。手表支持单指操作，生命值和装填状态显示在屏幕边缘。</p><p>在大型水池竞技场中指挥RC舰艇模型。选择水面舰艇或潜艇，控制推进、选择武器，与AI对手交战。Wear OS手表和Android手机均可独立运行，也支持离线游戏。</p><p>60艘舰艇 • 10座竞技场 • 3种难度</p><p>模式:<br>• 快速战斗<br>• 舰队战<br>• 猎潜<br>• 鱼雷突击<br>• 生存<br>• 基地防御<br>• 战役<br>• 自由游戏</p><p>武器: 舰炮, 机炮, 导弹, 鱼雷, 水雷, 深水炸弹, 近防武器, 特殊武器.</p><p>安装起60分钟，关闭游戏也计时。</p><p>单指设置航向和速度，松手继续航行。点击摇杆中心停止。<br>点击开火切换自动射击。从底部上滑打开其他选项。</p><p>设置: 语言, 难度, 帧率上限, 音乐, 声音.</p>"
+    }
+  },
+  "store": "",
+  "status": "soon",
+  "privacy": "https://lukaszednarski998.github.io/privacy-policy.html/RC-NAVAL-WARFARE-3D-PRIVACY.html",
+  "folders": [
+    34
+  ],
+  "cover": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/rc-naval-warfare-3d/curated-cover.webp",
+  "coverFull": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261121/rc-naval-warfare-3d/image-01.webp",
+  "images": 23,
+  "videos": 1
+}

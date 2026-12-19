@@ -1,0 +1,324 @@
+{
+  "id": "snake-classic",
+  "name": "RETRO SNAKE CLASSIC",
+  "kind": "games",
+  "platforms": [
+    "phone",
+    "watch"
+  ],
+  "aliases": [
+    "snake-classic",
+    "snake-watch"
+  ],
+  "gallery": [
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/a922ef47bee918.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/a922ef47bee918-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/7718deff47d08b.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/7718deff47d08b-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 1080,
+      "height": 2340,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/8a0ac882f37ef5.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/8a0ac882f37ef5-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 1080,
+      "height": 2340,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/af4969a8e986b3.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/af4969a8e986b3-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 1080,
+      "height": 2340,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/9687fdaaaff0b9.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/9687fdaaaff0b9-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 1080,
+      "height": 2340,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/d9f6332f614dea.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/d9f6332f614dea-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 1080,
+      "height": 2340,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/c95064a04b7526.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/c95064a04b7526-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 450,
+      "height": 450,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/984c030d887e6c.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/984c030d887e6c-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 450,
+      "height": 450,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/42e25bc290f583.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/42e25bc290f583-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 450,
+      "height": 450,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/6c282f6cb18daa.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/6c282f6cb18daa-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 450,
+      "height": 450,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/b48ba408b1e4f3.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/b48ba408b1e4f3-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 450,
+      "height": 450,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/af3ac3f512359e.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/af3ac3f512359e-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/3f3ec577222e9a.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/3f3ec577222e9a-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/d7fa2015dc2cec.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/d7fa2015dc2cec-thumb.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "width": 1672,
+      "height": 941,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-1.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-1.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-2.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-2.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-3.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-3.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-4.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-4.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-5.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-5.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-6.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/games-20260911/watch/snake/screen-6.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/ChatGPT%20Image%2023%20wrz%202026,%2020_33_21%20%281%29.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/ChatGPT%20Image%2023%20wrz%202026,%2020_33_21%20%281%29.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/ChatGPT%20Image%2023%20wrz%202026,%2020_33_22%20%282%29.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/ChatGPT%20Image%2023%20wrz%202026,%2020_33_22%20%282%29.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/ChatGPT%20Image%2023%20wrz%202026,%2020_33_22%20%283%29.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/ChatGPT%20Image%2023%20wrz%202026,%2020_33_22%20%283%29.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/ChatGPT%20Image%2023%20wrz%202026,%2020_33_22%20%284%29.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/ChatGPT%20Image%2023%20wrz%202026,%2020_33_22%20%284%29.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/ChatGPT%20Image%2023%20wrz%202026,%2020_33_23%20%285%29.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/ChatGPT%20Image%2023%20wrz%202026,%2020_33_23%20%285%29.png",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/f2f5da5389f5f4.mp4",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/f2f5da5389f5f4-poster.webp",
+      "alt": "RETRO SNAKE CLASSIC",
+      "type": "video",
+      "width": 1080,
+      "height": 2340,
+      "duration": 30.0,
+      "source": "supplied"
+    }
+  ],
+  "descriptions": {
+    "en": {
+      "title": "Retro Snake Classic",
+      "short": "Classic Snake game for Android and Wear OS watches. Retro arcade fun.",
+      "full": "Retro Snake Classic brings the classic Snake game to Android phones, tablets and Wear OS smartwatches. Rediscover the retro arcade challenge: guide your snake, collect fruit, grow longer and try to beat your high score without crashing.\n\nPlay Snake on your smartwatch\nThe Wear OS edition is a standalone game designed for a small, round screen. Steer with simple swipes and enjoy a quick round directly on your watch, without launching the phone app. Prefer a bigger display? Play on your Android phone or tablet instead.\n\nClassic gameplay, made for today\n• Familiar Snake gameplay inspired by retro mobile games and old-school arcades.\n• Responsive, intuitive controls, including swipe steering on Wear OS.\n• Multiple speed levels, from a relaxed start to a faster challenge.\n• A saved personal best to give you a new target each time.\n• Sound effects and vibration feedback on supported devices.\n• Portrait and landscape support for Android phones and tablets.\n• A dedicated watch layout so the game fits Wear OS screens.\n\nTry before unlocking\nEnjoy a 60-minute trial starting from installation. Unlock the full version with a one-time Google Play purchase. No ads and no subscriptions.\n\nWhether you remember Snake from classic mobile phones or are discovering it for the first time, Retro Snake Classic offers simple rules, fast rounds and the challenge of one more high score—on your phone or your smartwatch.",
+      "html": "<p>Retro Snake Classic brings the classic Snake game to Android phones, tablets and Wear OS smartwatches. Rediscover the retro arcade challenge: guide your snake, collect fruit, grow longer and try to beat your high score without crashing.</p><p>Play Snake on your smartwatch<br>The Wear OS edition is a standalone game designed for a small, round screen. Steer with simple swipes and enjoy a quick round directly on your watch, without launching the phone app. Prefer a bigger display? Play on your Android phone or tablet instead.</p><p>Classic gameplay, made for today<br>• Familiar Snake gameplay inspired by retro mobile games and old-school arcades.<br>• Responsive, intuitive controls, including swipe steering on Wear OS.<br>• Multiple speed levels, from a relaxed start to a faster challenge.<br>• A saved personal best to give you a new target each time.<br>• Sound effects and vibration feedback on supported devices.<br>• Portrait and landscape support for Android phones and tablets.<br>• A dedicated watch layout so the game fits Wear OS screens.</p><p>Try before unlocking<br>Enjoy a 60-minute trial starting from installation. Unlock the full version with a one-time Google Play purchase. No ads and no subscriptions.</p><p>Whether you remember Snake from classic mobile phones or are discovering it for the first time, Retro Snake Classic offers simple rules, fast rounds and the challenge of one more high score—on your phone or your smartwatch.</p>"
+    },
+    "pl": {
+      "title": "Retro Snake Classic",
+      "short": "Klasyczna gra Snake na Androida i zegarek Wear OS. Wąż w stylu retro.",
+      "full": "Retro Snake Classic to klasyczna gra Snake, czyli gra w węża, na telefon i tablet z Androidem oraz zegarek Wear OS. Wróć do rozgrywki znanej ze starych telefonów: steruj wężem, zbieraj owoce, wydłużaj ogon i pobij swój rekord, unikając kolizji.\n\nSnake na zegarek z Wear OS\nSpecjalna wersja na smartwatch działa samodzielnie. Steruj gestami przesunięcia palca i rozegraj szybką rundę bez uruchamiania gry na telefonie. Wolisz większą planszę? Uruchom Snake na smartfonie lub tablecie.\n\nKlasyczna gra retro – najważniejsze funkcje\n• Rozgrywka Snake inspirowana klasycznymi telefonami i automatami arcade.\n• Płynne, intuicyjne sterowanie, a na zegarku wygodne gesty.\n• Kilka poziomów prędkości – od spokojnej gry po szybkie wyzwania.\n• Zapisywanie najlepszego wyniku i możliwość bicia własnych rekordów.\n• Efekty dźwiękowe i wibracje na obsługiwanych urządzeniach.\n• Obsługa pionowego i poziomego ekranu na telefonie i tablecie.\n• Oddzielny interfejs dopasowany do tarczy zegarka Wear OS.\n\n60 minut na wypróbowanie\nSprawdź grę w 60-minutowym okresie próbnym liczonym od instalacji. Pełną wersję odblokujesz jednorazowym zakupem w Google Play. Bez reklam i bez subskrypcji.\n\nLubisz stare gry na telefon, klasyczne Snake i proste gry zręcznościowe? Zbieraj owoce, wydłużaj węża i sprawdź, ile punktów zdobędziesz na telefonie albo zegarku.",
+      "html": "<p>Retro Snake Classic to klasyczna gra Snake, czyli gra w węża, na telefon i tablet z Androidem oraz zegarek Wear OS. Wróć do rozgrywki znanej ze starych telefonów: steruj wężem, zbieraj owoce, wydłużaj ogon i pobij swój rekord, unikając kolizji.</p><p>Snake na zegarek z Wear OS<br>Specjalna wersja na smartwatch działa samodzielnie. Steruj gestami przesunięcia palca i rozegraj szybką rundę bez uruchamiania gry na telefonie. Wolisz większą planszę? Uruchom Snake na smartfonie lub tablecie.</p><p>Klasyczna gra retro – najważniejsze funkcje<br>• Rozgrywka Snake inspirowana klasycznymi telefonami i automatami arcade.<br>• Płynne, intuicyjne sterowanie, a na zegarku wygodne gesty.<br>• Kilka poziomów prędkości – od spokojnej gry po szybkie wyzwania.<br>• Zapisywanie najlepszego wyniku i możliwość bicia własnych rekordów.<br>• Efekty dźwiękowe i wibracje na obsługiwanych urządzeniach.<br>• Obsługa pionowego i poziomego ekranu na telefonie i tablecie.<br>• Oddzielny interfejs dopasowany do tarczy zegarka Wear OS.</p><p>60 minut na wypróbowanie<br>Sprawdź grę w 60-minutowym okresie próbnym liczonym od instalacji. Pełną wersję odblokujesz jednorazowym zakupem w Google Play. Bez reklam i bez subskrypcji.</p><p>Lubisz stare gry na telefon, klasyczne Snake i proste gry zręcznościowe? Zbieraj owoce, wydłużaj węża i sprawdź, ile punktów zdobędziesz na telefonie albo zegarku.</p>"
+    },
+    "de": {
+      "title": "Retro Snake Classic",
+      "short": "Klassisches Snake-Spiel für Android und Wear OS: Retro-Arcade für die Uhr.",
+      "full": "Retro Snake Classic bringt das klassische Snake-Spiel auf Android-Smartphones, Tablets und Wear OS-Smartwatches. Das beliebte Schlangenspiel im Retro-Stil ist zurück: Steuere die Schlange, sammle Früchte, werde länger und versuche, deinen Highscore zu übertreffen, ohne anzustoßen.\n\nSnake auf deiner Smartwatch\nDie Wear OS-Version ist ein eigenständiges Spiel für das kleine, runde Display. Mit einfachen Wischgesten steuerst du die Schlange direkt auf der Uhr – die Smartphone-App muss dafür nicht gestartet werden. Auf dem Handy und Tablet wartet eine größere Spielfläche.\n\nDas bietet das Retro-Spiel\n• Klassisches Snake-Gameplay im Stil alter Handys und Arcade-Spiele.\n• Flüssige, intuitive Steuerung und Wischgesten auf der Uhr.\n• Mehrere Geschwindigkeitsstufen für Anfänger und erfahrene Spieler.\n• Gespeicherter Bestwert für die nächste Highscore-Jagd.\n• Soundeffekte und Vibrationsfeedback auf unterstützten Geräten.\n• Hoch- und Querformat auf Android-Smartphones und Tablets.\n• Ein angepasstes Spielfeld für Wear OS-Smartwatches.\n\n60 Minuten ausprobieren\nDie Testphase beginnt mit der Installation und dauert 60 Minuten. Danach kannst du die Vollversion mit einem einmaligen Kauf über Google Play freischalten. Ohne Werbung und ohne Abonnement.\n\nOb du Snake von früher kennst oder das Schlangenspiel neu entdeckst: Sammle Früchte, werde länger und stelle deinen persönlichen Rekord auf dem Smartphone oder der Smartwatch auf.",
+      "html": "<p>Retro Snake Classic bringt das klassische Snake-Spiel auf Android-Smartphones, Tablets und Wear OS-Smartwatches. Das beliebte Schlangenspiel im Retro-Stil ist zurück: Steuere die Schlange, sammle Früchte, werde länger und versuche, deinen Highscore zu übertreffen, ohne anzustoßen.</p><p>Snake auf deiner Smartwatch<br>Die Wear OS-Version ist ein eigenständiges Spiel für das kleine, runde Display. Mit einfachen Wischgesten steuerst du die Schlange direkt auf der Uhr – die Smartphone-App muss dafür nicht gestartet werden. Auf dem Handy und Tablet wartet eine größere Spielfläche.</p><p>Das bietet das Retro-Spiel<br>• Klassisches Snake-Gameplay im Stil alter Handys und Arcade-Spiele.<br>• Flüssige, intuitive Steuerung und Wischgesten auf der Uhr.<br>• Mehrere Geschwindigkeitsstufen für Anfänger und erfahrene Spieler.<br>• Gespeicherter Bestwert für die nächste Highscore-Jagd.<br>• Soundeffekte und Vibrationsfeedback auf unterstützten Geräten.<br>• Hoch- und Querformat auf Android-Smartphones und Tablets.<br>• Ein angepasstes Spielfeld für Wear OS-Smartwatches.</p><p>60 Minuten ausprobieren<br>Die Testphase beginnt mit der Installation und dauert 60 Minuten. Danach kannst du die Vollversion mit einem einmaligen Kauf über Google Play freischalten. Ohne Werbung und ohne Abonnement.</p><p>Ob du Snake von früher kennst oder das Schlangenspiel neu entdeckst: Sammle Früchte, werde länger und stelle deinen persönlichen Rekord auf dem Smartphone oder der Smartwatch auf.</p>"
+    },
+    "fr": {
+      "title": "Retro Snake Classic",
+      "short": "Jeu Snake classique sur Android et montre Wear OS : arcade rétro et scores.",
+      "full": "Retro Snake Classic fait revivre le célèbre jeu Snake, aussi appelé jeu du serpent, sur téléphone et tablette Android ainsi que sur montre connectée Wear OS. Dirigez votre serpent, ramassez des fruits, allongez-vous et battez votre meilleur score sans heurter d'obstacle.\n\nLe jeu Snake sur votre montre Wear OS\nUne version autonome est conçue pour les petits écrans ronds. Contrôlez le serpent par de simples gestes de balayage et lancez une partie directement sur la montre, sans ouvrir l'application du téléphone. Vous préférez un grand écran ? Jouez sur Android.\n\nUn jeu d'arcade rétro, facile à comprendre\n• Le gameplay classique de Snake inspiré des anciens téléphones.\n• Des commandes réactives et des gestes intuitifs sur Wear OS.\n• Plusieurs vitesses pour ajuster la difficulté.\n• La sauvegarde de votre meilleur score pour tenter un nouveau record.\n• Des effets sonores et des vibrations sur les appareils compatibles.\n• Les modes portrait et paysage sur téléphones et tablettes Android.\n• Une interface adaptée aux écrans des montres Wear OS.\n\nEssai de 60 minutes\nEssayez le jeu pendant 60 minutes à compter de l'installation. Débloquez ensuite la version complète par un achat unique dans Google Play. Sans publicité ni abonnement.\n\nRetrouvez le plaisir simple des jeux rétro : collectionnez les fruits, faites grandir le serpent et tentez de survivre toujours plus longtemps sur votre téléphone ou votre montre connectée.",
+      "html": "<p>Retro Snake Classic fait revivre le célèbre jeu Snake, aussi appelé jeu du serpent, sur téléphone et tablette Android ainsi que sur montre connectée Wear OS. Dirigez votre serpent, ramassez des fruits, allongez-vous et battez votre meilleur score sans heurter d&#x27;obstacle.</p><p>Le jeu Snake sur votre montre Wear OS<br>Une version autonome est conçue pour les petits écrans ronds. Contrôlez le serpent par de simples gestes de balayage et lancez une partie directement sur la montre, sans ouvrir l&#x27;application du téléphone. Vous préférez un grand écran ? Jouez sur Android.</p><p>Un jeu d&#x27;arcade rétro, facile à comprendre<br>• Le gameplay classique de Snake inspiré des anciens téléphones.<br>• Des commandes réactives et des gestes intuitifs sur Wear OS.<br>• Plusieurs vitesses pour ajuster la difficulté.<br>• La sauvegarde de votre meilleur score pour tenter un nouveau record.<br>• Des effets sonores et des vibrations sur les appareils compatibles.<br>• Les modes portrait et paysage sur téléphones et tablettes Android.<br>• Une interface adaptée aux écrans des montres Wear OS.</p><p>Essai de 60 minutes<br>Essayez le jeu pendant 60 minutes à compter de l&#x27;installation. Débloquez ensuite la version complète par un achat unique dans Google Play. Sans publicité ni abonnement.</p><p>Retrouvez le plaisir simple des jeux rétro : collectionnez les fruits, faites grandir le serpent et tentez de survivre toujours plus longtemps sur votre téléphone ou votre montre connectée.</p>"
+    },
+    "es": {
+      "title": "Retro Snake Classic",
+      "short": "Juego Snake clásico para Android y reloj Wear OS. Diversión arcade retro.",
+      "full": "Retro Snake Classic recupera el clásico juego Snake, el juego de la serpiente, para móviles y tablets Android y relojes inteligentes Wear OS. Guía a la serpiente, recoge fruta, hazla crecer y supera tu récord sin chocar. Una experiencia arcade retro fácil de aprender y difícil de dominar.\n\nSnake también en tu reloj Wear OS\nLa versión para smartwatch funciona por sí sola y está adaptada a pantallas pequeñas y redondas. Cambia de dirección deslizando el dedo y juega directamente en el reloj, sin abrir la aplicación en el móvil. También puedes disfrutar de una pantalla más grande en Android.\n\nCaracterísticas del juego clásico\n• Jugabilidad de Snake inspirada en los móviles de antes y el arcade retro.\n• Controles rápidos e intuitivos; gestos de deslizamiento en Wear OS.\n• Varios niveles de velocidad para adaptar el desafío.\n• Guardado de tu mejor puntuación para volver a batir el récord.\n• Efectos de sonido y vibración en dispositivos compatibles.\n• Modo vertical y horizontal en teléfonos y tablets Android.\n• Interfaz específica para relojes con Wear OS.\n\nPrueba de 60 minutos\nDisfruta de una prueba de 60 minutos desde la instalación. Después puedes desbloquear el juego completo mediante una compra única en Google Play. Sin anuncios y sin suscripciones.\n\nSi te gustan los juegos retro, los clásicos de móvil y superar récords, recoge fruta y descubre cuánto tiempo puedes mantener viva a tu serpiente, tanto en el móvil como en el reloj.",
+      "html": "<p>Retro Snake Classic recupera el clásico juego Snake, el juego de la serpiente, para móviles y tablets Android y relojes inteligentes Wear OS. Guía a la serpiente, recoge fruta, hazla crecer y supera tu récord sin chocar. Una experiencia arcade retro fácil de aprender y difícil de dominar.</p><p>Snake también en tu reloj Wear OS<br>La versión para smartwatch funciona por sí sola y está adaptada a pantallas pequeñas y redondas. Cambia de dirección deslizando el dedo y juega directamente en el reloj, sin abrir la aplicación en el móvil. También puedes disfrutar de una pantalla más grande en Android.</p><p>Características del juego clásico<br>• Jugabilidad de Snake inspirada en los móviles de antes y el arcade retro.<br>• Controles rápidos e intuitivos; gestos de deslizamiento en Wear OS.<br>• Varios niveles de velocidad para adaptar el desafío.<br>• Guardado de tu mejor puntuación para volver a batir el récord.<br>• Efectos de sonido y vibración en dispositivos compatibles.<br>• Modo vertical y horizontal en teléfonos y tablets Android.<br>• Interfaz específica para relojes con Wear OS.</p><p>Prueba de 60 minutos<br>Disfruta de una prueba de 60 minutos desde la instalación. Después puedes desbloquear el juego completo mediante una compra única en Google Play. Sin anuncios y sin suscripciones.</p><p>Si te gustan los juegos retro, los clásicos de móvil y superar récords, recoge fruta y descubre cuánto tiempo puedes mantener viva a tu serpiente, tanto en el móvil como en el reloj.</p>"
+    },
+    "it": {
+      "title": "RETRO SNAKE CLASSIC",
+      "short": "Gioco Snake classico per Android e smartwatch Wear OS. Arcade retrò.",
+      "full": "Retro Snake Classic riporta il classico gioco Snake, il gioco del serpente, su smartphone e tablet Android e sugli smartwatch Wear OS. Guida il serpente, raccogli la frutta, allunga il corpo e supera il tuo record evitando gli ostacoli. Le regole sono semplici, ma la sfida cresce a ogni mossa.\n\nSnake sul tuo orologio Wear OS\nLa versione per smartwatch è un gioco autonomo pensato per i piccoli schermi rotondi. Cambia direzione con semplici gesti e gioca direttamente sull'orologio, senza avviare l'app sul telefono. Preferisci uno schermo grande? Gioca su Android.\n\nLe funzioni del classico arcade\n• Gameplay Snake ispirato ai vecchi cellulari e ai giochi retrò.\n• Controlli fluidi e intuitivi, con gesti di scorrimento su Wear OS.\n• Più livelli di velocità per scegliere la difficoltà.\n• Salvataggio del punteggio migliore per battere il tuo record.\n• Effetti sonori e vibrazione sui dispositivi supportati.\n• Orientamento verticale e orizzontale su smartphone e tablet.\n• Interfaccia dedicata ai display degli smartwatch Wear OS.\n\nProva di 60 minuti\nProva il gioco per 60 minuti a partire dall'installazione. Per sbloccare la versione completa basta un acquisto una tantum su Google Play. Nessuna pubblicità e nessun abbonamento.\n\nRiscopri la semplicità dei giochi arcade classici: raccogli frutta, fai crescere il serpente e scopri quanto riesci a resistere sul telefono o sullo smartwatch.",
+      "html": "<p>Retro Snake Classic riporta il classico gioco Snake, il gioco del serpente, su smartphone e tablet Android e sugli smartwatch Wear OS. Guida il serpente, raccogli la frutta, allunga il corpo e supera il tuo record evitando gli ostacoli. Le regole sono semplici, ma la sfida cresce a ogni mossa.</p><p>Snake sul tuo orologio Wear OS<br>La versione per smartwatch è un gioco autonomo pensato per i piccoli schermi rotondi. Cambia direzione con semplici gesti e gioca direttamente sull&#x27;orologio, senza avviare l&#x27;app sul telefono. Preferisci uno schermo grande? Gioca su Android.</p><p>Le funzioni del classico arcade<br>• Gameplay Snake ispirato ai vecchi cellulari e ai giochi retrò.<br>• Controlli fluidi e intuitivi, con gesti di scorrimento su Wear OS.<br>• Più livelli di velocità per scegliere la difficoltà.<br>• Salvataggio del punteggio migliore per battere il tuo record.<br>• Effetti sonori e vibrazione sui dispositivi supportati.<br>• Orientamento verticale e orizzontale su smartphone e tablet.<br>• Interfaccia dedicata ai display degli smartwatch Wear OS.</p><p>Prova di 60 minuti<br>Prova il gioco per 60 minuti a partire dall&#x27;installazione. Per sbloccare la versione completa basta un acquisto una tantum su Google Play. Nessuna pubblicità e nessun abbonamento.</p><p>Riscopri la semplicità dei giochi arcade classici: raccogli frutta, fai crescere il serpente e scopri quanto riesci a resistere sul telefono o sullo smartwatch.</p>"
+    },
+    "pt-br": {
+      "title": "RETRO SNAKE CLASSIC",
+      "short": "Jogo da cobrinha clássico para Android e relógio Wear OS. Arcade retrô.",
+      "full": "Retro Snake Classic traz o clássico jogo da cobrinha, também conhecido como Snake, para celulares e tablets Android e relógios inteligentes Wear OS. Controle a cobra, colete frutas, cresça e tente bater seu recorde sem bater nas paredes ou no próprio corpo.\n\nJogo da cobrinha no relógio Wear OS\nA versão para smartwatch funciona de forma independente e foi feita para telas pequenas e redondas. Use gestos de deslizar para mudar de direção e jogue diretamente no relógio, sem precisar abrir o aplicativo no celular. Para uma tela maior, jogue no Android.\n\nRecursos do clássico jogo retrô\n• Jogabilidade Snake inspirada nos celulares antigos e no arcade.\n• Controles rápidos e simples, com gestos no Wear OS.\n• Vários níveis de velocidade para ajustar o desafio.\n• Recorde pessoal salvo para você tentar superar a própria pontuação.\n• Efeitos sonoros e vibração em dispositivos compatíveis.\n• Suporte a retrato e paisagem em celulares e tablets Android.\n• Interface própria para relógios com Wear OS.\n\nTeste por 60 minutos\nExperimente o jogo por 60 minutos a partir da instalação. Desbloqueie a versão completa com uma compra única pelo Google Play. Sem anúncios e sem assinaturas.\n\nSe você gosta de jogo da cobrinha, jogos de celular antigos e desafios de pontuação, reviva o clássico Snake no celular ou no relógio e veja quanto tempo consegue sobreviver.",
+      "html": "<p>Retro Snake Classic traz o clássico jogo da cobrinha, também conhecido como Snake, para celulares e tablets Android e relógios inteligentes Wear OS. Controle a cobra, colete frutas, cresça e tente bater seu recorde sem bater nas paredes ou no próprio corpo.</p><p>Jogo da cobrinha no relógio Wear OS<br>A versão para smartwatch funciona de forma independente e foi feita para telas pequenas e redondas. Use gestos de deslizar para mudar de direção e jogue diretamente no relógio, sem precisar abrir o aplicativo no celular. Para uma tela maior, jogue no Android.</p><p>Recursos do clássico jogo retrô<br>• Jogabilidade Snake inspirada nos celulares antigos e no arcade.<br>• Controles rápidos e simples, com gestos no Wear OS.<br>• Vários níveis de velocidade para ajustar o desafio.<br>• Recorde pessoal salvo para você tentar superar a própria pontuação.<br>• Efeitos sonoros e vibração em dispositivos compatíveis.<br>• Suporte a retrato e paisagem em celulares e tablets Android.<br>• Interface própria para relógios com Wear OS.</p><p>Teste por 60 minutos<br>Experimente o jogo por 60 minutos a partir da instalação. Desbloqueie a versão completa com uma compra única pelo Google Play. Sem anúncios e sem assinaturas.</p><p>Se você gosta de jogo da cobrinha, jogos de celular antigos e desafios de pontuação, reviva o clássico Snake no celular ou no relógio e veja quanto tempo consegue sobreviver.</p>"
+    },
+    "ja": {
+      "title": "Retro Snake Classic",
+      "short": "懐かしいスネークゲーム。AndroidスマホとWear OSスマートウォッチに対応。",
+      "full": "Retro Snake Classicは、昔の携帯電話で親しまれた定番のスネークゲーム（Snake）を、Androidスマートフォン・タブレットとWear OSスマートウォッチで楽しめるレトロなアーケードゲームです。ヘビを操作してフルーツを集め、体を伸ばしながら自己ベスト更新を目指しましょう。壁や自分の体への衝突には注意！\n\nWear OSの時計でもSnakeをプレイ\nスマートウォッチ向けの独立したバージョンを用意。小さな丸い画面に合わせた操作画面で、スワイプしてヘビの向きを変えられます。スマートフォン側のアプリを起動しなくても、時計だけで短いゲームを楽しめます。\n\nゲームの特徴\n• レトロな携帯電話を思わせるクラシックなスネークゲーム。\n• 直感的な操作と、Wear OSでのスワイプ操作。\n• 遊びやすい速度から高難度まで選べるスピード設定。\n• 最高得点を保存して自己記録の更新に挑戦。\n• 対応端末での効果音と振動フィードバック。\n• Androidスマホ・タブレットの縦画面と横画面に対応。\n• Wear OSの小さな画面向けに調整した専用レイアウト。\n\n60分間のお試しプレイ\nインストールから60分間の体験版を利用できます。製品版はGoogle Playでの一度きりの購入で解放可能。広告やサブスクリプションはありません。\n\nレトロゲームやスコアアタックが好きな方に。フルーツを集め、ヘビを伸ばし、スマホでもスマートウォッチでも最高記録を目指しましょう。",
+      "html": "<p>Retro Snake Classicは、昔の携帯電話で親しまれた定番のスネークゲーム（Snake）を、Androidスマートフォン・タブレットとWear OSスマートウォッチで楽しめるレトロなアーケードゲームです。ヘビを操作してフルーツを集め、体を伸ばしながら自己ベスト更新を目指しましょう。壁や自分の体への衝突には注意！</p><p>Wear OSの時計でもSnakeをプレイ<br>スマートウォッチ向けの独立したバージョンを用意。小さな丸い画面に合わせた操作画面で、スワイプしてヘビの向きを変えられます。スマートフォン側のアプリを起動しなくても、時計だけで短いゲームを楽しめます。</p><p>ゲームの特徴<br>• レトロな携帯電話を思わせるクラシックなスネークゲーム。<br>• 直感的な操作と、Wear OSでのスワイプ操作。<br>• 遊びやすい速度から高難度まで選べるスピード設定。<br>• 最高得点を保存して自己記録の更新に挑戦。<br>• 対応端末での効果音と振動フィードバック。<br>• Androidスマホ・タブレットの縦画面と横画面に対応。<br>• Wear OSの小さな画面向けに調整した専用レイアウト。</p><p>60分間のお試しプレイ<br>インストールから60分間の体験版を利用できます。製品版はGoogle Playでの一度きりの購入で解放可能。広告やサブスクリプションはありません。</p><p>レトロゲームやスコアアタックが好きな方に。フルーツを集め、ヘビを伸ばし、スマホでもスマートウォッチでも最高記録を目指しましょう。</p>"
+    },
+    "ko": {
+      "title": "Retro Snake Classic",
+      "short": "안드로이드와 Wear OS 시계에서 즐기는 클래식 스네이크 게임. 레트로 아케이드.",
+      "full": "Retro Snake Classic은 옛 휴대폰의 추억을 담은 클래식 스네이크 게임(Snake, 뱀 게임)입니다. Android 스마트폰과 태블릿은 물론 Wear OS 스마트워치에서도 즐길 수 있습니다. 뱀을 움직여 과일을 먹고 몸을 길게 만들며 충돌을 피하고 최고 점수에 도전하세요.\n\nWear OS 스마트워치에서도 플레이\n시계용 버전은 독립적으로 실행되며 작고 둥근 화면에 맞춰 설계되었습니다. 손가락으로 쓸어 방향을 바꾸고 휴대폰 앱을 실행하지 않아도 시계에서 바로 한 판을 즐길 수 있습니다.\n\n레트로 게임의 특징\n• 옛 휴대폰과 아케이드에서 영감을 받은 클래식 Snake 플레이.\n• 간단하고 반응이 빠른 조작, Wear OS 스와이프 조작.\n• 난이도를 조절할 수 있는 여러 속도 단계.\n• 개인 최고 점수 저장과 기록 갱신 도전.\n• 지원 기기에서 사운드 효과 및 진동 피드백.\n• Android 스마트폰과 태블릿의 세로·가로 화면 지원.\n• Wear OS 시계 화면에 맞춘 전용 게임 인터페이스.\n\n60분 체험판\n설치 시점부터 60분 동안 체험할 수 있습니다. 정식 버전은 Google Play에서 일회성 구매로 잠금 해제할 수 있습니다. 광고도 정기 구독도 없습니다.\n\n규칙은 쉽지만 뱀이 길어질수록 도전은 더 어려워집니다. 스마트폰 또는 스마트워치에서 과일을 모으고 최고의 기록을 세워 보세요.",
+      "html": "<p>Retro Snake Classic은 옛 휴대폰의 추억을 담은 클래식 스네이크 게임(Snake, 뱀 게임)입니다. Android 스마트폰과 태블릿은 물론 Wear OS 스마트워치에서도 즐길 수 있습니다. 뱀을 움직여 과일을 먹고 몸을 길게 만들며 충돌을 피하고 최고 점수에 도전하세요.</p><p>Wear OS 스마트워치에서도 플레이<br>시계용 버전은 독립적으로 실행되며 작고 둥근 화면에 맞춰 설계되었습니다. 손가락으로 쓸어 방향을 바꾸고 휴대폰 앱을 실행하지 않아도 시계에서 바로 한 판을 즐길 수 있습니다.</p><p>레트로 게임의 특징<br>• 옛 휴대폰과 아케이드에서 영감을 받은 클래식 Snake 플레이.<br>• 간단하고 반응이 빠른 조작, Wear OS 스와이프 조작.<br>• 난이도를 조절할 수 있는 여러 속도 단계.<br>• 개인 최고 점수 저장과 기록 갱신 도전.<br>• 지원 기기에서 사운드 효과 및 진동 피드백.<br>• Android 스마트폰과 태블릿의 세로·가로 화면 지원.<br>• Wear OS 시계 화면에 맞춘 전용 게임 인터페이스.</p><p>60분 체험판<br>설치 시점부터 60분 동안 체험할 수 있습니다. 정식 버전은 Google Play에서 일회성 구매로 잠금 해제할 수 있습니다. 광고도 정기 구독도 없습니다.</p><p>규칙은 쉽지만 뱀이 길어질수록 도전은 더 어려워집니다. 스마트폰 또는 스마트워치에서 과일을 모으고 최고의 기록을 세워 보세요.</p>"
+    },
+    "zh-cn": {
+      "title": "Retro Snake Classic",
+      "short": "经典贪吃蛇游戏，支持安卓手机和Wear OS智能手表，怀旧街机玩法。",
+      "full": "Retro Snake Classic 是一款经典贪吃蛇游戏，将老式手机上的 Snake 玩法带到 Android 手机、平板和 Wear OS 智能手表。控制小蛇收集水果，让身体越来越长，同时避开碰撞，挑战自己的最高分。规则简单，越玩越有挑战性。\n\n在 Wear OS 智能手表上玩贪吃蛇\n手表版可以独立运行，并针对小巧的圆形屏幕进行适配。用手指滑动改变方向，无须同时打开手机应用，就能在手表上轻松玩一局。喜欢大屏幕也可以选择 Android 手机或平板。\n\n经典复古游戏特色\n• 还原老式手机与街机风格的贪吃蛇玩法。\n• 操作简单灵敏，Wear OS 支持滑动操控。\n• 多档速度可选，从轻松体验到快速挑战。\n• 自动保存个人最高分，随时挑战新纪录。\n• 兼容设备上提供音效和振动反馈。\n• Android 手机和平板支持竖屏及横屏。\n• 针对 Wear OS 手表专门设计的游戏界面。\n\n60 分钟试用\n从安装开始可试用 60 分钟。完整版可通过 Google Play 一次性购买解锁。没有广告，也没有订阅。\n\n喜欢经典贪吃蛇、怀旧手机游戏或挑战高分？在手机或智能手表上收集水果，让小蛇不断变长，看看你能坚持多久。",
+      "html": "<p>Retro Snake Classic 是一款经典贪吃蛇游戏，将老式手机上的 Snake 玩法带到 Android 手机、平板和 Wear OS 智能手表。控制小蛇收集水果，让身体越来越长，同时避开碰撞，挑战自己的最高分。规则简单，越玩越有挑战性。</p><p>在 Wear OS 智能手表上玩贪吃蛇<br>手表版可以独立运行，并针对小巧的圆形屏幕进行适配。用手指滑动改变方向，无须同时打开手机应用，就能在手表上轻松玩一局。喜欢大屏幕也可以选择 Android 手机或平板。</p><p>经典复古游戏特色<br>• 还原老式手机与街机风格的贪吃蛇玩法。<br>• 操作简单灵敏，Wear OS 支持滑动操控。<br>• 多档速度可选，从轻松体验到快速挑战。<br>• 自动保存个人最高分，随时挑战新纪录。<br>• 兼容设备上提供音效和振动反馈。<br>• Android 手机和平板支持竖屏及横屏。<br>• 针对 Wear OS 手表专门设计的游戏界面。</p><p>60 分钟试用<br>从安装开始可试用 60 分钟。完整版可通过 Google Play 一次性购买解锁。没有广告，也没有订阅。</p><p>喜欢经典贪吃蛇、怀旧手机游戏或挑战高分？在手机或智能手表上收集水果，让小蛇不断变长，看看你能坚持多久。</p>"
+    },
+    "tr": {
+      "title": "Retro Snake Classic",
+      "short": "Android ve Wear OS saatler için klasik Snake, nostaljik yılan oyunu.",
+      "full": "Retro Snake Classic, klasik Snake yani yılan oyununu Android telefonlara, tabletlere ve Wear OS akıllı saatlere taşıyor. Nostaljik arcade oyununda yılanı yönlendir, meyveleri topla, uzamaya devam et ve çarpmadan en yüksek puanını geçmeye çalış.\n\nWear OS akıllı saatte Snake\nSaat sürümü bağımsız çalışır ve küçük, yuvarlak ekranlara göre hazırlanmıştır. Parmağını kaydırarak yön değiştir ve telefondaki uygulamayı açmadan doğrudan saatinde oyna. Daha büyük bir ekran istersen Android telefona veya tablete geç.\n\nKlasik retro oyunun özellikleri\n• Eski cep telefonlarından ve arcade oyunlarından ilham alan Snake deneyimi.\n• Hızlı, kolay kontroller ve Wear OS'ta kaydırma hareketleri.\n• Farklı zorluklar için birden fazla hız seviyesi.\n• Kişisel rekorunun kaydedilmesi ve yüksek skora ulaşma hedefi.\n• Desteklenen cihazlarda ses efektleri ve titreşim geri bildirimi.\n• Android telefon ve tabletlerde dikey ve yatay ekran desteği.\n• Wear OS saat ekranına özel oyun arayüzü.\n\n60 dakikalık deneme\nKurulumdan itibaren 60 dakika boyunca oyunu dene. Tam sürümü Google Play üzerinden tek seferlik satın almayla açabilirsin. Reklam ve abonelik yok.\n\nEski telefon oyunlarını özleyenler ve rekor kırmayı sevenler için: Meyveleri topla, yılanını büyüt ve ister telefonunda ister akıllı saatinde ne kadar dayanabildiğini gör.",
+      "html": "<p>Retro Snake Classic, klasik Snake yani yılan oyununu Android telefonlara, tabletlere ve Wear OS akıllı saatlere taşıyor. Nostaljik arcade oyununda yılanı yönlendir, meyveleri topla, uzamaya devam et ve çarpmadan en yüksek puanını geçmeye çalış.</p><p>Wear OS akıllı saatte Snake<br>Saat sürümü bağımsız çalışır ve küçük, yuvarlak ekranlara göre hazırlanmıştır. Parmağını kaydırarak yön değiştir ve telefondaki uygulamayı açmadan doğrudan saatinde oyna. Daha büyük bir ekran istersen Android telefona veya tablete geç.</p><p>Klasik retro oyunun özellikleri<br>• Eski cep telefonlarından ve arcade oyunlarından ilham alan Snake deneyimi.<br>• Hızlı, kolay kontroller ve Wear OS&#x27;ta kaydırma hareketleri.<br>• Farklı zorluklar için birden fazla hız seviyesi.<br>• Kişisel rekorunun kaydedilmesi ve yüksek skora ulaşma hedefi.<br>• Desteklenen cihazlarda ses efektleri ve titreşim geri bildirimi.<br>• Android telefon ve tabletlerde dikey ve yatay ekran desteği.<br>• Wear OS saat ekranına özel oyun arayüzü.</p><p>60 dakikalık deneme<br>Kurulumdan itibaren 60 dakika boyunca oyunu dene. Tam sürümü Google Play üzerinden tek seferlik satın almayla açabilirsin. Reklam ve abonelik yok.</p><p>Eski telefon oyunlarını özleyenler ve rekor kırmayı sevenler için: Meyveleri topla, yılanını büyüt ve ister telefonunda ister akıllı saatinde ne kadar dayanabildiğini gör.</p>"
+    },
+    "id": {
+      "title": "Retro Snake Classic",
+      "short": "Game Snake klasik di Android dan jam Wear OS. Arcade retro, kejar skor!",
+      "full": "Retro Snake Classic menghadirkan game Snake klasik, atau permainan ular, ke ponsel dan tablet Android serta smartwatch Wear OS. Arahkan ular, kumpulkan buah, buat tubuhnya semakin panjang, hindari tabrakan, dan pecahkan skor tertinggi dalam tantangan arcade bernuansa retro.\n\nMain Snake di jam tangan Wear OS\nVersi smartwatch merupakan game mandiri yang dirancang untuk layar kecil dan bulat. Geser jari untuk mengubah arah, lalu mainkan satu ronde langsung di jam tangan tanpa membuka aplikasi di ponsel. Kamu juga bisa bermain di layar Android yang lebih besar.\n\nFitur game ular klasik\n• Gameplay Snake yang terinspirasi ponsel lama dan game arcade retro.\n• Kontrol sederhana dan responsif, termasuk gestur geser di Wear OS.\n• Beberapa tingkat kecepatan untuk menyesuaikan tantangan.\n• Skor terbaik tersimpan untuk terus mengejar rekor pribadi.\n• Efek suara dan getaran pada perangkat yang mendukung.\n• Dukungan tampilan potret dan lanskap di ponsel serta tablet Android.\n• Antarmuka khusus untuk layar jam tangan Wear OS.\n\nUji coba 60 menit\nCoba game selama 60 menit sejak pemasangan. Buka versi lengkap lewat pembelian satu kali di Google Play. Tanpa iklan dan tanpa langganan.\n\nSuka game Snake, permainan ular jadul, atau mengejar skor tinggi? Kumpulkan buah, panjangkan ular, dan lihat berapa lama kamu mampu bertahan di ponsel maupun smartwatch.",
+      "html": "<p>Retro Snake Classic menghadirkan game Snake klasik, atau permainan ular, ke ponsel dan tablet Android serta smartwatch Wear OS. Arahkan ular, kumpulkan buah, buat tubuhnya semakin panjang, hindari tabrakan, dan pecahkan skor tertinggi dalam tantangan arcade bernuansa retro.</p><p>Main Snake di jam tangan Wear OS<br>Versi smartwatch merupakan game mandiri yang dirancang untuk layar kecil dan bulat. Geser jari untuk mengubah arah, lalu mainkan satu ronde langsung di jam tangan tanpa membuka aplikasi di ponsel. Kamu juga bisa bermain di layar Android yang lebih besar.</p><p>Fitur game ular klasik<br>• Gameplay Snake yang terinspirasi ponsel lama dan game arcade retro.<br>• Kontrol sederhana dan responsif, termasuk gestur geser di Wear OS.<br>• Beberapa tingkat kecepatan untuk menyesuaikan tantangan.<br>• Skor terbaik tersimpan untuk terus mengejar rekor pribadi.<br>• Efek suara dan getaran pada perangkat yang mendukung.<br>• Dukungan tampilan potret dan lanskap di ponsel serta tablet Android.<br>• Antarmuka khusus untuk layar jam tangan Wear OS.</p><p>Uji coba 60 menit<br>Coba game selama 60 menit sejak pemasangan. Buka versi lengkap lewat pembelian satu kali di Google Play. Tanpa iklan dan tanpa langganan.</p><p>Suka game Snake, permainan ular jadul, atau mengejar skor tinggi? Kumpulkan buah, panjangkan ular, dan lihat berapa lama kamu mampu bertahan di ponsel maupun smartwatch.</p>"
+    },
+    "ru": {
+      "title": "Retro Snake Classic",
+      "short": "Классическая игра Змейка на Android и часах Wear OS. Ретро-аркада.",
+      "full": "Retro Snake Classic — классическая игра «Змейка» (Snake) для телефонов и планшетов Android, а также умных часов Wear OS. Вспомните ретро-игры со старых телефонов: управляйте змейкой, собирайте фрукты, становитесь длиннее и побейте личный рекорд, избегая столкновений.\n\nЗмейка на умных часах Wear OS\nВерсия для часов работает самостоятельно и адаптирована к небольшому круглому экрану. Меняйте направление движением пальца и играйте прямо на часах — запускать игру на телефоне не требуется. Для большого игрового поля используйте Android-смартфон или планшет.\n\nВозможности ретро-игры\n• Знакомая механика Snake в стиле старых мобильных игр и аркад.\n• Удобное управление, включая жесты на Wear OS.\n• Несколько уровней скорости для разных уровней сложности.\n• Сохранение личного рекорда и возможность улучшать результат.\n• Звуковые эффекты и вибрация на поддерживаемых устройствах.\n• Вертикальная и горизонтальная ориентация на телефонах и планшетах.\n• Отдельный интерфейс для дисплея часов Wear OS.\n\nПробный период 60 минут\nИгра доступна для ознакомления в течение 60 минут с момента установки. Полную версию можно открыть разовой покупкой через Google Play. Без рекламы и подписок.\n\nЛюбите игру Змейка, ретро-аркады и простые игры на рекорд? Собирайте фрукты, удлиняйте змейку и проверьте, сколько продержитесь на телефоне или умных часах.",
+      "html": "<p>Retro Snake Classic — классическая игра «Змейка» (Snake) для телефонов и планшетов Android, а также умных часов Wear OS. Вспомните ретро-игры со старых телефонов: управляйте змейкой, собирайте фрукты, становитесь длиннее и побейте личный рекорд, избегая столкновений.</p><p>Змейка на умных часах Wear OS<br>Версия для часов работает самостоятельно и адаптирована к небольшому круглому экрану. Меняйте направление движением пальца и играйте прямо на часах — запускать игру на телефоне не требуется. Для большого игрового поля используйте Android-смартфон или планшет.</p><p>Возможности ретро-игры<br>• Знакомая механика Snake в стиле старых мобильных игр и аркад.<br>• Удобное управление, включая жесты на Wear OS.<br>• Несколько уровней скорости для разных уровней сложности.<br>• Сохранение личного рекорда и возможность улучшать результат.<br>• Звуковые эффекты и вибрация на поддерживаемых устройствах.<br>• Вертикальная и горизонтальная ориентация на телефонах и планшетах.<br>• Отдельный интерфейс для дисплея часов Wear OS.</p><p>Пробный период 60 минут<br>Игра доступна для ознакомления в течение 60 минут с момента установки. Полную версию можно открыть разовой покупкой через Google Play. Без рекламы и подписок.</p><p>Любите игру Змейка, ретро-аркады и простые игры на рекорд? Собирайте фрукты, удлиняйте змейку и проверьте, сколько продержитесь на телефоне или умных часах.</p>"
+    },
+    "uk": {
+      "title": "Retro Snake Classic",
+      "short": "Класична гра Змійка для Android і годинника Wear OS. Ретроаркада.",
+      "full": "Retro Snake Classic — класична гра «Змійка» (Snake) для телефонів і планшетів Android, а також розумних годинників Wear OS. Згадайте старі мобільні ігри: керуйте змійкою, збирайте фрукти, ставайте довшими та бийте власний рекорд, уникаючи зіткнень.\n\nЗмійка на годиннику Wear OS\nВерсія для смартгодинника працює самостійно й адаптована до невеликого круглого екрана. Змінюйте напрямок жестами та грайте безпосередньо на годиннику, не запускаючи застосунок на телефоні. Для більшого поля можна грати на Android.\n\nМожливості класичної ретрогри\n• Знайома механіка Snake у стилі старих телефонів і аркад.\n• Просте, чутливе керування та жести на Wear OS.\n• Кілька рівнів швидкості для вибору складності.\n• Збереження найкращого результату для нових рекордів.\n• Звукові ефекти й вібрація на сумісних пристроях.\n• Підтримка вертикального й горизонтального екрана на телефоні та планшеті.\n• Окремий інтерфейс, пристосований до екрана годинника Wear OS.\n\n60-хвилинна пробна версія\nВипробуйте гру протягом 60 хвилин від встановлення. Повну версію можна розблокувати одноразовою покупкою в Google Play. Без реклами та передплат.\n\nЛюбите класичну Змійку, ретроігри й змагання за рекорд? Збирайте фрукти, подовжуйте змійку та перевіряйте, скільки протримаєтеся на телефоні чи смартгодиннику.",
+      "html": "<p>Retro Snake Classic — класична гра «Змійка» (Snake) для телефонів і планшетів Android, а також розумних годинників Wear OS. Згадайте старі мобільні ігри: керуйте змійкою, збирайте фрукти, ставайте довшими та бийте власний рекорд, уникаючи зіткнень.</p><p>Змійка на годиннику Wear OS<br>Версія для смартгодинника працює самостійно й адаптована до невеликого круглого екрана. Змінюйте напрямок жестами та грайте безпосередньо на годиннику, не запускаючи застосунок на телефоні. Для більшого поля можна грати на Android.</p><p>Можливості класичної ретрогри<br>• Знайома механіка Snake у стилі старих телефонів і аркад.<br>• Просте, чутливе керування та жести на Wear OS.<br>• Кілька рівнів швидкості для вибору складності.<br>• Збереження найкращого результату для нових рекордів.<br>• Звукові ефекти й вібрація на сумісних пристроях.<br>• Підтримка вертикального й горизонтального екрана на телефоні та планшеті.<br>• Окремий інтерфейс, пристосований до екрана годинника Wear OS.</p><p>60-хвилинна пробна версія<br>Випробуйте гру протягом 60 хвилин від встановлення. Повну версію можна розблокувати одноразовою покупкою в Google Play. Без реклами та передплат.</p><p>Любите класичну Змійку, ретроігри й змагання за рекорд? Збирайте фрукти, подовжуйте змійку та перевіряйте, скільки протримаєтеся на телефоні чи смартгодиннику.</p>"
+    }
+  },
+  "store": "https://play.google.com/store/apps/details?id=pl.obdstudio.retrosnakeclassic",
+  "status": "available",
+  "privacy": "",
+  "folders": [
+    38
+  ],
+  "cover": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/a922ef47bee918-thumb.webp",
+  "coverFull": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/snake-classic/a922ef47bee918.webp",
+  "images": 25,
+  "videos": 1
+}

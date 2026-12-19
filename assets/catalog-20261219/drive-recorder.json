@@ -1,0 +1,149 @@
+{
+  "id": "drive-recorder",
+  "name": "Drive Recorder",
+  "kind": "apps",
+  "platforms": [
+    "phone"
+  ],
+  "aliases": [
+    "drive-recorder"
+  ],
+  "gallery": [
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/REJESTRATOR%20JAZDY/REJESTRATOR%201.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/REJESTRATOR%20JAZDY/REJESTRATOR%201.png",
+      "alt": "Drive Recorder",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/REJESTRATOR%20JAZDY/REJESTRATOR%202.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/REJESTRATOR%20JAZDY/REJESTRATOR%202.png",
+      "alt": "Drive Recorder",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/REJESTRATOR%20JAZDY/REJESTRATOR%203.png",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/REJESTRATOR%20JAZDY/REJESTRATOR%203.png",
+      "alt": "Drive Recorder",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/drive-recorder/40182637860903.mp4",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/drive-recorder/40182637860903-poster.webp",
+      "alt": "Drive Recorder",
+      "type": "video",
+      "width": 480,
+      "height": 1040,
+      "duration": 40.155844,
+      "source": "supplied"
+    }
+  ],
+  "descriptions": {
+    "en": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included."
+    },
+    "pl": {
+      "title": "Drive Recorder",
+      "short": "Rejestrator jazdy Full HD z GPS i narzędziami dla kierowcy.",
+      "html": "<p>Zmień telefon z Androidem w rejestrator jazdy. Aplikacja oferuje interfejs w stylu samochodowego kokpitu, nagrywanie tras, informacje GPS, nagrywanie w pętli, zarządzanie pamięcią i szybki dostęp do funkcji nagrywania.</p><p><strong>Bez reklam. Bez subskrypcji.</strong> Jednorazowy zakup, a kolejne aktualizacje ARVION są wliczone.</p>",
+      "full": "Zmień telefon z Androidem w rejestrator jazdy. Aplikacja oferuje interfejs w stylu samochodowego kokpitu, nagrywanie tras, informacje GPS, nagrywanie w pętli, zarządzanie pamięcią i szybki dostęp do funkcji nagrywania. Bez reklam. Bez subskrypcji. Jednorazowy zakup, a kolejne aktualizacje ARVION są wliczone."
+    },
+    "de": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "fr": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "es": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "it": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "pt-br": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "ja": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "ko": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "zh-cn": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "tr": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "id": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "ru": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    },
+    "uk": {
+      "title": "Drive Recorder",
+      "short": "Full HD driving recorder with GPS and road-focused tools.",
+      "html": "<p>Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools.</p><p><strong>No ads. No subscriptions.</strong> One purchase with future ARVION updates included.</p>",
+      "full": "Turn your Android phone into a driving recorder. The application offers a dashboard-style interface for recording journeys, GPS information, loop recording, storage management and quick access to recording tools. No ads. No subscriptions. One purchase with future ARVION updates included.",
+      "fallback": "en"
+    }
+  },
+  "store": "https://play.google.com/store/apps/details?id=pl.obdactiveexhaust.app",
+  "status": "available",
+  "privacy": "",
+  "cover": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/REJESTRATOR%20JAZDY/REJESTRATOR%201.png",
+  "coverFull": "https://lukaszednarski998.github.io/privacy-policy.html/assets/imported-new-products/STRONA%20INTERNETOWA/REJESTRATOR%20JAZDY/REJESTRATOR%201.png",
+  "images": 3,
+  "videos": 1
+}

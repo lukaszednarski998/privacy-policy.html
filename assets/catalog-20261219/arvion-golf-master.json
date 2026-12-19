@@ -1,0 +1,242 @@
+{
+  "id": "arvion-golf-master",
+  "name": "ARVION GOLF MASTER",
+  "kind": "games",
+  "platforms": [
+    "phone",
+    "watch"
+  ],
+  "aliases": [
+    "arvion-golf-master",
+    "arvion-golf-master-watch"
+  ],
+  "gallery": [
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/d33601cf3082e3.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/d33601cf3082e3-thumb.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "width": 1920,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/4fb543657ba58c.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/4fb543657ba58c-thumb.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "width": 1920,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/acad4d828d54e4.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/acad4d828d54e4-thumb.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "width": 1920,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-04.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/66f7369f234646-thumb.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "width": 1920,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/1b74c229dc9c32.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/1b74c229dc9c32-thumb.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "width": 1920,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/88bd0b681af2b0.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/88bd0b681af2b0-thumb.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "width": 1920,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/5f5c0ed7c0570a.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/5f5c0ed7c0570a-thumb.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "width": 1920,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/0e68484b95373c.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/0e68484b95373c-thumb.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "width": 1920,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-01.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-01.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-02.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-02.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-03.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-03.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-05.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-05.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-06.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-06.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-07.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-07.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-08.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/image-08.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "image",
+      "source": "existing"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-golf-master/video-01.mp4",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/4a5f7aec2b6c86-poster.webp",
+      "alt": "ARVION GOLF MASTER",
+      "type": "video",
+      "width": 384,
+      "height": 384,
+      "duration": 60.506156,
+      "source": "supplied"
+    }
+  ],
+  "descriptions": {
+    "en": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Golf for Android phones and Wear OS watches. Aim, swing and play on your phone or wrist.",
+      "html": "<p>Golf for Android phones and Wear OS watches. Aim, swing and play on your phone or wrist.</p>",
+      "full": "Golf for Android phones and Wear OS watches. Aim, swing and play on your phone or wrist."
+    },
+    "pl": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Golf na telefony Android i zegarki Wear OS. Celuj, wykonuj zamach i graj na telefonie lub nadgarstku.",
+      "html": "<p>Golf na telefony Android i zegarki Wear OS. Celuj, wykonuj zamach i graj na telefonie lub nadgarstku.</p>",
+      "full": "Golf na telefony Android i zegarki Wear OS. Celuj, wykonuj zamach i graj na telefonie lub nadgarstku."
+    },
+    "de": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Golf für Android-Smartphones und Wear-OS-Uhren. Zielen, schwingen und auf dem Smartphone oder am Handgelenk spielen.",
+      "html": "<p><strong>Jetzt verfügbar</strong></p><p>Golf für Android-Smartphones und Wear-OS-Uhren. Zielen, schwingen und auf dem Smartphone oder am Handgelenk spielen.</p>",
+      "full": "Jetzt verfügbar Golf für Android-Smartphones und Wear-OS-Uhren. Zielen, schwingen und auf dem Smartphone oder am Handgelenk spielen."
+    },
+    "fr": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Du golf sur téléphone Android et montre Wear OS. Visez, frappez et jouez sur votre téléphone ou au poignet.",
+      "html": "<p><strong>Disponible maintenant</strong></p><p>Du golf sur téléphone Android et montre Wear OS. Visez, frappez et jouez sur votre téléphone ou au poignet.</p>",
+      "full": "Disponible maintenant Du golf sur téléphone Android et montre Wear OS. Visez, frappez et jouez sur votre téléphone ou au poignet."
+    },
+    "es": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Golf para teléfonos Android y relojes Wear OS. Apunta, golpea y juega en el teléfono o en tu muñeca.",
+      "html": "<p><strong>Ya disponible</strong></p><p>Golf para teléfonos Android y relojes Wear OS. Apunta, golpea y juega en el teléfono o en tu muñeca.</p>",
+      "full": "Ya disponible Golf para teléfonos Android y relojes Wear OS. Apunta, golpea y juega en el teléfono o en tu muñeca."
+    },
+    "it": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Golf per telefoni Android e orologi Wear OS. Mira, colpisci e gioca sul telefono o al polso.",
+      "html": "<p><strong>Disponibile ora</strong></p><p>Golf per telefoni Android e orologi Wear OS. Mira, colpisci e gioca sul telefono o al polso.</p>",
+      "full": "Disponibile ora Golf per telefoni Android e orologi Wear OS. Mira, colpisci e gioca sul telefono o al polso."
+    },
+    "pt-br": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Golfe para celulares Android e relógios Wear OS. Mire, faça a tacada e jogue no celular ou no pulso.",
+      "html": "<p><strong>Já disponível</strong></p><p>Golfe para celulares Android e relógios Wear OS. Mire, faça a tacada e jogue no celular ou no pulso.</p>",
+      "full": "Já disponível Golfe para celulares Android e relógios Wear OS. Mire, faça a tacada e jogue no celular ou no pulso."
+    },
+    "ja": {
+      "title": "ARVION GOLF MASTER",
+      "short": "AndroidスマートフォンとWear OSウォッチ向けのゴルフゲーム。狙いを定めてスイングし、スマートフォンや手首でプレイ。",
+      "html": "<p><strong>配信中</strong></p><p>AndroidスマートフォンとWear OSウォッチ向けのゴルフゲーム。狙いを定めてスイングし、スマートフォンや手首でプレイ。</p>",
+      "full": "配信中 AndroidスマートフォンとWear OSウォッチ向けのゴルフゲーム。狙いを定めてスイングし、スマートフォンや手首でプレイ。"
+    },
+    "ko": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Android 휴대전화와 Wear OS 시계를 위한 골프 게임. 조준하고 스윙하며 휴대전화나 손목에서 즐기세요.",
+      "html": "<p><strong>지금 이용 가능</strong></p><p>Android 휴대전화와 Wear OS 시계를 위한 골프 게임. 조준하고 스윙하며 휴대전화나 손목에서 즐기세요.</p>",
+      "full": "지금 이용 가능 Android 휴대전화와 Wear OS 시계를 위한 골프 게임. 조준하고 스윙하며 휴대전화나 손목에서 즐기세요."
+    },
+    "zh-cn": {
+      "title": "ARVION GOLF MASTER",
+      "short": "适用于 Android 手机和 Wear OS 手表的高尔夫游戏。瞄准、挥杆，在手机或手腕上畅玩。",
+      "html": "<p><strong>现已上线</strong></p><p>适用于 Android 手机和 Wear OS 手表的高尔夫游戏。瞄准、挥杆，在手机或手腕上畅玩。</p>",
+      "full": "现已上线 适用于 Android 手机和 Wear OS 手表的高尔夫游戏。瞄准、挥杆，在手机或手腕上畅玩。"
+    },
+    "tr": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Android telefonlar ve Wear OS saatler için golf. Nişan alın, vuruş yapın; telefonda veya bileğinizde oynayın.",
+      "html": "<p><strong>Şimdi mevcut</strong></p><p>Android telefonlar ve Wear OS saatler için golf. Nişan alın, vuruş yapın; telefonda veya bileğinizde oynayın.</p>",
+      "full": "Şimdi mevcut Android telefonlar ve Wear OS saatler için golf. Nişan alın, vuruş yapın; telefonda veya bileğinizde oynayın."
+    },
+    "id": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Golf untuk ponsel Android dan jam Wear OS. Bidik, ayunkan, dan bermain di ponsel atau pergelangan tangan.",
+      "html": "<p><strong>Tersedia sekarang</strong></p><p>Golf untuk ponsel Android dan jam Wear OS. Bidik, ayunkan, dan bermain di ponsel atau pergelangan tangan.</p>",
+      "full": "Tersedia sekarang Golf untuk ponsel Android dan jam Wear OS. Bidik, ayunkan, dan bermain di ponsel atau pergelangan tangan."
+    },
+    "ru": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Гольф для телефонов Android и часов Wear OS. Цельтесь, делайте замах и играйте на телефоне или запястье.",
+      "html": "<p><strong>Уже доступно</strong></p><p>Гольф для телефонов Android и часов Wear OS. Цельтесь, делайте замах и играйте на телефоне или запястье.</p>",
+      "full": "Уже доступно Гольф для телефонов Android и часов Wear OS. Цельтесь, делайте замах и играйте на телефоне или запястье."
+    },
+    "uk": {
+      "title": "ARVION GOLF MASTER",
+      "short": "Гольф для телефонів Android і годинників Wear OS. Цільтеся, робіть замах і грайте на телефоні або зап’ясті.",
+      "html": "<p><strong>Вже доступно</strong></p><p>Гольф для телефонів Android і годинників Wear OS. Цільтеся, робіть замах і грайте на телефоні або зап’ясті.</p>",
+      "full": "Вже доступно Гольф для телефонів Android і годинників Wear OS. Цільтеся, робіть замах і грайте на телефоні або зап’ясті."
+    }
+  },
+  "store": "https://play.google.com/store/apps/details?id=com.arvion.golfmaster",
+  "status": "available",
+  "privacy": "",
+  "folders": [
+    7
+  ],
+  "cover": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/d33601cf3082e3-thumb.webp",
+  "coverFull": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-golf-master/d33601cf3082e3.webp",
+  "images": 15,
+  "videos": 1
+}

@@ -1,0 +1,335 @@
+{
+  "id": "inspect-2-watch",
+  "name": "INSPECT 2 WATCH",
+  "kind": "apps",
+  "platforms": [
+    "phone",
+    "watch"
+  ],
+  "aliases": [
+    "inspect-2-watch"
+  ],
+  "gallery": [
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/0e3da5554e9270.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/0e3da5554e9270-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1448,
+      "height": 1086,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/coming-soon/inspect-2-watch-1.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/83acaa41446d1d-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1920,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/coming-soon/inspect-2-watch-2.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/84827d36f3b309-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/coming-soon/inspect-2-watch-3.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/590ef4668c3f7d-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1920,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/6348c290712cc3.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/6348c290712cc3-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/d8673958fbd2ab.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/d8673958fbd2ab-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/6b12dea365b766.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/6b12dea365b766-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1920,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/8baf99ddad7541.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/8baf99ddad7541-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1920,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/d21a45be24dd6d.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/d21a45be24dd6d-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/ead2b0a5535fb3.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/ead2b0a5535fb3-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1920,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/7150e508772602.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/7150e508772602-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/coming-soon/inspect-2-watch-4.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/b946902cecb21f-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1920,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/coming-soon/inspect-2-watch-5.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/9cfaa6f522ba66-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/317a24d9d8b08d.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/317a24d9d8b08d-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1920,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/81aa844bb6e228.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/81aa844bb6e228-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/59906931dbbea1.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/59906931dbbea1-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1920,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/d72824b8aaff46.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/d72824b8aaff46-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1080,
+      "height": 1080,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/6b721cd41708a1.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/6b721cd41708a1-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/coming-soon/inspect-2-watch-6.png",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/2583c59c39c347-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 941,
+      "height": 1672,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/24ee5a6739561e.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/24ee5a6739561e-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1122,
+      "height": 1402,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/86167a8276a582.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/86167a8276a582-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/56016d9f29e817.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/56016d9f29e817-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/ee667478417413.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/ee667478417413-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/5fa9a66cefd096.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/5fa9a66cefd096-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/b40dd1b78afac1.webp",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/b40dd1b78afac1-thumb.webp",
+      "alt": "INSPECT 2 WATCH",
+      "type": "image",
+      "width": 1254,
+      "height": 1254,
+      "source": "supplied"
+    }
+  ],
+  "descriptions": {
+    "en": {
+      "title": "INSPECT 2 WATCH",
+      "short": "View USB, Wi-Fi, and phone inspection cameras on your Wear OS watch.",
+      "full": "INSPECT 2 WATCH turns a compatible Wear OS watch into a convenient inspection-camera monitor.\n\nChoose your video source:\n• a UVC inspection camera connected to the phone through USB-C/OTG,\n• a Wi-Fi camera providing an MJPEG stream,\n• the phone’s front or rear camera.\n\nVideo can travel directly from the phone to the watch over local Wi-Fi or a hotspot created by the phone, with no internet connection required. An optional internet mode through your own relay server is also available.\n\nKey features:\n• LIVE preview on the phone and Wear OS watch,\n• direct local connection through the phone hotspot,\n• automatic Wi-Fi camera reconnection,\n• optional audio from the phone microphone,\n• MP4 video recording,\n• session, recording, and microphone controls from the watch,\n• interface available in 14 languages.\n\nThe app includes a 60-minute trial starting at first installation. Continued use requires one one-time purchase of the full version. No ads and no subscriptions.\n\nUSB compatibility depends on UVC support in the camera, phone, and OTG adapter. A Wi-Fi camera must provide a compatible MJPEG stream.",
+      "html": "<p>INSPECT 2 WATCH turns a compatible Wear OS watch into a convenient inspection-camera monitor.</p><p>Choose your video source:<br>• a UVC inspection camera connected to the phone through USB-C/OTG,<br>• a Wi-Fi camera providing an MJPEG stream,<br>• the phone’s front or rear camera.</p><p>Video can travel directly from the phone to the watch over local Wi-Fi or a hotspot created by the phone, with no internet connection required. An optional internet mode through your own relay server is also available.</p><p>Key features:<br>• LIVE preview on the phone and Wear OS watch,<br>• direct local connection through the phone hotspot,<br>• automatic Wi-Fi camera reconnection,<br>• optional audio from the phone microphone,<br>• MP4 video recording,<br>• session, recording, and microphone controls from the watch,<br>• interface available in 14 languages.</p><p>The app includes a 60-minute trial starting at first installation. Continued use requires one one-time purchase of the full version. No ads and no subscriptions.</p><p>USB compatibility depends on UVC support in the camera, phone, and OTG adapter. A Wi-Fi camera must provide a compatible MJPEG stream.</p>"
+    },
+    "pl": {
+      "title": "INSPECT 2 WATCH",
+      "short": "Podgląd kamer inspekcyjnych USB, Wi-Fi i telefonu na zegarku Wear OS.",
+      "full": "INSPECT 2 WATCH zamienia zgodny zegarek Wear OS w wygodny ekran podglądu kamery inspekcyjnej.\n\nWybierz źródło obrazu:\n• kamera inspekcyjna UVC podłączona do telefonu przez USB-C/OTG,\n• kamera Wi-Fi udostępniająca strumień MJPEG,\n• przednia lub tylna kamera telefonu.\n\nObraz może być przesyłany bezpośrednio z telefonu do zegarka przez lokalną sieć Wi-Fi lub hotspot utworzony przez telefon — bez dostępu do internetu. Dostępny jest też opcjonalny tryb internetowy przez własny serwer relay.\n\nNajważniejsze funkcje:\n• podgląd LIVE na telefonie i zegarku Wear OS,\n• lokalne połączenie przez hotspot telefonu,\n• automatyczne ponawianie połączenia z kamerą Wi-Fi,\n• opcjonalny dźwięk z mikrofonu telefonu,\n• nagrywanie obrazu do plików MP4,\n• sterowanie sesją, nagrywaniem i mikrofonem z zegarka,\n• 14 języków interfejsu.\n\nAplikacja oferuje 60 minut na test od pierwszej instalacji. Dalsze korzystanie wymaga jednorazowego zakupu pełnej wersji. Bez reklam i bez subskrypcji.\n\nZgodność kamery USB zależy od obsługi standardu UVC przez kamerę, telefon i adapter OTG. Kamera Wi-Fi musi udostępniać zgodny strumień MJPEG.",
+      "html": "<p>INSPECT 2 WATCH zamienia zgodny zegarek Wear OS w wygodny ekran podglądu kamery inspekcyjnej.</p><p>Wybierz źródło obrazu:<br>• kamera inspekcyjna UVC podłączona do telefonu przez USB-C/OTG,<br>• kamera Wi-Fi udostępniająca strumień MJPEG,<br>• przednia lub tylna kamera telefonu.</p><p>Obraz może być przesyłany bezpośrednio z telefonu do zegarka przez lokalną sieć Wi-Fi lub hotspot utworzony przez telefon — bez dostępu do internetu. Dostępny jest też opcjonalny tryb internetowy przez własny serwer relay.</p><p>Najważniejsze funkcje:<br>• podgląd LIVE na telefonie i zegarku Wear OS,<br>• lokalne połączenie przez hotspot telefonu,<br>• automatyczne ponawianie połączenia z kamerą Wi-Fi,<br>• opcjonalny dźwięk z mikrofonu telefonu,<br>• nagrywanie obrazu do plików MP4,<br>• sterowanie sesją, nagrywaniem i mikrofonem z zegarka,<br>• 14 języków interfejsu.</p><p>Aplikacja oferuje 60 minut na test od pierwszej instalacji. Dalsze korzystanie wymaga jednorazowego zakupu pełnej wersji. Bez reklam i bez subskrypcji.</p><p>Zgodność kamery USB zależy od obsługi standardu UVC przez kamerę, telefon i adapter OTG. Kamera Wi-Fi musi udostępniać zgodny strumień MJPEG.</p>"
+    },
+    "de": {
+      "title": "INSPECT 2 WATCH",
+      "short": "USB-, WLAN- und Handykameras auf der Wear OS-Uhr anzeigen.",
+      "full": "INSPECT 2 WATCH macht eine kompatible Wear OS-Uhr zum praktischen Monitor für Inspektionskameras.\n\nWählen Sie die Bildquelle:\n• UVC-Inspektionskamera über USB-C/OTG am Smartphone,\n• WLAN-Kamera mit MJPEG-Stream,\n• Front- oder Rückkamera des Smartphones.\n\nDas Bild kann über lokales WLAN oder einen vom Smartphone erstellten Hotspot direkt an die Uhr übertragen werden — ohne Internetzugang. Optional ist ein Internetmodus über Ihren eigenen Relay-Server verfügbar.\n\nFunktionen:\n• LIVE-Vorschau auf Smartphone und Wear OS-Uhr,\n• direkte lokale Verbindung über den Smartphone-Hotspot,\n• automatische Wiederverbindung der WLAN-Kamera,\n• optionaler Ton vom Smartphone-Mikrofon,\n• MP4-Videoaufnahme,\n• Steuerung von Sitzung, Aufnahme und Mikrofon über die Uhr,\n• Benutzeroberfläche in 14 Sprachen.\n\nDie App enthält einen 60-minütigen Testzeitraum ab der ersten Installation. Danach ist ein einmaliger Kauf der Vollversion erforderlich. Keine Werbung und kein Abonnement.\n\nDie USB-Kompatibilität hängt von der UVC-Unterstützung der Kamera, des Smartphones und des OTG-Adapters ab. Die WLAN-Kamera muss einen kompatiblen MJPEG-Stream bereitstellen.",
+      "html": "<p>INSPECT 2 WATCH macht eine kompatible Wear OS-Uhr zum praktischen Monitor für Inspektionskameras.</p><p>Wählen Sie die Bildquelle:<br>• UVC-Inspektionskamera über USB-C/OTG am Smartphone,<br>• WLAN-Kamera mit MJPEG-Stream,<br>• Front- oder Rückkamera des Smartphones.</p><p>Das Bild kann über lokales WLAN oder einen vom Smartphone erstellten Hotspot direkt an die Uhr übertragen werden — ohne Internetzugang. Optional ist ein Internetmodus über Ihren eigenen Relay-Server verfügbar.</p><p>Funktionen:<br>• LIVE-Vorschau auf Smartphone und Wear OS-Uhr,<br>• direkte lokale Verbindung über den Smartphone-Hotspot,<br>• automatische Wiederverbindung der WLAN-Kamera,<br>• optionaler Ton vom Smartphone-Mikrofon,<br>• MP4-Videoaufnahme,<br>• Steuerung von Sitzung, Aufnahme und Mikrofon über die Uhr,<br>• Benutzeroberfläche in 14 Sprachen.</p><p>Die App enthält einen 60-minütigen Testzeitraum ab der ersten Installation. Danach ist ein einmaliger Kauf der Vollversion erforderlich. Keine Werbung und kein Abonnement.</p><p>Die USB-Kompatibilität hängt von der UVC-Unterstützung der Kamera, des Smartphones und des OTG-Adapters ab. Die WLAN-Kamera muss einen kompatiblen MJPEG-Stream bereitstellen.</p>"
+    },
+    "fr": {
+      "title": "INSPECT 2 WATCH",
+      "short": "Affichez les caméras USB, Wi-Fi et du téléphone sur votre montre Wear OS.",
+      "full": "INSPECT 2 WATCH transforme une montre Wear OS compatible en moniteur pratique pour caméra d’inspection.\n\nChoisissez la source vidéo :\n• caméra d’inspection UVC reliée au téléphone par USB-C/OTG,\n• caméra Wi-Fi fournissant un flux MJPEG,\n• caméra avant ou arrière du téléphone.\n\nLa vidéo peut être envoyée directement du téléphone à la montre par le réseau Wi-Fi local ou le point d’accès créé par le téléphone, sans connexion Internet. Un mode Internet facultatif via votre propre serveur relay est également disponible.\n\nFonctions principales :\n• aperçu LIVE sur le téléphone et la montre Wear OS,\n• connexion locale directe par le point d’accès du téléphone,\n• reconnexion automatique de la caméra Wi-Fi,\n• son facultatif du microphone du téléphone,\n• enregistrement vidéo MP4,\n• commandes de session, d’enregistrement et du microphone depuis la montre,\n• interface en 14 langues.\n\nL’application comprend un essai de 60 minutes à compter de la première installation. Un achat unique de la version complète est ensuite requis. Sans publicité et sans abonnement.\n\nLa compatibilité USB dépend de la prise en charge UVC par la caméra, le téléphone et l’adaptateur OTG. La caméra Wi-Fi doit fournir un flux MJPEG compatible.",
+      "html": "<p>INSPECT 2 WATCH transforme une montre Wear OS compatible en moniteur pratique pour caméra d’inspection.</p><p>Choisissez la source vidéo :<br>• caméra d’inspection UVC reliée au téléphone par USB-C/OTG,<br>• caméra Wi-Fi fournissant un flux MJPEG,<br>• caméra avant ou arrière du téléphone.</p><p>La vidéo peut être envoyée directement du téléphone à la montre par le réseau Wi-Fi local ou le point d’accès créé par le téléphone, sans connexion Internet. Un mode Internet facultatif via votre propre serveur relay est également disponible.</p><p>Fonctions principales :<br>• aperçu LIVE sur le téléphone et la montre Wear OS,<br>• connexion locale directe par le point d’accès du téléphone,<br>• reconnexion automatique de la caméra Wi-Fi,<br>• son facultatif du microphone du téléphone,<br>• enregistrement vidéo MP4,<br>• commandes de session, d’enregistrement et du microphone depuis la montre,<br>• interface en 14 langues.</p><p>L’application comprend un essai de 60 minutes à compter de la première installation. Un achat unique de la version complète est ensuite requis. Sans publicité et sans abonnement.</p><p>La compatibilité USB dépend de la prise en charge UVC par la caméra, le téléphone et l’adaptateur OTG. La caméra Wi-Fi doit fournir un flux MJPEG compatible.</p>"
+    },
+    "es": {
+      "title": "INSPECT 2 WATCH",
+      "short": "Mira cámaras USB, Wi-Fi y del teléfono en tu reloj Wear OS.",
+      "full": "INSPECT 2 WATCH convierte un reloj Wear OS compatible en un práctico monitor para cámaras de inspección.\n\nElige la fuente de vídeo:\n• cámara de inspección UVC conectada al teléfono mediante USB-C/OTG,\n• cámara Wi-Fi que proporcione una transmisión MJPEG,\n• cámara frontal o trasera del teléfono.\n\nEl vídeo puede enviarse directamente del teléfono al reloj mediante la red Wi-Fi local o el punto de acceso creado por el teléfono, sin necesidad de Internet. También hay un modo opcional por Internet mediante tu propio servidor relay.\n\nFunciones principales:\n• vista LIVE en el teléfono y el reloj Wear OS,\n• conexión local directa mediante el punto de acceso del teléfono,\n• reconexión automática de la cámara Wi-Fi,\n• audio opcional del micrófono del teléfono,\n• grabación de vídeo MP4,\n• control de sesión, grabación y micrófono desde el reloj,\n• interfaz en 14 idiomas.\n\nLa aplicación incluye una prueba de 60 minutos desde la primera instalación. Después se requiere una única compra de la versión completa. Sin anuncios y sin suscripciones.\n\nLa compatibilidad USB depende de la compatibilidad UVC de la cámara, el teléfono y el adaptador OTG. La cámara Wi-Fi debe ofrecer una transmisión MJPEG compatible.",
+      "html": "<p>INSPECT 2 WATCH convierte un reloj Wear OS compatible en un práctico monitor para cámaras de inspección.</p><p>Elige la fuente de vídeo:<br>• cámara de inspección UVC conectada al teléfono mediante USB-C/OTG,<br>• cámara Wi-Fi que proporcione una transmisión MJPEG,<br>• cámara frontal o trasera del teléfono.</p><p>El vídeo puede enviarse directamente del teléfono al reloj mediante la red Wi-Fi local o el punto de acceso creado por el teléfono, sin necesidad de Internet. También hay un modo opcional por Internet mediante tu propio servidor relay.</p><p>Funciones principales:<br>• vista LIVE en el teléfono y el reloj Wear OS,<br>• conexión local directa mediante el punto de acceso del teléfono,<br>• reconexión automática de la cámara Wi-Fi,<br>• audio opcional del micrófono del teléfono,<br>• grabación de vídeo MP4,<br>• control de sesión, grabación y micrófono desde el reloj,<br>• interfaz en 14 idiomas.</p><p>La aplicación incluye una prueba de 60 minutos desde la primera instalación. Después se requiere una única compra de la versión completa. Sin anuncios y sin suscripciones.</p><p>La compatibilidad USB depende de la compatibilidad UVC de la cámara, el teléfono y el adaptador OTG. La cámara Wi-Fi debe ofrecer una transmisión MJPEG compatible.</p>"
+    },
+    "it": {
+      "title": "INSPECT 2 WATCH",
+      "short": "Visualizza camere USB, Wi-Fi e del telefono sul tuo orologio Wear OS.",
+      "full": "INSPECT 2 WATCH trasforma un orologio Wear OS compatibile in un pratico monitor per telecamere d’ispezione.\n\nScegli la sorgente video:\n• telecamera d’ispezione UVC collegata al telefono tramite USB-C/OTG,\n• telecamera Wi-Fi con flusso MJPEG,\n• fotocamera anteriore o posteriore del telefono.\n\nIl video può essere inviato direttamente dal telefono all’orologio tramite la rete Wi-Fi locale o l’hotspot creato dal telefono, senza connessione Internet. È disponibile anche una modalità Internet facoltativa tramite il proprio server relay.\n\nFunzioni principali:\n• anteprima LIVE su telefono e orologio Wear OS,\n• connessione locale diretta tramite hotspot del telefono,\n• riconnessione automatica della telecamera Wi-Fi,\n• audio facoltativo dal microfono del telefono,\n• registrazione video MP4,\n• controllo di sessione, registrazione e microfono dall’orologio,\n• interfaccia in 14 lingue.\n\nL’app include una prova di 60 minuti dalla prima installazione. In seguito è richiesto un unico acquisto della versione completa. Nessuna pubblicità e nessun abbonamento.\n\nLa compatibilità USB dipende dal supporto UVC di telecamera, telefono e adattatore OTG. La telecamera Wi-Fi deve fornire un flusso MJPEG compatibile.",
+      "html": "<p>INSPECT 2 WATCH trasforma un orologio Wear OS compatibile in un pratico monitor per telecamere d’ispezione.</p><p>Scegli la sorgente video:<br>• telecamera d’ispezione UVC collegata al telefono tramite USB-C/OTG,<br>• telecamera Wi-Fi con flusso MJPEG,<br>• fotocamera anteriore o posteriore del telefono.</p><p>Il video può essere inviato direttamente dal telefono all’orologio tramite la rete Wi-Fi locale o l’hotspot creato dal telefono, senza connessione Internet. È disponibile anche una modalità Internet facoltativa tramite il proprio server relay.</p><p>Funzioni principali:<br>• anteprima LIVE su telefono e orologio Wear OS,<br>• connessione locale diretta tramite hotspot del telefono,<br>• riconnessione automatica della telecamera Wi-Fi,<br>• audio facoltativo dal microfono del telefono,<br>• registrazione video MP4,<br>• controllo di sessione, registrazione e microfono dall’orologio,<br>• interfaccia in 14 lingue.</p><p>L’app include una prova di 60 minuti dalla prima installazione. In seguito è richiesto un unico acquisto della versione completa. Nessuna pubblicità e nessun abbonamento.</p><p>La compatibilità USB dipende dal supporto UVC di telecamera, telefono e adattatore OTG. La telecamera Wi-Fi deve fornire un flusso MJPEG compatibile.</p>"
+    },
+    "pt-br": {
+      "title": "INSPECT 2 WATCH",
+      "short": "Veja câmeras USB, Wi-Fi e do telefone no seu relógio Wear OS.",
+      "full": "O INSPECT 2 WATCH transforma um relógio Wear OS compatível em um monitor prático para câmeras de inspeção.\n\nEscolha a fonte de vídeo:\n• câmera de inspeção UVC conectada ao telefone por USB-C/OTG,\n• câmera Wi-Fi com transmissão MJPEG,\n• câmera frontal ou traseira do telefone.\n\nO vídeo pode ser enviado diretamente do telefone ao relógio pela rede Wi-Fi local ou pelo roteador criado no telefone, sem precisar de Internet. Também existe um modo opcional pela Internet usando seu próprio servidor relay.\n\nPrincipais recursos:\n• prévia LIVE no telefone e no relógio Wear OS,\n• conexão local direta pelo roteador do telefone,\n• reconexão automática da câmera Wi-Fi,\n• áudio opcional do microfone do telefone,\n• gravação de vídeo MP4,\n• controles de sessão, gravação e microfone no relógio,\n• interface em 14 idiomas.\n\nO app inclui um teste de 60 minutos a partir da primeira instalação. Depois, é necessária uma única compra da versão completa. Sem anúncios e sem assinaturas.\n\nA compatibilidade USB depende do suporte UVC da câmera, do telefone e do adaptador OTG. A câmera Wi-Fi deve fornecer uma transmissão MJPEG compatível.",
+      "html": "<p>O INSPECT 2 WATCH transforma um relógio Wear OS compatível em um monitor prático para câmeras de inspeção.</p><p>Escolha a fonte de vídeo:<br>• câmera de inspeção UVC conectada ao telefone por USB-C/OTG,<br>• câmera Wi-Fi com transmissão MJPEG,<br>• câmera frontal ou traseira do telefone.</p><p>O vídeo pode ser enviado diretamente do telefone ao relógio pela rede Wi-Fi local ou pelo roteador criado no telefone, sem precisar de Internet. Também existe um modo opcional pela Internet usando seu próprio servidor relay.</p><p>Principais recursos:<br>• prévia LIVE no telefone e no relógio Wear OS,<br>• conexão local direta pelo roteador do telefone,<br>• reconexão automática da câmera Wi-Fi,<br>• áudio opcional do microfone do telefone,<br>• gravação de vídeo MP4,<br>• controles de sessão, gravação e microfone no relógio,<br>• interface em 14 idiomas.</p><p>O app inclui um teste de 60 minutos a partir da primeira instalação. Depois, é necessária uma única compra da versão completa. Sem anúncios e sem assinaturas.</p><p>A compatibilidade USB depende do suporte UVC da câmera, do telefone e do adaptador OTG. A câmera Wi-Fi deve fornecer uma transmissão MJPEG compatível.</p>"
+    },
+    "ja": {
+      "title": "INSPECT 2 WATCH",
+      "short": "アプリ名\nINSPECT 2 WATCH\n\n簡単な説明\nUSB、Wi-Fi、スマートフォンの検査カメラ映像をWear OS時計に表示。",
+      "full": "アプリ名\nINSPECT 2 WATCH\n\n簡単な説明\nUSB、Wi-Fi、スマートフォンの検査カメラ映像をWear OS時計に表示。\n\n詳しい説明\nINSPECT 2 WATCHは、対応するWear OS時計を便利な検査カメラ用モニターにします。\n\n映像ソースを選択できます：\n• USB-C/OTGでスマートフォンに接続したUVC検査カメラ\n• MJPEGストリームを提供するWi-Fiカメラ\n• スマートフォンの前面または背面カメラ\n\n映像は、ローカルWi-Fiまたはスマートフォンが作成したホットスポットを通じて、インターネットなしで時計へ直接送信できます。自分で用意したrelayサーバーを使う任意のインターネットモードも利用できます。\n\n主な機能：\n• スマートフォンとWear OS時計でのLIVE表示\n• スマートフォンのホットスポットによる直接ローカル接続\n• Wi-Fiカメラの自動再接続\n• スマートフォンのマイク音声（任意）\n• MP4動画録画\n• 時計からセッション、録画、マイクを操作\n• 14言語のインターフェース\n\n初回インストールから60分間の試用が含まれます。その後は製品版の1回限りの購入が必要です。広告やサブスクリプションはありません。\n\nUSB互換性は、カメラ、スマートフォン、OTGアダプターのUVC対応状況によって異なります。Wi-Fiカメラは互換性のあるMJPEGストリームを提供する必要があります。",
+      "html": "<p>アプリ名<br>INSPECT 2 WATCH</p><p>簡単な説明<br>USB、Wi-Fi、スマートフォンの検査カメラ映像をWear OS時計に表示。</p><p>詳しい説明<br>INSPECT 2 WATCHは、対応するWear OS時計を便利な検査カメラ用モニターにします。</p><p>映像ソースを選択できます：<br>• USB-C/OTGでスマートフォンに接続したUVC検査カメラ<br>• MJPEGストリームを提供するWi-Fiカメラ<br>• スマートフォンの前面または背面カメラ</p><p>映像は、ローカルWi-Fiまたはスマートフォンが作成したホットスポットを通じて、インターネットなしで時計へ直接送信できます。自分で用意したrelayサーバーを使う任意のインターネットモードも利用できます。</p><p>主な機能：<br>• スマートフォンとWear OS時計でのLIVE表示<br>• スマートフォンのホットスポットによる直接ローカル接続<br>• Wi-Fiカメラの自動再接続<br>• スマートフォンのマイク音声（任意）<br>• MP4動画録画<br>• 時計からセッション、録画、マイクを操作<br>• 14言語のインターフェース</p><p>初回インストールから60分間の試用が含まれます。その後は製品版の1回限りの購入が必要です。広告やサブスクリプションはありません。</p><p>USB互換性は、カメラ、スマートフォン、OTGアダプターのUVC対応状況によって異なります。Wi-Fiカメラは互換性のあるMJPEGストリームを提供する必要があります。</p>"
+    },
+    "ko": {
+      "title": "INSPECT 2 WATCH",
+      "short": "앱 이름\nINSPECT 2 WATCH\n\n간단한 설명\nUSB, Wi-Fi 및 휴대전화 검사 카메라를 Wear OS 시계에서 확인하세요.",
+      "full": "앱 이름\nINSPECT 2 WATCH\n\n간단한 설명\nUSB, Wi-Fi 및 휴대전화 검사 카메라를 Wear OS 시계에서 확인하세요.\n\n자세한 설명\nINSPECT 2 WATCH는 호환되는 Wear OS 시계를 편리한 검사 카메라 모니터로 바꿔 줍니다.\n\n영상 소스를 선택하세요:\n• USB-C/OTG로 휴대전화에 연결된 UVC 검사 카메라\n• MJPEG 스트림을 제공하는 Wi-Fi 카메라\n• 휴대전화 전면 또는 후면 카메라\n\n영상은 로컬 Wi-Fi 또는 휴대전화가 만든 핫스팟을 통해 인터넷 없이 시계로 직접 전송할 수 있습니다. 직접 구성한 relay 서버를 이용하는 선택적 인터넷 모드도 제공됩니다.\n\n주요 기능:\n• 휴대전화와 Wear OS 시계의 LIVE 미리보기\n• 휴대전화 핫스팟을 통한 직접 로컬 연결\n• Wi-Fi 카메라 자동 재연결\n• 휴대전화 마이크의 선택적 오디오\n• MP4 영상 녹화\n• 시계에서 세션, 녹화 및 마이크 제어\n• 14개 언어 인터페이스\n\n앱은 최초 설치 시점부터 60분 체험을 제공합니다. 이후에는 정식 버전을 한 번 구매해야 합니다. 광고와 구독은 없습니다.\n\nUSB 호환성은 카메라, 휴대전화 및 OTG 어댑터의 UVC 지원 여부에 따라 달라집니다. Wi-Fi 카메라는 호환되는 MJPEG 스트림을 제공해야 합니다.",
+      "html": "<p>앱 이름<br>INSPECT 2 WATCH</p><p>간단한 설명<br>USB, Wi-Fi 및 휴대전화 검사 카메라를 Wear OS 시계에서 확인하세요.</p><p>자세한 설명<br>INSPECT 2 WATCH는 호환되는 Wear OS 시계를 편리한 검사 카메라 모니터로 바꿔 줍니다.</p><p>영상 소스를 선택하세요:<br>• USB-C/OTG로 휴대전화에 연결된 UVC 검사 카메라<br>• MJPEG 스트림을 제공하는 Wi-Fi 카메라<br>• 휴대전화 전면 또는 후면 카메라</p><p>영상은 로컬 Wi-Fi 또는 휴대전화가 만든 핫스팟을 통해 인터넷 없이 시계로 직접 전송할 수 있습니다. 직접 구성한 relay 서버를 이용하는 선택적 인터넷 모드도 제공됩니다.</p><p>주요 기능:<br>• 휴대전화와 Wear OS 시계의 LIVE 미리보기<br>• 휴대전화 핫스팟을 통한 직접 로컬 연결<br>• Wi-Fi 카메라 자동 재연결<br>• 휴대전화 마이크의 선택적 오디오<br>• MP4 영상 녹화<br>• 시계에서 세션, 녹화 및 마이크 제어<br>• 14개 언어 인터페이스</p><p>앱은 최초 설치 시점부터 60분 체험을 제공합니다. 이후에는 정식 버전을 한 번 구매해야 합니다. 광고와 구독은 없습니다.</p><p>USB 호환성은 카메라, 휴대전화 및 OTG 어댑터의 UVC 지원 여부에 따라 달라집니다. Wi-Fi 카메라는 호환되는 MJPEG 스트림을 제공해야 합니다.</p>"
+    },
+    "zh-cn": {
+      "title": "INSPECT 2 WATCH",
+      "short": "在 Wear OS 手表上查看 USB、Wi-Fi 和手机检测摄像头画面。",
+      "full": "INSPECT 2 WATCH 可将兼容的 Wear OS 手表变成便捷的检测摄像头监视器。\n\n可选择以下视频源：\n• 通过 USB-C/OTG 连接到手机的 UVC 检测摄像头\n• 提供 MJPEG 视频流的 Wi-Fi 摄像头\n• 手机前置或后置摄像头\n\n视频可通过本地 Wi-Fi 或手机创建的热点直接传输到手表，无需互联网连接。还可选择通过您自己的中继服务器使用互联网模式。\n\n主要功能：\n• 在手机和 Wear OS 手表上实时预览\n• 通过手机热点直接进行本地连接\n• Wi-Fi 摄像头自动重新连接\n• 可选的手机麦克风音频\n• MP4 视频录制\n• 从手表控制会话、录制和麦克风\n• 支持 14 种界面语言\n\n应用从首次安装开始提供 60 分钟试用。之后需一次性购买完整版。无广告，无订阅。\n\nUSB 兼容性取决于摄像头、手机和 OTG 适配器是否支持 UVC。Wi-Fi 摄像头必须提供兼容的 MJPEG 视频流。",
+      "html": "<p>INSPECT 2 WATCH 可将兼容的 Wear OS 手表变成便捷的检测摄像头监视器。</p><p>可选择以下视频源：<br>• 通过 USB-C/OTG 连接到手机的 UVC 检测摄像头<br>• 提供 MJPEG 视频流的 Wi-Fi 摄像头<br>• 手机前置或后置摄像头</p><p>视频可通过本地 Wi-Fi 或手机创建的热点直接传输到手表，无需互联网连接。还可选择通过您自己的中继服务器使用互联网模式。</p><p>主要功能：<br>• 在手机和 Wear OS 手表上实时预览<br>• 通过手机热点直接进行本地连接<br>• Wi-Fi 摄像头自动重新连接<br>• 可选的手机麦克风音频<br>• MP4 视频录制<br>• 从手表控制会话、录制和麦克风<br>• 支持 14 种界面语言</p><p>应用从首次安装开始提供 60 分钟试用。之后需一次性购买完整版。无广告，无订阅。</p><p>USB 兼容性取决于摄像头、手机和 OTG 适配器是否支持 UVC。Wi-Fi 摄像头必须提供兼容的 MJPEG 视频流。</p>"
+    },
+    "tr": {
+      "title": "INSPECT 2 WATCH",
+      "short": "USB, Wi-Fi ve telefon inceleme kameralarını Wear OS saatinizde izleyin.",
+      "full": "INSPECT 2 WATCH, uyumlu bir Wear OS saati kullanışlı bir inceleme kamerası monitörüne dönüştürür.\n\nVideo kaynağını seçin:\n• USB-C/OTG ile telefona bağlı UVC inceleme kamerası,\n• MJPEG akışı sağlayan Wi-Fi kamera,\n• telefonun ön veya arka kamerası.\n\nVideo, yerel Wi-Fi veya telefonun oluşturduğu erişim noktası üzerinden internet gerektirmeden doğrudan saate aktarılabilir. Kendi relay sunucunuzu kullanan isteğe bağlı internet modu da vardır.\n\nBaşlıca özellikler:\n• telefonda ve Wear OS saatinde LIVE önizleme,\n• telefon erişim noktasıyla doğrudan yerel bağlantı,\n• Wi-Fi kameraya otomatik yeniden bağlanma,\n• telefon mikrofonundan isteğe bağlı ses,\n• MP4 video kaydı,\n• saatten oturum, kayıt ve mikrofon kontrolü,\n• 14 dilde arayüz.\n\nUygulama ilk kurulumdan itibaren 60 dakikalık deneme sunar. Sonrasında tam sürüm için tek seferlik satın alma gerekir. Reklam ve abonelik yoktur.\n\nUSB uyumluluğu kamera, telefon ve OTG adaptörünün UVC desteğine bağlıdır. Wi-Fi kamera uyumlu bir MJPEG akışı sağlamalıdır.",
+      "html": "<p>INSPECT 2 WATCH, uyumlu bir Wear OS saati kullanışlı bir inceleme kamerası monitörüne dönüştürür.</p><p>Video kaynağını seçin:<br>• USB-C/OTG ile telefona bağlı UVC inceleme kamerası,<br>• MJPEG akışı sağlayan Wi-Fi kamera,<br>• telefonun ön veya arka kamerası.</p><p>Video, yerel Wi-Fi veya telefonun oluşturduğu erişim noktası üzerinden internet gerektirmeden doğrudan saate aktarılabilir. Kendi relay sunucunuzu kullanan isteğe bağlı internet modu da vardır.</p><p>Başlıca özellikler:<br>• telefonda ve Wear OS saatinde LIVE önizleme,<br>• telefon erişim noktasıyla doğrudan yerel bağlantı,<br>• Wi-Fi kameraya otomatik yeniden bağlanma,<br>• telefon mikrofonundan isteğe bağlı ses,<br>• MP4 video kaydı,<br>• saatten oturum, kayıt ve mikrofon kontrolü,<br>• 14 dilde arayüz.</p><p>Uygulama ilk kurulumdan itibaren 60 dakikalık deneme sunar. Sonrasında tam sürüm için tek seferlik satın alma gerekir. Reklam ve abonelik yoktur.</p><p>USB uyumluluğu kamera, telefon ve OTG adaptörünün UVC desteğine bağlıdır. Wi-Fi kamera uyumlu bir MJPEG akışı sağlamalıdır.</p>"
+    },
+    "id": {
+      "title": "INSPECT 2 WATCH",
+      "short": "Lihat kamera inspeksi USB, Wi-Fi, dan ponsel di jam tangan Wear OS.",
+      "full": "INSPECT 2 WATCH mengubah jam tangan Wear OS yang kompatibel menjadi monitor kamera inspeksi yang praktis.\n\nPilih sumber video:\n• kamera inspeksi UVC yang terhubung ke ponsel melalui USB-C/OTG,\n• kamera Wi-Fi yang menyediakan streaming MJPEG,\n• kamera depan atau belakang ponsel.\n\nVideo dapat dikirim langsung dari ponsel ke jam tangan melalui Wi-Fi lokal atau hotspot yang dibuat ponsel, tanpa memerlukan Internet. Mode Internet opsional melalui server relay milik Anda juga tersedia.\n\nFitur utama:\n• pratinjau LIVE di ponsel dan jam tangan Wear OS,\n• koneksi lokal langsung melalui hotspot ponsel,\n• koneksi ulang otomatis kamera Wi-Fi,\n• audio opsional dari mikrofon ponsel,\n• perekaman video MP4,\n• kontrol sesi, perekaman, dan mikrofon dari jam tangan,\n• antarmuka dalam 14 bahasa.\n\nAplikasi menyediakan uji coba 60 menit sejak pemasangan pertama. Setelah itu diperlukan satu kali pembelian versi penuh. Tanpa iklan dan tanpa langganan.\n\nKompatibilitas USB bergantung pada dukungan UVC di kamera, ponsel, dan adaptor OTG. Kamera Wi-Fi harus menyediakan streaming MJPEG yang kompatibel.",
+      "html": "<p>INSPECT 2 WATCH mengubah jam tangan Wear OS yang kompatibel menjadi monitor kamera inspeksi yang praktis.</p><p>Pilih sumber video:<br>• kamera inspeksi UVC yang terhubung ke ponsel melalui USB-C/OTG,<br>• kamera Wi-Fi yang menyediakan streaming MJPEG,<br>• kamera depan atau belakang ponsel.</p><p>Video dapat dikirim langsung dari ponsel ke jam tangan melalui Wi-Fi lokal atau hotspot yang dibuat ponsel, tanpa memerlukan Internet. Mode Internet opsional melalui server relay milik Anda juga tersedia.</p><p>Fitur utama:<br>• pratinjau LIVE di ponsel dan jam tangan Wear OS,<br>• koneksi lokal langsung melalui hotspot ponsel,<br>• koneksi ulang otomatis kamera Wi-Fi,<br>• audio opsional dari mikrofon ponsel,<br>• perekaman video MP4,<br>• kontrol sesi, perekaman, dan mikrofon dari jam tangan,<br>• antarmuka dalam 14 bahasa.</p><p>Aplikasi menyediakan uji coba 60 menit sejak pemasangan pertama. Setelah itu diperlukan satu kali pembelian versi penuh. Tanpa iklan dan tanpa langganan.</p><p>Kompatibilitas USB bergantung pada dukungan UVC di kamera, ponsel, dan adaptor OTG. Kamera Wi-Fi harus menyediakan streaming MJPEG yang kompatibel.</p>"
+    },
+    "ru": {
+      "title": "INSPECT 2 WATCH",
+      "short": "Просмотр USB-, Wi-Fi- и телефонных инспекционных камер на часах Wear OS.",
+      "full": "INSPECT 2 WATCH превращает совместимые часы Wear OS в удобный монитор для инспекционной камеры.\n\nВыберите источник видео:\n• инспекционная UVC-камера, подключённая к телефону через USB-C/OTG,\n• Wi-Fi-камера с потоком MJPEG,\n• передняя или задняя камера телефона.\n\nВидео можно передавать напрямую с телефона на часы через локальную сеть Wi-Fi или точку доступа, созданную телефоном, без подключения к Интернету. Также доступен дополнительный интернет-режим через ваш собственный relay-сервер.\n\nОсновные функции:\n• LIVE-просмотр на телефоне и часах Wear OS,\n• прямое локальное соединение через точку доступа телефона,\n• автоматическое переподключение Wi-Fi-камеры,\n• дополнительный звук с микрофона телефона,\n• запись видео MP4,\n• управление сеансом, записью и микрофоном с часов,\n• интерфейс на 14 языках.\n\nПриложение предоставляет 60 минут для тестирования с момента первой установки. Затем требуется однократная покупка полной версии. Без рекламы и подписок.\n\nСовместимость USB зависит от поддержки UVC камерой, телефоном и OTG-адаптером. Wi-Fi-камера должна предоставлять совместимый поток MJPEG.",
+      "html": "<p>INSPECT 2 WATCH превращает совместимые часы Wear OS в удобный монитор для инспекционной камеры.</p><p>Выберите источник видео:<br>• инспекционная UVC-камера, подключённая к телефону через USB-C/OTG,<br>• Wi-Fi-камера с потоком MJPEG,<br>• передняя или задняя камера телефона.</p><p>Видео можно передавать напрямую с телефона на часы через локальную сеть Wi-Fi или точку доступа, созданную телефоном, без подключения к Интернету. Также доступен дополнительный интернет-режим через ваш собственный relay-сервер.</p><p>Основные функции:<br>• LIVE-просмотр на телефоне и часах Wear OS,<br>• прямое локальное соединение через точку доступа телефона,<br>• автоматическое переподключение Wi-Fi-камеры,<br>• дополнительный звук с микрофона телефона,<br>• запись видео MP4,<br>• управление сеансом, записью и микрофоном с часов,<br>• интерфейс на 14 языках.</p><p>Приложение предоставляет 60 минут для тестирования с момента первой установки. Затем требуется однократная покупка полной версии. Без рекламы и подписок.</p><p>Совместимость USB зависит от поддержки UVC камерой, телефоном и OTG-адаптером. Wi-Fi-камера должна предоставлять совместимый поток MJPEG.</p>"
+    },
+    "uk": {
+      "title": "INSPECT 2 WATCH",
+      "short": "Перегляд USB-, Wi-Fi- і телефонних інспекційних камер на годиннику Wear OS.",
+      "full": "INSPECT 2 WATCH перетворює сумісний годинник Wear OS на зручний монітор для інспекційної камери.\n\nВиберіть джерело відео:\n• інспекційна UVC-камера, підключена до телефона через USB-C/OTG,\n• Wi-Fi-камера з потоком MJPEG,\n• передня або задня камера телефона.\n\nВідео можна передавати безпосередньо з телефона на годинник через локальну мережу Wi-Fi або точку доступу, створену телефоном, без підключення до Інтернету. Також доступний додатковий інтернет-режим через ваш власний relay-сервер.\n\nОсновні функції:\n• LIVE-перегляд на телефоні та годиннику Wear OS,\n• пряме локальне з’єднання через точку доступу телефона,\n• автоматичне перепідключення Wi-Fi-камери,\n• додатковий звук із мікрофона телефона,\n• запис відео MP4,\n• керування сеансом, записом і мікрофоном із годинника,\n• інтерфейс 14 мовами.\n\nЗастосунок надає 60 хвилин для тестування від першого встановлення. Потім потрібна одноразова покупка повної версії. Без реклами та підписок.\n\nСумісність USB залежить від підтримки UVC камерою, телефоном і OTG-адаптером. Wi-Fi-камера має надавати сумісний потік MJPEG.",
+      "html": "<p>INSPECT 2 WATCH перетворює сумісний годинник Wear OS на зручний монітор для інспекційної камери.</p><p>Виберіть джерело відео:<br>• інспекційна UVC-камера, підключена до телефона через USB-C/OTG,<br>• Wi-Fi-камера з потоком MJPEG,<br>• передня або задня камера телефона.</p><p>Відео можна передавати безпосередньо з телефона на годинник через локальну мережу Wi-Fi або точку доступу, створену телефоном, без підключення до Інтернету. Також доступний додатковий інтернет-режим через ваш власний relay-сервер.</p><p>Основні функції:<br>• LIVE-перегляд на телефоні та годиннику Wear OS,<br>• пряме локальне з’єднання через точку доступу телефона,<br>• автоматичне перепідключення Wi-Fi-камери,<br>• додатковий звук із мікрофона телефона,<br>• запис відео MP4,<br>• керування сеансом, записом і мікрофоном із годинника,<br>• інтерфейс 14 мовами.</p><p>Застосунок надає 60 хвилин для тестування від першого встановлення. Потім потрібна одноразова покупка повної версії. Без реклами та підписок.</p><p>Сумісність USB залежить від підтримки UVC камерою, телефоном і OTG-адаптером. Wi-Fi-камера має надавати сумісний потік MJPEG.</p>"
+    }
+  },
+  "store": "https://play.google.com/store/apps/details?id=pl.arvion.inspect2watch",
+  "status": "available",
+  "privacy": "",
+  "folders": [
+    60
+  ],
+  "cover": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/0e3da5554e9270-thumb.webp",
+  "coverFull": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/inspect-2-watch/0e3da5554e9270.webp",
+  "images": 25,
+  "videos": 0
+}
