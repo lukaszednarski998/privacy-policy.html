@@ -13,7 +13,7 @@
     productCopy.textContent='…';galleryStrip.innerHTML='';galleryMain.removeAttribute('src');
     productModal.classList.add('open');document.body.classList.add('modal-open');document.getElementById('productClose').focus();
     try{
-      if(!pending.has(id))pending.set(id,fetch('assets/catalog-20261219/'+id+'.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json();}));
+      if(!pending.has(id))pending.set(id,fetch('assets/catalog-20261219/'+id+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}));
       const source=await pending.get(id);if(ticket!==sequence)return;
       const copy={},subtitle={};
       for(const [lang,d] of Object.entries(source.descriptions)){
