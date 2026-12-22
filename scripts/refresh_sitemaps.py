@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Regenerate canonical XML/text sitemaps from all public ARVION HTML pages.
 
-Maps index.html to / and apps/index.html to /apps/ so duplicate URLs
-are not advertised. Excludes ownership-verification files and pages with robots/googlebot noindex.
+Maps index.html to / and preserves the declared /apps/index.html canonical.
+Excludes catalog aliases whose canonical points at a different product URL. Excludes ownership-verification files and pages with robots/googlebot noindex.
 Safe to run repeatedly, including after application/translation updates.
 """
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urljoin
 import re
 import subprocess
 
@@ -46,39 +46,45 @@ class RobotsMetaParser(HTMLParser):
     def __init__(self):
         super().__init__()
         self.noindex = False
+        self.canonical_url = None
 
     def handle_starttag(self, tag, attrs):
+        values = {key.lower(): (value or "") for key, value in attrs}
+        if tag.lower() == "link" and "canonical" in values.get("rel", "").lower().split():
+            self.canonical_url = values.get("href") or None
         if tag.lower() != "meta":
             return
-        values = {key.lower(): (value or "") for key, value in attrs}
         if values.get("name", "").lower() in ("robots", "googlebot"):
             directives = re.split(r"[\s,]+", values.get("content", "").lower())
             if "noindex" in directives or "none" in directives:
                 self.noindex = True
 
-def is_noindex(file):
+def page_metadata(file):
     parser = RobotsMetaParser()
     parser.feed(file.read_text(encoding="utf-8-sig"))
-    return parser.noindex
+    return parser
 
 for file in paths:
     relative = file.relative_to(ROOT).as_posix()
-    if EXCLUDED.fullmatch(relative) or is_noindex(file):
+    metadata = page_metadata(file)
+    if EXCLUDED.fullmatch(relative) or metadata.noindex:
         continue
     if relative == "index.html":
         path = ""
-    elif relative == "apps/index.html":
-        path = "apps/"
     else:
         path = quote(relative, safe="/-_.~")
     url = BASE + path
+    if relative.startswith("apps/") and metadata.canonical_url:
+        canonical_url = urljoin(BASE, metadata.canonical_url)
+        if canonical_url != url:
+            continue
     urlset.add(url)
     if indexnow_relevant(relative):
         lastmod = committed_date(relative)
         if lastmod:
             lastmod_by_url[url] = lastmod
 
-urls = sorted(urlset, key=lambda url: (url != BASE, url != BASE + "apps/", url))
+urls = sorted(urlset, key=lambda url: (url != BASE, url != BASE + "apps/index.html", url))
 xml_lines = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
