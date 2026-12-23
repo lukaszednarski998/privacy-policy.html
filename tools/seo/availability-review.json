@@ -1,9 +1,9 @@
 {
   "run-in-city-3d": {
-    "owner_status": "not_on_sale",
+    "owner_status": "on_sale",
     "confirmed_by": "owner",
-    "confirmed_date": "2026-12-22",
-    "catalog_status": "preview",
-    "decision": "Owner confirmed that this game is not yet available for sale. Keep it as a preview without a store link or installUrl. Public listing visibility must not override this decision."
+    "confirmed_date": "2026-12-23",
+    "catalog_status": "available",
+    "decision": "Owner confirmed that this game is now available for sale and supplied the Google Play link: https://play.google.com/store/apps/details?id=pl.arvion.runincity3d."
   }
 }
