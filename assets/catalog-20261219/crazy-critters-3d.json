@@ -1,0 +1,171 @@
+{
+  "id": "crazy-critters-3d",
+  "name": "CRAZY CRITTERS 3D",
+  "kind": "games",
+  "platforms": [
+    "phone",
+    "watch"
+  ],
+  "aliases": [
+    "crazy-critters-3d"
+  ],
+  "gallery": [
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-01.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-01.webp",
+      "alt": "CRAZY CRITTERS 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-02.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-02.webp",
+      "alt": "CRAZY CRITTERS 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-03.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-03.webp",
+      "alt": "CRAZY CRITTERS 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-04.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-04.webp",
+      "alt": "CRAZY CRITTERS 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-05.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-05.webp",
+      "alt": "CRAZY CRITTERS 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-06.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-06.webp",
+      "alt": "CRAZY CRITTERS 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-07.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-07.webp",
+      "alt": "CRAZY CRITTERS 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-08.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-08.webp",
+      "alt": "CRAZY CRITTERS 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/watch-video.mp4",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-01.webp",
+      "alt": "CRAZY CRITTERS 3D",
+      "type": "video",
+      "source": "supplied"
+    }
+  ],
+  "descriptions": {
+    "en": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Aim a slingshot and launch colorful critters at constructions on Android and Wear OS.",
+      "full": "Aim a slingshot and launch colorful critters at constructions on Android and Wear OS.",
+      "html": "<p>Aim a slingshot and launch colorful critters at constructions on Android and Wear OS.</p>"
+    },
+    "pl": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Celuj z procy i wystrzeliwuj kolorowe stworki w konstrukcje na Androidzie i Wear OS.",
+      "full": "Celuj z procy i wystrzeliwuj kolorowe stworki w konstrukcje na Androidzie i Wear OS.",
+      "html": "<p>Celuj z procy i wystrzeliwuj kolorowe stworki w konstrukcje na Androidzie i Wear OS.</p>"
+    },
+    "de": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Ziele mit der Schleuder und schieße bunte Kreaturen auf Bauwerke auf Android und Wear OS.",
+      "full": "Ziele mit der Schleuder und schieße bunte Kreaturen auf Bauwerke auf Android und Wear OS.",
+      "html": "<p>Ziele mit der Schleuder und schieße bunte Kreaturen auf Bauwerke auf Android und Wear OS.</p>"
+    },
+    "fr": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Visez avec une fronde et lancez des créatures colorées sur des constructions sur Android et Wear OS.",
+      "full": "Visez avec une fronde et lancez des créatures colorées sur des constructions sur Android et Wear OS.",
+      "html": "<p>Visez avec une fronde et lancez des créatures colorées sur des constructions sur Android et Wear OS.</p>"
+    },
+    "es": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Apunta con la honda y lanza criaturas de colores contra construcciones en Android y Wear OS.",
+      "full": "Apunta con la honda y lanza criaturas de colores contra construcciones en Android y Wear OS.",
+      "html": "<p>Apunta con la honda y lanza criaturas de colores contra construcciones en Android y Wear OS.</p>"
+    },
+    "it": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Mira con la fionda e lancia creature colorate contro le costruzioni su Android e Wear OS.",
+      "full": "Mira con la fionda e lancia creature colorate contro le costruzioni su Android e Wear OS.",
+      "html": "<p>Mira con la fionda e lancia creature colorate contro le costruzioni su Android e Wear OS.</p>"
+    },
+    "pt-br": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Mire com o estilingue e lance criaturas coloridas contra construções no Android e Wear OS.",
+      "full": "Mire com o estilingue e lance criaturas coloridas contra construções no Android e Wear OS.",
+      "html": "<p>Mire com o estilingue e lance criaturas coloridas contra construções no Android e Wear OS.</p>"
+    },
+    "ja": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "パチンコで狙い、カラフルな生き物を建物に向けて飛ばそう。AndroidとWear OSに対応。",
+      "full": "パチンコで狙い、カラフルな生き物を建物に向けて飛ばそう。AndroidとWear OSに対応。",
+      "html": "<p>パチンコで狙い、カラフルな生き物を建物に向けて飛ばそう。AndroidとWear OSに対応。</p>"
+    },
+    "ko": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "새총으로 조준해 알록달록한 캐릭터를 구조물에 날려 보세요. Android와 Wear OS용 게임입니다.",
+      "full": "새총으로 조준해 알록달록한 캐릭터를 구조물에 날려 보세요. Android와 Wear OS용 게임입니다.",
+      "html": "<p>새총으로 조준해 알록달록한 캐릭터를 구조물에 날려 보세요. Android와 Wear OS용 게임입니다.</p>"
+    },
+    "zh-cn": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "用弹弓瞄准，将彩色小怪物射向建筑。适用于 Android 和 Wear OS。",
+      "full": "用弹弓瞄准，将彩色小怪物射向建筑。适用于 Android 和 Wear OS。",
+      "html": "<p>用弹弓瞄准，将彩色小怪物射向建筑。适用于 Android 和 Wear OS。</p>"
+    },
+    "tr": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Sapanla nişan al ve renkli yaratıkları yapılara fırlat. Android ve Wear OS için.",
+      "full": "Sapanla nişan al ve renkli yaratıkları yapılara fırlat. Android ve Wear OS için.",
+      "html": "<p>Sapanla nişan al ve renkli yaratıkları yapılara fırlat. Android ve Wear OS için.</p>"
+    },
+    "id": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Bidik dengan ketapel dan luncurkan makhluk warna-warni ke bangunan di Android dan Wear OS.",
+      "full": "Bidik dengan ketapel dan luncurkan makhluk warna-warni ke bangunan di Android dan Wear OS.",
+      "html": "<p>Bidik dengan ketapel dan luncurkan makhluk warna-warni ke bangunan di Android dan Wear OS.</p>"
+    },
+    "ru": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Цельтесь из рогатки и запускайте разноцветных существ по постройкам на Android и Wear OS.",
+      "full": "Цельтесь из рогатки и запускайте разноцветных существ по постройкам на Android и Wear OS.",
+      "html": "<p>Цельтесь из рогатки и запускайте разноцветных существ по постройкам на Android и Wear OS.</p>"
+    },
+    "uk": {
+      "title": "CRAZY CRITTERS 3D",
+      "short": "Цільтеся з рогатки та запускайте різнокольорових істот у споруди на Android і Wear OS.",
+      "full": "Цільтеся з рогатки та запускайте різнокольорових істот у споруди на Android і Wear OS.",
+      "html": "<p>Цільтеся з рогатки та запускайте різнокольорових істот у споруди на Android і Wear OS.</p>"
+    }
+  },
+  "store": "",
+  "status": "soon",
+  "privacy": "https://lukaszednarski998.github.io/privacy-policy.html/CRAZY-CRITTERS-PRIVACY.html",
+  "folders": [],
+  "cover": "https://lukaszednarski998.github.io/privacy-policy.html/arcade/art/crazy-critters-3d.webp",
+  "coverFull": "https://lukaszednarski998.github.io/privacy-policy.html/assets/crazy-critters-3d/image-01.webp",
+  "images": 8,
+  "videos": 1
+}
