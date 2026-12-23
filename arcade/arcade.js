@@ -164,3 +164,15 @@
     e.preventDefault();open(a.closest('article'));
   });
 })();
+
+// Keep the studio's existing visit total and count only once per session.
+(() => {
+const arvionCounterBase='https://countapi.mileshilliard.com/api/v1';
+const arvionViewKey='arvion_lukaszednarski998_site_views_301087_v2';
+const arvionCounterStart=301087;
+const visitCountEl=document.getElementById('visitCount');
+async function arvionCounter(key,mode='get'){const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),8000);try{const r=await fetch(`${arvionCounterBase}/${mode}/${encodeURIComponent(key)}?t=${Date.now()}`,{cache:'no-store',signal:controller.signal});if(!r.ok){if(mode==='get'&&r.status===404)return 0;throw new Error('counter '+r.status);}const d=await r.json();const value=Number(d.value);return Number.isFinite(value)&&value>=0?value:null;}catch(e){console.warn('ARVION counter unavailable',e);return null;}finally{clearTimeout(timeout);}}
+function formatStat(n){return new Intl.NumberFormat(document.documentElement.lang || 'en').format(n)}
+async function initArvionStats(){visitCountEl.textContent=formatStat(arvionCounterStart);let alreadyCounted=false;try{alreadyCounted=sessionStorage.getItem('arvionVisitCounted301087V2')==='1'}catch(e){}let views=await arvionCounter(arvionViewKey,alreadyCounted?'get':'hit');if(views!==null){if(!alreadyCounted){try{sessionStorage.setItem('arvionVisitCounted301087V2','1')}catch(e){}}visitCountEl.textContent=formatStat(arvionCounterStart+views);}}
+initArvionStats();
+})();
