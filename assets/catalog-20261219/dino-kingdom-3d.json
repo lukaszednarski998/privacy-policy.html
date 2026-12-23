@@ -1,0 +1,171 @@
+{
+  "id": "dino-kingdom-3d",
+  "name": "DINO KINGDOM 3D",
+  "kind": "games",
+  "platforms": [
+    "phone",
+    "watch"
+  ],
+  "aliases": [
+    "dino-kingdom-3d"
+  ],
+  "gallery": [
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-01.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-01.webp",
+      "alt": "DINO KINGDOM 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-02.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-02.webp",
+      "alt": "DINO KINGDOM 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-03.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-03.webp",
+      "alt": "DINO KINGDOM 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-04.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-04.webp",
+      "alt": "DINO KINGDOM 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-05.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-05.webp",
+      "alt": "DINO KINGDOM 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-06.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-06.webp",
+      "alt": "DINO KINGDOM 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-07.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-07.webp",
+      "alt": "DINO KINGDOM 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-08.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-08.webp",
+      "alt": "DINO KINGDOM 3D",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/video.mp4",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-01.webp",
+      "alt": "DINO KINGDOM 3D",
+      "type": "video",
+      "source": "supplied"
+    }
+  ],
+  "descriptions": {
+    "en": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Build and manage a 3D dinosaur park on your phone or Wear OS watch.",
+      "full": "Your island. Your dinosaurs. Your park.",
+      "html": "<p>Your island. Your dinosaurs. Your park.</p>"
+    },
+    "pl": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Zbuduj park dinozaurów 3D i zarządzaj nim na telefonie lub zegarku Wear OS.",
+      "full": "Twoja wyspa. Twoje dinozaury. Twój park.",
+      "html": "<p>Twoja wyspa. Twoje dinozaury. Twój park.</p>"
+    },
+    "de": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Baue und verwalte einen 3D-Dinopark auf deinem Handy oder deiner Wear OS-Uhr.",
+      "full": "Deine Insel. Deine Dinosaurier. Dein Park.",
+      "html": "<p>Deine Insel. Deine Dinosaurier. Dein Park.</p>"
+    },
+    "fr": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Créez un parc de dinosaures en 3D sur téléphone ou montre Wear OS.",
+      "full": "Votre île. Vos dinosaures. Votre parc.",
+      "html": "<p>Votre île. Vos dinosaures. Votre parc.</p>"
+    },
+    "es": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Construye un parque de dinosaurios 3D en tu móvil o reloj Wear OS.",
+      "full": "Tu isla. Tus dinosaurios. Tu parque.",
+      "html": "<p>Tu isla. Tus dinosaurios. Tu parque.</p>"
+    },
+    "it": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Costruisci e gestisci un parco di dinosauri 3D su telefono o orologio Wear OS.",
+      "full": "La tua isola. I tuoi dinosauri. Il tuo parco.",
+      "html": "<p>La tua isola. I tuoi dinosauri. Il tuo parco.</p>"
+    },
+    "pt-br": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Construa um parque de dinossauros 3D no celular ou relógio Wear OS.",
+      "full": "Sua ilha. Seus dinossauros. Seu parque.",
+      "html": "<p>Sua ilha. Seus dinossauros. Seu parque.</p>"
+    },
+    "ja": {
+      "title": "DINO KINGDOM 3D",
+      "short": "スマートフォンやWear OS搭載ウォッチで、3Dの恐竜パークを建設・経営しよう。",
+      "full": "あなたの島。あなたの恐竜。あなたのパーク。",
+      "html": "<p>あなたの島。あなたの恐竜。あなたのパーク。</p>"
+    },
+    "ko": {
+      "title": "DINO KINGDOM 3D",
+      "short": "스마트폰이나 Wear OS 워치에서 3D 공룡 공원을 건설하고 운영하세요.",
+      "full": "나만의 섬, 나만의 공룡, 나만의 공원.",
+      "html": "<p>나만의 섬, 나만의 공룡, 나만의 공원.</p>"
+    },
+    "zh-cn": {
+      "title": "DINO KINGDOM 3D",
+      "short": "在安卓手机或Wear OS手表上建造和经营你的3D恐龙公园。",
+      "full": "你的岛屿，你的恐龙，你的公园。",
+      "html": "<p>你的岛屿，你的恐龙，你的公园。</p>"
+    },
+    "tr": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Telefonunda veya Wear OS saatinde 3D dinozor parkı kur ve yönet.",
+      "full": "Senin adan. Senin dinozorların. Senin parkın.",
+      "html": "<p>Senin adan. Senin dinozorların. Senin parkın.</p>"
+    },
+    "id": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Bangun dan kelola taman dinosaurus 3D di ponsel atau jam Wear OS.",
+      "full": "Pulaumu. Dinosaurusmu. Tamanmu.",
+      "html": "<p>Pulaumu. Dinosaurusmu. Tamanmu.</p>"
+    },
+    "ru": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Стройте парк динозавров в 3D на смартфоне или часах Wear OS.",
+      "full": "Ваш остров. Ваши динозавры. Ваш парк.",
+      "html": "<p>Ваш остров. Ваши динозавры. Ваш парк.</p>"
+    },
+    "uk": {
+      "title": "DINO KINGDOM 3D",
+      "short": "Будуйте парк динозаврів у 3D на смартфоні або годиннику Wear OS.",
+      "full": "Ваш острів. Ваші динозаври. Ваш парк.",
+      "html": "<p>Ваш острів. Ваші динозаври. Ваш парк.</p>"
+    }
+  },
+  "store": "",
+  "status": "soon",
+  "privacy": "https://lukaszednarski998.github.io/privacy-policy.html/DINO-KINGDOM-3D-PRIVACY.html",
+  "folders": [],
+  "cover": "https://lukaszednarski998.github.io/privacy-policy.html/arcade/art/dino-kingdom-3d.webp",
+  "coverFull": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/dino-kingdom-3d/image-01.webp",
+  "images": 8,
+  "videos": 1
+}

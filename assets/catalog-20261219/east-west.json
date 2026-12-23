@@ -1,0 +1,171 @@
+{
+  "id": "east-west",
+  "name": "EAST & WEST",
+  "kind": "games",
+  "platforms": [
+    "phone",
+    "watch"
+  ],
+  "aliases": [
+    "east-west"
+  ],
+  "gallery": [
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-01.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-01.webp",
+      "alt": "EAST & WEST",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-02.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-02.webp",
+      "alt": "EAST & WEST",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-03.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-03.webp",
+      "alt": "EAST & WEST",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-04.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-04.webp",
+      "alt": "EAST & WEST",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-05.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-05.webp",
+      "alt": "EAST & WEST",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-06.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-06.webp",
+      "alt": "EAST & WEST",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-07.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-07.webp",
+      "alt": "EAST & WEST",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-08.webp",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-08.webp",
+      "alt": "EAST & WEST",
+      "type": "image",
+      "source": "supplied"
+    },
+    {
+      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/video.mp4",
+      "thumb": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-01.webp",
+      "alt": "EAST & WEST",
+      "type": "video",
+      "source": "supplied"
+    }
+  ],
+  "descriptions": {
+    "en": {
+      "title": "EAST & WEST",
+      "short": "East versus West. Capture countries on your phone and Wear OS watch.",
+      "full": "Lead East or West in a strategic struggle for 20 countries. Play on an Android phone or directly on a standalone Wear OS watch.",
+      "html": "<p>Lead East or West in a strategic struggle for 20 countries. Play on an Android phone or directly on a standalone Wear OS watch.</p>"
+    },
+    "pl": {
+      "title": "EAST & WEST",
+      "short": "Wschód kontra Zachód. Podbijaj państwa na telefonie i zegarku Wear OS.",
+      "full": "Poprowadź Wschód lub Zachód do zwycięstwa w strategicznej walce o 20 państw. Graj na telefonie z Androidem lub bezpośrednio na zegarku Wear OS.",
+      "html": "<p>Poprowadź Wschód lub Zachód do zwycięstwa w strategicznej walce o 20 państw. Graj na telefonie z Androidem lub bezpośrednio na zegarku Wear OS.</p>"
+    },
+    "de": {
+      "title": "EAST & WEST",
+      "short": "Osten gegen Westen: Erobere Länder auf Smartphone und Wear OS-Uhr.",
+      "full": "Führe Osten oder Westen im strategischen Kampf um 20 Länder zum Sieg. Spiele auf einem Android-Smartphone oder direkt auf einer eigenständigen Wear OS-Uhr.",
+      "html": "<p>Führe Osten oder Westen im strategischen Kampf um 20 Länder zum Sieg. Spiele auf einem Android-Smartphone oder direkt auf einer eigenständigen Wear OS-Uhr.</p>"
+    },
+    "fr": {
+      "title": "EAST & WEST",
+      "short": "Est contre Ouest : conquérez des pays sur téléphone et montre Wear OS.",
+      "full": "Menez l’Est ou l’Ouest dans une lutte stratégique pour 20 pays. Jouez sur téléphone Android ou directement sur une montre Wear OS autonome.",
+      "html": "<p>Menez l’Est ou l’Ouest dans une lutte stratégique pour 20 pays. Jouez sur téléphone Android ou directement sur une montre Wear OS autonome.</p>"
+    },
+    "es": {
+      "title": "EAST & WEST",
+      "short": "Este contra Oeste: conquista países en tu móvil y reloj Wear OS.",
+      "full": "Lidera el Este o el Oeste en una lucha estratégica por 20 países. Juega en un teléfono Android o directamente en un reloj Wear OS independiente.",
+      "html": "<p>Lidera el Este o el Oeste en una lucha estratégica por 20 países. Juega en un teléfono Android o directamente en un reloj Wear OS independiente.</p>"
+    },
+    "it": {
+      "title": "EAST & WEST",
+      "short": "Est contro Ovest: conquista paesi su telefono e orologio Wear OS.",
+      "full": "Guida Est o Ovest in una lotta strategica per 20 paesi. Gioca su un telefono Android o direttamente su un orologio Wear OS autonomo.",
+      "html": "<p>Guida Est o Ovest in una lotta strategica per 20 paesi. Gioca su un telefono Android o direttamente su un orologio Wear OS autonomo.</p>"
+    },
+    "pt-br": {
+      "title": "EAST & WEST",
+      "short": "Leste contra Oeste: conquiste países no celular e relógio Wear OS.",
+      "full": "Lidere o Leste ou o Oeste numa disputa estratégica por 20 países. Jogue no celular Android ou diretamente num relógio Wear OS independente.",
+      "html": "<p>Lidere o Leste ou o Oeste numa disputa estratégica por 20 países. Jogue no celular Android ou diretamente num relógio Wear OS independente.</p>"
+    },
+    "ja": {
+      "title": "EAST & WEST",
+      "short": "東と西の戦略バトル。スマートフォンとWear OSの時計で国を占領しよう。",
+      "full": "20か国を巡る戦略バトルで東か西を指揮しましょう。Androidスマートフォンでも、単体のWear OSスマートウォッチでも遊べます。",
+      "html": "<p>20か国を巡る戦略バトルで東か西を指揮しましょう。Androidスマートフォンでも、単体のWear OSスマートウォッチでも遊べます。</p>"
+    },
+    "ko": {
+      "title": "EAST & WEST",
+      "short": "동부 대 서부 전략 전투! 휴대전화와 Wear OS 시계에서 국가를 점령하세요.",
+      "full": "20개 국가를 차지하는 전략 전투에서 동부 또는 서부를 지휘하세요. Android 휴대전화나 독립형 Wear OS 시계에서 직접 플레이할 수 있습니다.",
+      "html": "<p>20개 국가를 차지하는 전략 전투에서 동부 또는 서부를 지휘하세요. Android 휴대전화나 독립형 Wear OS 시계에서 직접 플레이할 수 있습니다.</p>"
+    },
+    "zh-cn": {
+      "title": "EAST & WEST",
+      "short": "东西阵营策略对战，在手机和Wear OS手表上占领国家。",
+      "full": "指挥东部或西部阵营，展开争夺20个国家的策略战斗。可在Android手机上游玩，也可直接在独立运行的Wear OS手表上游玩。",
+      "html": "<p>指挥东部或西部阵营，展开争夺20个国家的策略战斗。可在Android手机上游玩，也可直接在独立运行的Wear OS手表上游玩。</p>"
+    },
+    "tr": {
+      "title": "EAST & WEST",
+      "short": "Doğu ile Batı: telefonunda ve Wear OS saatinde ülkeleri fethet.",
+      "full": "20 ülke için stratejik mücadelede Doğu veya Batı’ya liderlik et. Android telefonda veya doğrudan bağımsız Wear OS saatinde oyna.",
+      "html": "<p>20 ülke için stratejik mücadelede Doğu veya Batı’ya liderlik et. Android telefonda veya doğrudan bağımsız Wear OS saatinde oyna.</p>"
+    },
+    "id": {
+      "title": "EAST & WEST",
+      "short": "Timur melawan Barat: rebut negara di ponsel dan jam Wear OS.",
+      "full": "Pimpin Timur atau Barat dalam perebutan strategis atas 20 negara. Mainkan di ponsel Android atau langsung di jam Wear OS mandiri.",
+      "html": "<p>Pimpin Timur atau Barat dalam perebutan strategis atas 20 negara. Mainkan di ponsel Android atau langsung di jam Wear OS mandiri.</p>"
+    },
+    "ru": {
+      "title": "EAST & WEST",
+      "short": "Восток против Запада: захватывайте страны на телефоне и часах Wear OS.",
+      "full": "Возглавьте Восток или Запад в стратегической борьбе за 20 стран. Играйте на телефоне Android или непосредственно на самостоятельных часах Wear OS.",
+      "html": "<p>Возглавьте Восток или Запад в стратегической борьбе за 20 стран. Играйте на телефоне Android или непосредственно на самостоятельных часах Wear OS.</p>"
+    },
+    "uk": {
+      "title": "EAST & WEST",
+      "short": "Схід проти Заходу: захоплюйте країни на телефоні й годиннику Wear OS.",
+      "full": "Очоліть Схід або Захід у стратегічній боротьбі за 20 країн. Грайте на телефоні Android або безпосередньо на самостійному годиннику Wear OS.",
+      "html": "<p>Очоліть Схід або Захід у стратегічній боротьбі за 20 країн. Грайте на телефоні Android або безпосередньо на самостійному годиннику Wear OS.</p>"
+    }
+  },
+  "store": "",
+  "status": "soon",
+  "privacy": "https://lukaszednarski998.github.io/privacy-policy.html/EAST-WEST-PRIVACY.html",
+  "folders": [],
+  "cover": "https://lukaszednarski998.github.io/privacy-policy.html/arcade/art/east-west.webp",
+  "coverFull": "https://lukaszednarski998.github.io/privacy-policy.html/assets/new-games-20261224/east-west/image-01.webp",
+  "images": 8,
+  "videos": 1
+}
