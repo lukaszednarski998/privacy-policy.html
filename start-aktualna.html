@@ -6,4 +6,6 @@
 <body><main id="setup"><img src="assets/arvion-logo.svg" alt=""><h1>Łukasz Bednarski <span>STUDIO</span></h1><p>Dodaj skrót do ekranu głównego. Po jednorazowej konfiguracji skrót będzie za każdym razem otwierać aktualną wersję katalogu.</p><ol><li>Otwórz tę stronę w Chrome.</li><li>W menu <strong>⋮</strong> wybierz <strong>Dodaj do ekranu głównego</strong> lub <strong>Utwórz skrót</strong> i potwierdź.</li><li>Wróć tutaj albo uruchom nową ikonkę i naciśnij poniższy przycisk.</li></ol><button id="activate" type="button">Skrót dodany – otwórz stronę</button><a class="secondary" id="open" href="index-pl.html">Tylko otwórz stronę</a><small>Nie usuwamy danych przeglądarki. Każde uruchomienie skrótu otrzymuje nowy adres odświeżający stronę.</small></main>
 <script>
 (()=>{'use strict';const key='arvion-launcher-studio-ready-v1';const fresh=()=>{const u=new URL('index-pl.html',location.href);u.searchParams.set('fresh',String(Date.now()));return u.href};const open=()=>location.replace(fresh());let active=false;try{active=localStorage.getItem(key)==='1'}catch(_){}if(active&&!new URLSearchParams(location.search).has('setup')){open();return}document.getElementById('activate').addEventListener('click',()=>{try{localStorage.setItem(key,'1')}catch(_){}open()});document.getElementById('open').addEventListener('click',e=>{e.preventDefault();open()});})();
-</script></body></html>
+</script><script defer src="assets/analytics-config.js"></script>
+<script defer src="assets/site-analytics.js?v=20261223-contact"></script>
+</body></html>
