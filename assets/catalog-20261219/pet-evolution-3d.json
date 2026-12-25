@@ -152,17 +152,7 @@
       "type": "video",
       "width": 900,
       "height": 1020,
-      "duration": 120.0,
-      "source": "supplied"
-    },
-    {
-      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/pet-evolution-3d/video-01.mp4",
-      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/pet-evolution-3d/3dfefac2d868ba-poster.webp",
-      "alt": "PET EVOLUTION 3D",
-      "type": "video",
-      "width": 384,
-      "height": 384,
-      "duration": 88.891767,
+      "duration": 120,
       "source": "supplied"
     },
     {

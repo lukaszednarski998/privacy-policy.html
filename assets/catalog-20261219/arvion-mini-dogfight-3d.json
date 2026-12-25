@@ -153,18 +153,8 @@
       "source": "existing"
     },
     {
-      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-mini-dogfight-3d/1d7843f6220efb.mp4",
-      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-mini-dogfight-3d/1d7843f6220efb-poster.webp",
-      "alt": "ARVION MINI DOGFIGHT 3D",
-      "type": "video",
-      "width": 1080,
-      "height": 1080,
-      "duration": 30.0,
-      "source": "supplied"
-    },
-    {
-      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-mini-dogfight-3d/c6322d174f7a2f.mp4",
-      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-mini-dogfight-3d/c6322d174f7a2f-poster.webp",
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-mini-dogfight-3d/c6322d174f7a2f.mp4?v=20261224-dogfight",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-mini-dogfight-3d/c6322d174f7a2f-poster.webp?v=20261224-dogfight",
       "alt": "ARVION MINI DOGFIGHT 3D",
       "type": "video",
       "width": 432,
@@ -173,13 +163,13 @@
       "source": "supplied"
     },
     {
-      "src": "https://lukaszednarski998.github.io/privacy-policy.html/assets/november-20261104/arvion-mini-dogfight-3d/video-01.mp4",
-      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-mini-dogfight-3d/dcd68acc272fe1-poster.webp",
+      "src": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-mini-dogfight-3d/1d7843f6220efb.mp4",
+      "thumb": "https://lukaszednarski998.github.io/watch-games-world/media-20261219/arvion-mini-dogfight-3d/1d7843f6220efb-poster.webp",
       "alt": "ARVION MINI DOGFIGHT 3D",
       "type": "video",
-      "width": 384,
-      "height": 384,
-      "duration": 20.605078,
+      "width": 1080,
+      "height": 1080,
+      "duration": 30,
       "source": "supplied"
     },
     {
