@@ -9,7 +9,7 @@
 }
 .stage .rtx-banner-row #trial-notice{
  grid-row:1;grid-column:1/-1;align-self:center;justify-self:center;
- width:min(100%,920px);max-width:100%;box-sizing:border-box;margin:0 auto 4px;
+ width:min(100%,920px);max-width:100%;box-sizing:border-box;margin:1.5cm auto 4px;
  display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:0;
  padding:.58em .9em;font-size:clamp(14px,1.48vw,25px);line-height:1.2;
 }
@@ -39,7 +39,7 @@
 .stage .rtx-banner-row .rtx-game-name[data-rtx-caption="phone"]{grid-column:2;grid-row:3}
 @media(max-width:700px){
  .stage .rtx-banner-row{gap:0 6px;padding:2px 6px 0;margin-top:3px}
- .stage .rtx-banner-row #trial-notice{width:min(100%,620px);border:2px solid #fb1016;border-radius:6px;padding:7px 8px;font-size:clamp(12px,2.85vw,17px);margin:0 auto 5px}
+ .stage .rtx-banner-row #trial-notice{width:min(100%,620px);border:2px solid #fb1016;border-radius:6px;padding:7px 8px;font-size:clamp(12px,2.85vw,17px);margin:clamp(22px,6vw,1.5cm) auto 5px}
  .stage .rtx-banner-row #trial-notice [data-trial] span{padding:0 3px}
  .stage .rtx-banner-row #trial-notice [data-contact]{padding-left:8px;margin-left:6px}
  .stage .rtx-banner-row .rtx-device{aspect-ratio:1.68}

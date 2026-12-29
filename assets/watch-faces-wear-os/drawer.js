@@ -77,6 +77,19 @@ function build(){
    if(i<automotive.length)sequence.push({n:i+2,theme:'automotive',module:'dial'+(i+2)+'.js',fallback:automotive[i]});
    if(i<astronomical.length)sequence.push({n:i+1,theme:'space',module:'space/dial'+(i+1)+'.js',fallback:'space/assets/'+astronomical[i]+'-clean.webp'});
  }
+ // Distribute the Haute and Hourglass collection evenly among the existing twenty,
+ // preserving their relative ordering. The three hourglasses are spaced throughout.
+ const hauteFiles={"1":"haute01-clean.webp","2":"haute02-clean.webp","3":"haute03-clean.webp","4":"diamond-lattice-clean.webp","5":"abyss-tourbillon-clean.webp","6":"violet-celestial-clean.webp","7":"haute-07-clean.webp","8":"haute-08-clean.webp","9":"haute-09-clean.webp","10":"haute10-clean.webp","11":"haute11-clean.webp","12":"haute12-clean.webp","13":"haute13-sand-base.webp","14":"haute14-chronos-base.webp","15":"haute15-ruby-clean.webp"};
+ const hauteOrder=[1,2,13,3,4,5,6,14,7,8,9,10,15,11,12];
+ const previous=sequence.splice(0,sequence.length);
+ let ni=0;
+ for(let i=0;i<previous.length;i++){
+   if(Math.ceil((i+1)*hauteOrder.length/previous.length)>Math.ceil(i*hauteOrder.length/previous.length)){
+     const n=hauteOrder[ni++];
+     sequence.push({n,theme:n>=13?'hourglass':'haute',module:'haute/dial'+n+'.js',fallback:'haute/assets/'+hauteFiles[n]});
+   }
+   sequence.push(previous[i]);
+ }
  for(const [i,s] of sequence.entries()){
    const f=el('figure','wf-shot'),canvas=el('canvas'),caption=el('figcaption',null,String(i+1).padStart(2,'0')+' / '+String(sequence.length).padStart(2,'0'));
    f.dataset.theme=s.theme;f.dataset.dial=String(s.n);
