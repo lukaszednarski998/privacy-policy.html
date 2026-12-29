@@ -1,0 +1,22 @@
+/* Premium photorealistic physical cases, precisely keyed display apertures.
+   Only the six small video frames: existing gameplay, titles, links and RTX models are untouched. */
+.rtx-premium-faces .premium-assembly {width:min(100%,235px);aspect-ratio:1;margin:0 auto -2px}
+.rtx-premium-faces .premium-case {background:none;border-radius:0;box-shadow:none;filter:drop-shadow(0 6px 6px #000b)}
+.rtx-premium-faces .premium-case:before {inset:0;border:0;border-radius:0;background-size:100% 100%;background-position:center;background-repeat:no-repeat;z-index:3;opacity:1;pointer-events:none}
+.rtx-premium-faces .premium-case.round .premium-screen,.rtx-premium-faces .premium-case.square .premium-screen{inset:auto;left:var(--screen-x);top:var(--screen-y);width:var(--screen-w);height:var(--screen-h);border-radius:10%;box-shadow:none;z-index:1;overflow:hidden}
+.rtx-premium-faces .premium-case.round .premium-screen{border-radius:50%}
+.rtx-premium-faces .premium-screen:after{background:linear-gradient(140deg,#ffffff0d,transparent 30%,transparent 86%,#d7eaff09);box-shadow:none;pointer-events:none}
+@media(max-width:900px){.rtx-premium-faces .premium-assembly{width:100%}}
+@media(max-width:700px){.rtx-premium-faces .premium-assembly{width:100%;margin:0 auto -3px}}
+.rtx-premium-faces .premium-case.round.titanium{--screen-x:8.0110%;--screen-y:13.1215%;--screen-w:71.8232%;--screen-h:72.7901%;}
+.rtx-premium-faces .premium-case.round.titanium:before{background-image:url("round-titanium.webp?v=1")}
+.rtx-premium-faces .premium-case.round.steel{--screen-x:10.0829%;--screen-y:13.6740%;--screen-w:70.9945%;--screen-h:71.5470%;}
+.rtx-premium-faces .premium-case.round.steel:before{background-image:url("round-steel.webp?v=1")}
+.rtx-premium-faces .premium-case.round.graphite{--screen-x:12.8453%;--screen-y:13.5359%;--screen-w:70.9945%;--screen-h:72.3757%;}
+.rtx-premium-faces .premium-case.round.graphite:before{background-image:url("round-graphite.webp?v=1")}
+.rtx-premium-faces .premium-case.square.graphite{--screen-x:15.4696%;--screen-y:15.3315%;--screen-w:62.5691%;--screen-h:69.4751%;}
+.rtx-premium-faces .premium-case.square.graphite:before{background-image:url("square-graphite.webp?v=1")}
+.rtx-premium-faces .premium-case.square.carbon{--screen-x:15.6077%;--screen-y:15.3315%;--screen-w:64.0884%;--screen-h:69.4751%;}
+.rtx-premium-faces .premium-case.square.carbon:before{background-image:url("square-carbon.webp?v=1")}
+.rtx-premium-faces .premium-case.square.silver{--screen-x:16.9890%;--screen-y:15.3315%;--screen-w:65.0552%;--screen-h:69.4751%;}
+.rtx-premium-faces .premium-case.square.silver:before{background-image:url("square-silver.webp?v=1")}
