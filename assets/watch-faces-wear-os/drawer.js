@@ -46,7 +46,7 @@ function drawSpaceClock(ctx,pivot,now,style){const [x,y]=pivot;const s=now.getSe
  ctx.beginPath();ctx.arc(x,y,22,0,Math.PI*2);ctx.fillStyle=jewel;ctx.fill();ctx.restore();
 }
 
-function render(canvas,state,t,now){if(!state.ready)return;const ctx=canvas.getContext('2d');const size=canvas.width;ctx.setTransform(size/1254,0,0,size/1254,0,0);ctx.clearRect(0,0,1254,1254);ctx.save();state.dial.draw(ctx,t,now);ctx.restore();(state.theme==='space'?drawSpaceClock:drawClock)(ctx,state.dial.pivot||[627,627],now,state.dial.handStyle||'silver')}
+function render(canvas,state,t,now){if(!state.ready)return;const ctx=canvas.getContext('2d');const size=canvas.width;ctx.setTransform(size/1254,0,0,size/1254,0,0);ctx.clearRect(0,0,1254,1254);ctx.save();state.dial.draw(ctx,t,now);ctx.restore();if(state.dial.clock!==false)(state.theme==='space'?drawSpaceClock:drawClock)(ctx,state.dial.pivot||[627,627],now,state.dial.handStyle||'silver')}
 
 function init(){
 if(document.querySelector('#wf-handle'))return;
@@ -69,9 +69,12 @@ function build(){
  const more=el('a','wf-link',t.link+' ›');more.href=href;body.append(more,el('h3','wf-section-title',t.heading),el('p','wf-note',t.notice));
  const automotive=['2-clean.webp','dial3-base.webp','dial4-base.webp','dial5-clean.webp','dial6-clean.webp','7-clean.webp','8-clean.webp'];
  const astronomical=['solaris','blue-orbit','red-nebula','lunar','celestial'];
+ const golden=['gold01-base.webp','regalia-clean.webp','world-empire-clean.webp','golden-skull-clean.webp','gold-ocean-clean.webp','gold-racing-clean.webp','gold-digital-clean.webp','gold08-base.webp'];
  const sequence=[];
- for(let i=0;i<automotive.length;i++){
-   sequence.push({n:i+2,theme:'automotive',module:'dial'+(i+2)+'.js',fallback:automotive[i]});
+ // Interleave all three collections, starting with the new golden dials.
+ for(let i=0;i<golden.length;i++){
+   sequence.push({n:i+1,theme:'gold',module:'gold/dial'+(i+1)+'.js',fallback:'gold/assets/'+golden[i]});
+   if(i<automotive.length)sequence.push({n:i+2,theme:'automotive',module:'dial'+(i+2)+'.js',fallback:automotive[i]});
    if(i<astronomical.length)sequence.push({n:i+1,theme:'space',module:'space/dial'+(i+1)+'.js',fallback:'space/assets/'+astronomical[i]+'-clean.webp'});
  }
  for(const [i,s] of sequence.entries()){
