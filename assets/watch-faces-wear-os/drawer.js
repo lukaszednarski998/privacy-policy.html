@@ -20,7 +20,33 @@ function drawClock(ctx,pivot,now,style){const [x,y]=pivot;const s=now.getSeconds
  ctx.save();ctx.translate(x,y);ctx.rotate(s*Math.PI/30);ctx.shadowColor='#000';ctx.shadowBlur=4;ctx.strokeStyle='#e52237';ctx.lineWidth=6;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(0,78);ctx.lineTo(0,-510);ctx.stroke();ctx.restore();
  const g=ctx.createRadialGradient(x-9,y-12,3,x,y,32);g.addColorStop(0,'#f5f7f8');g.addColorStop(.46,'#8e9499');g.addColorStop(.82,'#e1e4e6');g.addColorStop(1,'#2f3234');ctx.beginPath();ctx.arc(x,y,31,0,Math.PI*2);ctx.fillStyle=g;ctx.fill();ctx.strokeStyle='#d2d7d9';ctx.lineWidth=2;ctx.stroke();
 }
-function render(canvas,state,t,now){if(!state.ready)return;const ctx=canvas.getContext('2d');const size=canvas.width;ctx.setTransform(size/1254,0,0,size/1254,0,0);ctx.clearRect(0,0,1254,1254);ctx.save();state.dial.draw(ctx,t,now);ctx.restore();drawClock(ctx,state.dial.pivot||[627,627],now,state.dial.handStyle||'silver')}
+const metals={
+ silver:['#262a30','#c2c8ce','#f7f8fa','#727a82','#dce2e8','#343b40'],
+ gold:['#54300c','#d7ad72','#fff3ce','#98754a','#f0c983','#654018'],
+ blue:['#061d53','#1f64c0','#a4ccff','#154288','#427ddb','#0b245a'],
+ red:['#26262a','#b5b7bc','#f7f7f9','#6e7078','#e7e8eb','#38383a']
+};
+function metal(ctx,x1,y1,x2,y2,style){const c=metals[style]||metals.silver,g=ctx.createLinearGradient(x1,y1,x2,y2);[0,.21,.45,.53,.85,1].forEach((z,i)=>g.addColorStop(z,c[i]));return g}
+function spaceHand(ctx,x,y,ang,length,w,style){
+ ctx.save();ctx.translate(x,y);ctx.rotate(ang);
+ ctx.shadowColor='#000d';ctx.shadowBlur=14;ctx.shadowOffsetX=4;ctx.shadowOffsetY=7;
+ path(ctx,[[-w*.62,17],[-w,-length*.2],[-w*.7,-length*.80],[0,-length],[w*.7,-length*.80],[w,-length*.2],[w*.62,17]]);
+ ctx.fillStyle=metal(ctx,-w,0,w,0,style);ctx.fill();ctx.shadowBlur=0;ctx.shadowOffsetX=ctx.shadowOffsetY=0;ctx.strokeStyle=style==='gold'?'#ffdc9b':style==='blue'?'#a1beef':'#e8ebef';ctx.lineWidth=1.6;ctx.stroke();
+ path(ctx,[[-w*.51,-length*.25],[-w*.48,-length*.80],[0,-length*.94],[w*.48,-length*.80],[w*.51,-length*.25]]);
+ const lume=ctx.createLinearGradient(-w,0,w,0);
+ if(style==='red'){lume.addColorStop(0,'#6e0717');lume.addColorStop(.47,'#ffb0ac');lume.addColorStop(.55,'#fa243e');lume.addColorStop(1,'#750719')}
+ else{lume.addColorStop(0,'#a5a9a0');lume.addColorStop(.25,'#eff2e7');lume.addColorStop(.79,'#fffdf3');lume.addColorStop(1,'#b1b8ab')}
+ ctx.fillStyle=lume;ctx.fill();ctx.restore()
+}
+function drawSpaceClock(ctx,pivot,now,style){const [x,y]=pivot;const s=now.getSeconds()+now.getMilliseconds()/1000,m=now.getMinutes()+s/60,h=now.getHours()%12+m/60;
+ spaceHand(ctx,x,y,h*Math.PI/6,346,28,style);spaceHand(ctx,x,y,m*Math.PI/30,495,24,style);
+ ctx.save();ctx.translate(x,y);ctx.rotate(s*Math.PI/30);ctx.shadowColor='#000';ctx.shadowBlur=4;ctx.strokeStyle=style==='gold'?'#ffcc7c':'#f82b43';ctx.lineWidth=5;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(0,60);ctx.lineTo(0,-510);ctx.stroke();ctx.beginPath();ctx.arc(0,62,11,0,Math.PI*2);ctx.stroke();ctx.restore();
+ ctx.save();ctx.shadowColor='#000c';ctx.shadowBlur=7;ctx.shadowOffsetY=3;ctx.beginPath();ctx.arc(x,y,34,0,Math.PI*2);ctx.fillStyle=metal(ctx,x-34,y-19,x+34,y+19,style);ctx.fill();ctx.shadowBlur=0;ctx.strokeStyle=style==='gold'?'#ffde9f':'#e7e8ec';ctx.lineWidth=1.8;ctx.stroke();
+ const jewel=ctx.createRadialGradient(x-7,y-9,1,x,y,22);jewel.addColorStop(0,'#ffb7bd');jewel.addColorStop(.35,style==='blue'?'#8dccff':'#dd1746');jewel.addColorStop(.68,style==='blue'?'#114bd2':'#aa082c');jewel.addColorStop(1,'#240717');
+ ctx.beginPath();ctx.arc(x,y,22,0,Math.PI*2);ctx.fillStyle=jewel;ctx.fill();ctx.restore();
+}
+
+function render(canvas,state,t,now){if(!state.ready)return;const ctx=canvas.getContext('2d');const size=canvas.width;ctx.setTransform(size/1254,0,0,size/1254,0,0);ctx.clearRect(0,0,1254,1254);ctx.save();state.dial.draw(ctx,t,now);ctx.restore();(state.theme==='space'?drawSpaceClock:drawClock)(ctx,state.dial.pivot||[627,627],now,state.dial.handStyle||'silver')}
 
 function init(){
 if(document.querySelector('#wf-handle'))return;
@@ -36,14 +62,24 @@ const body=el('div','wf-body'),states=[];let ready=false,observer=null,raf=0,las
 const href='https://lukaszednarski998.github.io/privacy-policy.html/apps/arvion-watch-faces'+t.suffix+'.html';
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function load(s){if(s.loading||s.ready||s.failed)return;s.loading=true;
-import(new URL('dial'+s.n+'.js',base).href).then(m=>m.setup()).then(d=>{s.dial=d;s.ready=true;s.loading=false;if(dialog.open&&s.visible)render(s.canvas,s,reduced?0:performance.now()/1000,new Date())}).catch(e=>{s.loading=false;s.failed=true;s.canvas.hidden=true;let img=el('img');img.src=new URL(s.fallback,base).href;img.alt='WATCH FACES WEAR OS '+s.n;img.style.aspectRatio='1';s.canvas.parentNode.prepend(img);console.warn('Watch face preview',s.n,e)})}
+import(new URL(s.module,base).href).then(m=>m.setup()).then(d=>{s.dial=d;s.ready=true;s.loading=false;s.canvas.dataset.ready="true";if(dialog.open&&s.visible)render(s.canvas,s,reduced?0:performance.now()/1000,new Date())}).catch(e=>{s.loading=false;s.failed=true;s.canvas.dataset.ready="false";s.canvas.hidden=true;let img=el('img');img.src=new URL(s.fallback,base).href;img.alt='WATCH FACES WEAR OS '+s.n;img.style.aspectRatio='1';s.canvas.parentNode.prepend(img);console.warn('Watch face preview',s.n,e)})}
 function build(){
  if(ready)return;ready=true;
  body.append(el('p','wf-lead',t.desc));
  const more=el('a','wf-link',t.link+' ›');more.href=href;body.append(more,el('h3','wf-section-title',t.heading),el('p','wf-note',t.notice));
- const fb=['2-clean.webp','dial3-base.webp','dial4-base.webp','dial5-clean.webp','dial6-clean.webp','7-clean.webp','8-clean.webp'];
- for(let n=2;n<=8;n++){const f=el('figure','wf-shot'),canvas=el('canvas'),caption=el('figcaption',null,'0'+n+' / 08');
- canvas.width=canvas.height=600;canvas.setAttribute('aria-label','WATCH FACES WEAR OS '+n);canvas.setAttribute('role','img');f.append(canvas,caption);body.append(f);states.push({canvas,n,visible:false,ready:false,loading:false,fallback:fb[n-2]})}
+ const automotive=['2-clean.webp','dial3-base.webp','dial4-base.webp','dial5-clean.webp','dial6-clean.webp','7-clean.webp','8-clean.webp'];
+ const astronomical=['solaris','blue-orbit','red-nebula','lunar','celestial'];
+ const sequence=[];
+ for(let i=0;i<automotive.length;i++){
+   sequence.push({n:i+2,theme:'automotive',module:'dial'+(i+2)+'.js',fallback:automotive[i]});
+   if(i<astronomical.length)sequence.push({n:i+1,theme:'space',module:'space/dial'+(i+1)+'.js',fallback:'space/assets/'+astronomical[i]+'-clean.webp'});
+ }
+ for(const [i,s] of sequence.entries()){
+   const f=el('figure','wf-shot'),canvas=el('canvas'),caption=el('figcaption',null,String(i+1).padStart(2,'0')+' / '+String(sequence.length).padStart(2,'0'));
+   f.dataset.theme=s.theme;f.dataset.dial=String(s.n);
+   canvas.width=canvas.height=600;canvas.setAttribute('aria-label','WATCH FACES WEAR OS '+(i+1));canvas.setAttribute('role','img');
+   f.append(canvas,caption);body.append(f);states.push({...s,canvas,visible:false,ready:false,loading:false})
+ }
  body.append(el('div','wf-divider'),more.cloneNode(true));
 }
 function start(){if(observer)observer.disconnect();
@@ -60,3 +96,4 @@ dialog.addEventListener('close',()=>{if(observer)observer.disconnect();for(const
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
