@@ -9,21 +9,21 @@
 }
 .stage .rtx-banner-row #trial-notice{
  grid-row:1;grid-column:1/-1;align-self:center;justify-self:center;
- width:min(100%,560px);max-width:100%;margin:0 auto 2px;
+ width:min(100%,920px);max-width:100%;box-sizing:border-box;margin:0 auto 4px;
  display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:0;
- padding:.35em .7em;font-size:clamp(11px,1.02vw,17px);line-height:1.16;
+ padding:.58em .9em;font-size:clamp(14px,1.48vw,25px);line-height:1.2;
 }
 .stage .rtx-banner-row #trial-notice [data-trial]{
  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;
- gap:.25em;min-width:0;width:100%;padding:0;
+ gap:.35em;min-width:0;width:100%;padding:0;min-height:44px;
 }
 .stage .rtx-banner-row #trial-notice [data-trial] span{
- width:auto;min-width:0;border:0;text-align:center;padding:0 .45em;
+ width:auto;min-width:0;border:0;text-align:center;padding:0 .5em;
  white-space:normal;overflow-wrap:anywhere;line-height:1.16;
 }
 .stage .rtx-banner-row #trial-notice [data-contact]{
  width:auto;min-width:0;margin:0 0 0 .45em;padding:0 0 0 .7em;
- white-space:nowrap;line-height:1.12;border:0;min-height:0;
+ white-space:nowrap;line-height:1.15;border:0;min-height:44px;
 }
 .stage .rtx-banner-row .rtx-device{
  grid-row:2;align-self:end;width:100%;min-width:0;height:auto;
@@ -39,9 +39,19 @@
 .stage .rtx-banner-row .rtx-game-name[data-rtx-caption="phone"]{grid-column:2;grid-row:3}
 @media(max-width:700px){
  .stage .rtx-banner-row{gap:0 6px;padding:2px 6px 0;margin-top:3px}
- .stage .rtx-banner-row #trial-notice{width:calc(100% - 14px);padding:4px 5px;font-size:clamp(9px,2.55vw,13px);margin:0 auto 4px}
+ .stage .rtx-banner-row #trial-notice{width:min(100%,620px);border:2px solid #fb1016;border-radius:6px;padding:7px 8px;font-size:clamp(12px,2.85vw,17px);margin:0 auto 5px}
  .stage .rtx-banner-row #trial-notice [data-trial] span{padding:0 3px}
- .stage .rtx-banner-row #trial-notice [data-contact]{padding-left:5px;margin-left:4px}
+ .stage .rtx-banner-row #trial-notice [data-contact]{padding-left:8px;margin-left:6px}
  .stage .rtx-banner-row .rtx-device{aspect-ratio:1.68}
  .stage .rtx-banner-row .rtx-game-name{font-size:clamp(9px,2.55vw,12px);padding:0 0 3px}
+}
+
+/* Avoid cramped text on phones: three equal trial messages, with contact on its own row. */
+@media(max-width:480px){
+ .stage .rtx-banner-row #trial-notice{grid-template-columns:minmax(0,1fr);padding:6px 8px 3px;gap:2px}
+ .stage .rtx-banner-row #trial-notice [data-trial]{min-height:44px;gap:0}
+ .stage .rtx-banner-row #trial-notice [data-trial] span{font-size:inherit;line-height:1.2;padding:0 6px}
+ .stage .rtx-banner-row #trial-notice [data-trial] span+span{border-left:1px solid #603035}
+ .stage .rtx-banner-row #trial-notice [data-contact]{width:100%;margin:0;padding:4px 0;min-height:36px;border-top:1px solid #603035;justify-content:center;gap:.45em}
+ .stage .rtx-banner-row #trial-notice [data-contact]:before{display:none}
 }
