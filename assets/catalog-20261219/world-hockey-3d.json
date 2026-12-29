@@ -243,9 +243,9 @@
       "fallback": "en"
     }
   },
-  "store": "",
-  "status": "preview",
-  "privacy": "",
+  "store": "https://play.google.com/store/apps/details?id=com.arvion.worldhockey3d",
+  "status": "available",
+  "privacy": "https://lukaszednarski998.github.io/privacy-policy.html/WORLD-HOCKEY-3D-PRIVACY.html",
   "name": "WORLD HOCKEY 3D",
   "folders": [
     43
