@@ -27,7 +27,7 @@
 }
 .stage .rtx-banner-row .rtx-device{
  grid-row:2;align-self:end;width:100%;min-width:0;height:auto;
- aspect-ratio:1.52;overflow:hidden;
+ aspect-ratio:1.75;overflow:hidden;
 }
 .stage .rtx-banner-row .rtx-device[data-rtx-model="rtx-watch.glb"]{grid-column:1;grid-row:2}
 .stage .rtx-banner-row .rtx-device[data-rtx-model="rtx-phone.glb"]{grid-column:2;grid-row:2}
@@ -42,6 +42,6 @@
  .stage .rtx-banner-row #trial-notice{width:calc(100% - 14px);padding:4px 5px;font-size:clamp(9px,2.55vw,13px);margin:0 auto 4px}
  .stage .rtx-banner-row #trial-notice [data-trial] span{padding:0 3px}
  .stage .rtx-banner-row #trial-notice [data-contact]{padding-left:5px;margin-left:4px}
- .stage .rtx-banner-row .rtx-device{aspect-ratio:1.48}
+ .stage .rtx-banner-row .rtx-device{aspect-ratio:1.68}
  .stage .rtx-banner-row .rtx-game-name{font-size:clamp(9px,2.55vw,12px);padding:0 0 3px}
 }
