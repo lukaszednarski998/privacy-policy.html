@@ -126,6 +126,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ runner.temp }}/arvion-pages
+      # Pages artifact metadata may appear shortly after the upload finishes.
+      - name: Wait for Pages artifact metadata
+        run: sleep 20
       - name: Publish existing site
         id: deployment
         uses: actions/deploy-pages@v5
