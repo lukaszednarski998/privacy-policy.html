@@ -21,8 +21,9 @@ if(banner){
    .rtx-v2 .rtx-slogan{color:#fff;font:italic 900 clamp(12px,2.1vw,40px)/1.02 Arial,Helvetica,sans-serif;letter-spacing:-.03em;text-transform:uppercase;text-wrap:balance;text-shadow:0 2px 6px #000,0 0 15px #e600264c;overflow-wrap:anywhere}
    .rtx-v2 .rtx-slogan:after{content:'';display:block;width:25%;height:3px;background:#ed1527;transform:skewX(-25deg);margin:.2em auto}
    .rtx-v2 .rtx-check{color:#eee;font:italic 800 clamp(10px,1.05vw,19px)/1.1 Arial,Helvetica,sans-serif;text-transform:uppercase;text-wrap:balance;margin:.55em 0 .4em}
-   .rtx-v2 .rtx-wristmark{display:inline-flex;align-items:center;justify-content:center;gap:.45em;color:#fff;text-decoration:none;font:italic 900 clamp(12px,1.3vw,23px)/1 Arial,Helvetica,sans-serif;white-space:nowrap;filter:drop-shadow(0 3px 4px #000)}
-   .rtx-v2 .rtx-wristmark img{display:block;width:clamp(34px,4.2vw,72px);height:auto;max-width:none}
+   .rtx-v2 .rtx-wristmark{display:inline-flex;align-items:center;justify-content:center;gap:.45em;color:#fff;text-decoration:none;font:italic 900 clamp(12px,1.3vw,23px)/1 Arial,Helvetica,sans-serif;white-space:nowrap;padding:.35em .6em;border:1px solid #a1202d;border-radius:8px;background:linear-gradient(155deg,#262127 0%,#111114 60%,#28090f 100%);box-shadow:0 3px 12px #0009,inset 0 1px 0 #ffffff17;transition:box-shadow .2s,border-color .2s;max-width:100%;box-sizing:border-box}
+   .rtx-v2 .rtx-wristmark:hover{border-color:#ff3848;box-shadow:0 0 16px #ed152755,inset 0 1px 0 #ffffff24}
+   .rtx-v2 .rtx-wristmark img{display:block;width:clamp(28px,3.8vw,64px);height:auto;max-width:none;flex:none}
    .rtx-v2 .rtx-wristmark strong{color:#fb172b}.rtx-v2 .rtx-wristmark:focus-visible{outline:2px solid #fff;outline-offset:4px}
    .stage .rtx-banner-row.rtx-v2 .rtx-game-name[data-rtx-caption="watch"]{grid-column:1!important;grid-row:3!important}
    .stage .rtx-banner-row.rtx-v2 .rtx-game-name[data-rtx-caption="phone"]{grid-column:3!important;grid-row:3!important}
@@ -30,11 +31,12 @@ if(banner){
    @media(prefers-reduced-motion:reduce){.rtx-v2 .cross{animation:none}}
   `;document.head.append(style);banner.classList.add('rtx-v2');
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const makeFan=(cx,cy,rx,ry,id,url,width,height)=>`<g transform="translate(${cx} ${cy}) rotate(-7) scale(${rx} ${ry})"><clipPath id="${id}"><circle cx="0" cy="0" r="1"/></clipPath><g clip-path="url(#${id})"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.6s" repeatCount="indefinite" ${reduced?'begin="indefinite"':''}/><g transform="scale(${1/rx} ${1/ry}) rotate(7) translate(${-cx} ${-cy})"><image href="${url}" x="0" y="0" width="${width}" height="${height}"/></g></g></g></g>`;
+  // Rotor positions measured against the original transparent artwork; the housing stays fixed.
+  const makeFan=(cx,cy,rx,ry,angle,period,id,url,width,height)=>`<g class="rtx-rotor" transform="translate(${cx} ${cy}) rotate(${angle}) scale(${rx} ${ry})"><clipPath id="${id}" clipPathUnits="userSpaceOnUse"><circle cx="0" cy="0" r="1"/></clipPath><g clip-path="url(#${id})"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="${period}s" repeatCount="indefinite" ${reduced?'begin="indefinite"':''}/><g transform="scale(${1/rx} ${1/ry}) rotate(${-angle}) translate(${-cx} ${-cy})"><image href="${url}" x="0" y="0" width="${width}" height="${height}"/></g></g></g></g>`;
   function populate(el,kind){
    const w=kind==='watch',prefix=w?'rw':'rp',width=w?1752:1774,height=w?897:887,url=artwork[kind];
-   const fans=w?[[1001,479,99,113],[1218,462,103,116],[1459,434,111,125]]:[[1180,435,78,88],[1345,422,82,92],[1525,401,87,98]];
-   const parts=fans.map(([cx,cy,rx,ry],i)=>makeFan(cx,cy,rx,ry,prefix+i,url,width,height)).join('');
+   const fans=w?[[1001,480,98,123,23,.32],[1220,464,103,130,22,.35],[1460,434,117,140,22,.30]]:[[1181,437,74,93,24,.32],[1346,423,78,98,23,.35],[1528,402,88,105,22,.30]];
+   const parts=fans.map(([cx,cy,rx,ry,angle,period],i)=>makeFan(cx,cy,rx,ry,angle,period,prefix+i,url,width,height)).join('');
    const screen=w?'<foreignObject x="184" y="136" width="376" height="382"><div xmlns="http://www.w3.org/1999/xhtml" style="width:100%;height:100%;overflow:hidden;border-radius:50%"><video muted="muted" playsinline="playsinline" loop="loop" preload="none" aria-hidden="true"></video></div></foreignObject>':'<foreignObject x="148" y="134" width="706" height="382"><div xmlns="http://www.w3.org/1999/xhtml" style="width:100%;height:100%;overflow:hidden;clip-path:polygon(7% 0,93% 0,100% 13%,100% 87%,93% 100%,7% 100%,0 87%,0 13%)"><video muted="muted" playsinline="playsinline" loop="loop" preload="none" aria-hidden="true"></video></div></foreignObject>';
    const cross=w?'M 915 350 L 1595 584 M 1595 300 L 915 610':'M 1100 330 L 1620 558 M 1620 290 L 1100 565';
    el.innerHTML=`<svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${w?'COUNTERFRONT 3D':'FRAGSTORM ARENA 3D'}"><image href="${url}" x="0" y="0" width="${width}" height="${height}"/>${parts}${screen}<g class="cross" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${cross}" stroke="#64030a" stroke-width="42"/><path d="${cross}" stroke="#f01120" stroke-width="28"/><path d="${cross}" stroke="#ff9b9e" stroke-width="4"/></g></svg>`;
