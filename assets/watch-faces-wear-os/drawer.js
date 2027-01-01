@@ -141,9 +141,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     style.textContent = `
       #studio-feature-tabs{position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;align-items:flex-start;gap:12px;height:min(560px,calc(100dvh - 16px))}
       #studio-feature-tabs #wm-handle,#studio-feature-tabs #wf-handle,#fitness-sport-watch-tab{box-sizing:border-box;position:relative!important;left:auto!important;top:auto!important;bottom:auto!important;transform:none!important;flex:1 1 0;height:auto!important;min-height:0!important;max-height:none;width:44px;margin:0;padding:10px 7px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px;border:1px solid #e23648;border-left:0;border-radius:0 12px 12px 0;background:linear-gradient(155deg,#7c101d,#240a0e 65%,#0a0809);box-shadow:0 0 20px #ed153c52,inset 0 1px 0 #ffffff28;color:#fff;font:800 12px/1.1 system-ui,sans-serif;letter-spacing:.065em;white-space:nowrap}
-      #fitness-sport-watch-tab{cursor:default;opacity:1}
+      #studio-feature-tabs #fitness-sport-watch-tab{cursor:default;opacity:1;font-size:clamp(6px,2vh,9px)!important;padding:5px 4px!important;gap:3px!important}
       #fitness-sport-watch-tab .fitness-label{writing-mode:vertical-rl;transform:rotate(180deg)}
-      #fitness-sport-watch-tab .fitness-arrow{font-size:21px;line-height:1;color:#ff8593}
+      #fitness-sport-watch-tab .fitness-arrow{font-size:16px;line-height:1;color:#ff8593}
       @media(max-width:600px){#studio-feature-tabs{gap:9px}#studio-feature-tabs #wm-handle,#studio-feature-tabs #wf-handle,#fitness-sport-watch-tab{font-size:11px}}
       @media(max-height:520px){#studio-feature-tabs{gap:6px}#studio-feature-tabs #wm-handle,#studio-feature-tabs #wf-handle,#fitness-sport-watch-tab{font-size:clamp(7px,2vh,10px)!important;letter-spacing:0;padding:4px!important;gap:2px!important}#fitness-sport-watch-tab .fitness-arrow{font-size:16px}}
       @media(max-height:330px){#fitness-sport-watch-tab .fitness-arrow{display:none}}
